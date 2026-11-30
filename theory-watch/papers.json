@@ -25,6 +25,40 @@
   },
   "papers": [
     {
+      "id": "7705418",
+      "doi": "10.2139/ssrn.7705418",
+      "title": "Valuing the Cost of Incomplete Global Markets",
+      "authors": [
+        "Edith Liu",
+        "Karen Kay Lewis"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7705418",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "Deviations from complete financial markets in cross-border investments generate economic welfare costs. This paper shows how to value these costs...",
+      "indexed_at": "2026-11-20T05:09:57+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7705418",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-20T05:09:57+00:00",
+      "first_seen": "2026-11-20T07:22:46+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7705418"
+      ],
+      "fingerprint": "b98053ce7a16d06ba2ae21504201e16bff55488895f23741d39794ffd73c6cab",
+      "selection_note": "Develops a welfare-valuation framework linking wealth-consumption ratios to the costs of incomplete international risk sharing and an exchange-rate-wedge decomposition, with complete-market counterfactual allocations conditional on homogeneous preferences and specified goods-market structures.",
+      "reviewed_at": "2026-11-30",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7705418",
+        "https://www.nber.org/system/files/working_papers/w36046/w36046.pdf"
+      ]
+    },
+    {
       "id": "7728123",
       "doi": "10.2139/ssrn.7728123",
       "title": "The Firm as a Cultivator of Internal Relationships: How Rotation Supports Favor Exchanges in Organizations",
@@ -5817,17 +5851,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-11-26",
+  "last_selection_review": "2026-11-30",
   "review_status": {
-    "last_completed": "2026-11-26T07:38:34+00:00",
-    "candidates_checked_through": "2026-11-25T08:42:25+00:00",
-    "collection_run": 45578533687,
+    "last_completed": "2026-11-30T02:12:46+00:00",
+    "candidates_checked_through": "2026-11-29T07:33:55+00:00",
+    "collection_run": 46238549432,
     "reviewed_count": 40,
     "decisions": {
-      "include": 4,
-      "exclude": 8,
-      "defer": 28
+      "exclude": 4,
+      "defer": 35,
+      "include": 1
     },
-    "remaining_candidates": 233
+    "remaining_candidates": 232
   }
 }
