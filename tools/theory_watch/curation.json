@@ -2242,6 +2242,19 @@
         "https://api.crossref.org/works/10.2139/ssrn.7716539"
       ],
       "reviewed_at": "2026-11-26"
+    },
+    "10.2139/ssrn.7705418": {
+      "fingerprint": "b98053ce7a16d06ba2ae21504201e16bff55488895f23741d39794ffd73c6cab",
+      "reason": "Develops a welfare-valuation framework linking wealth-consumption ratios to the costs of incomplete international risk sharing and an exchange-rate-wedge decomposition, with complete-market counterfactual allocations conditional on homogeneous preferences and specified goods-market structures.",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "review_level": "abstract_and_main_results",
+      "sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7705418",
+        "https://www.nber.org/system/files/working_papers/w36046/w36046.pdf"
+      ],
+      "reviewed_at": "2026-11-30"
     }
   },
   "decisions": {
@@ -2643,18 +2656,18 @@
     "10.2139/ssrn.7541180": {
       "fingerprint": "62997913fb74230dab1c739743da56868c097d54c3dc3e542f7766786627e446",
       "decision": "defer",
-      "reason": "Ambiguity, borrowing and insurer capital could generate insurance-equilibrium foundations. Need the smooth-ambiguity representation, admissible contract/price choices and demand conditions supporting the quadratic penalty and uniqueness. Ordinary access to the indexed primary PDF returned 403; the climate calibration cannot substitute for those results.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The private-information insurance model's smooth-ambiguity preferences, solvency costs, borrowing, and contracting/market-clearing assumptions must be read to assess its claimed unique equilibrium and quadratic demand penalty. The abstract's empirical climate application does not resolve these foundations.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7542541": {
       "fingerprint": "3bbd4a20fab3f995493f73d959efd6909c2e6d768078a37bd52c929aa73ea993",
       "decision": "defer",
-      "reason": "Explainability-dependent liability may induce a formal investment-incentive result. Need the developer's choices, court evidence/information and the liability-commitment structure to distinguish mechanism design from a legal-policy framework. The earlier evidence gap is not resolved by rereading the abstract.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "A liability/explainability incentive mechanism could qualify, but developer payoffs, judicial information, available liability instruments, and commitment assumptions are missing from the abstract. The legal recommendation alone is not enough to establish the underlying economic result.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7540682": {
       "fingerprint": "e030cffdba2afc890a82e709ee25e2c4a42641407db599f99c09467e359f9cad",
@@ -3819,18 +3832,18 @@
     "10.2139/ssrn.7545350": {
       "fingerprint": "074e87f447ee2f480392181a2776ae4b14a7a611aa6ee95ed9a80799d4aa9efa",
       "decision": "defer",
-      "reason": "Bank closure rules and endogenous reserve/dividend/risk choices could yield a dynamic regulatory-contract foundation. Need the welfare objective, feasible funding/closure controls and interest-rate conditions behind the nonmonotone guarantee result. The current full abstract does not resolve the earlier gap.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The endogenous bank-control/regulatory-guarantee problem could be eligible, but admissible controls, welfare weights, resolution constraints, and the rate-floor domain behind the nonmonotonic policy result remain unread. The cached SSRN abstract is not identical to current verified evidence.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7545346": {
       "fingerprint": "1a7ccac3844ff622d01742b381a81ca94cfdeda8fa1eae5a36fc1894d01da9de",
       "decision": "defer",
-      "reason": "Scarce-project competition and learning externalities in a deposit-contract model are potentially substantive financial theory. Need depositor contracts, information arrival and run-equilibrium selection before judging the policy/welfare claims. The indexed primary PDF returned 403 under ordinary access, so the earlier evidence requirement remains unresolved.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "Learning, scarce-project preemption, and runs could yield substantive coordination theory. The depositor contract, learning process, and run selection need the matching primary model; search exposed a different older SSRN record with an additional author, which is not interchangeable evidence.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7545341": {
       "fingerprint": "6ba065c5691cb630ca32f86ed015519b77b7942a0a357770bee9a1500064bcfa",
@@ -4147,10 +4160,10 @@
     "10.2139/ssrn.7542678": {
       "fingerprint": "c447e598ecd08ede1175ce8658ce0afaa2cdd31468a188d767a09d9380678425",
       "decision": "defer",
-      "reason": "Collective-benefit complementarity may support participation/insurance theory. Need payoff and membership-dynamics restrictions for the claimed iff saddle-node threshold and the transfer-equivalence domain. A positive cross-partial alone does not establish those global conclusions.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "A positive cross-partial alone does not establish the claimed global iff membership threshold or saddle-node bifurcation. Participation dynamics, admissible transfers, benefit functions, and parameter restrictions must be checked in the primary model.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7542158": {
       "fingerprint": "5d2199b4a51d6de1e12ea77bfc2e6c4225eca8bb278f33628ece1c16b3488670",
@@ -4440,10 +4453,10 @@
     "10.2139/ssrn.7546422": {
       "fingerprint": "291f4e886f14c04f00472a90553cda96e7a13f8f7c9be6336d827f0631bd0aed",
       "decision": "defer",
-      "reason": "Amenity capitalization with retirees/remote workers could be spatial-equilibrium theory. Need housing-bid budgets, labor-market clearing and mobility assumptions behind the three propositions before accepting the wage-convergence, low-skill premium and gross-migration interpretations.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The bid-rent argument may produce relevant spatial allocation results, but heterogeneous household budgets, housing supply, labor-market clearing, and migration conditions behind the three propositions must be read before judging their substantive scope.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7546440": {
       "fingerprint": "4a1b09c9eab6e646d5d8e5a04747766ddda20c843fd6d02c3e4a330f1330bf37",
@@ -4462,10 +4475,10 @@
     "10.2139/ssrn.7546398": {
       "fingerprint": "b827e4627634edbeae8b91d064b62abc295a2254398b29f846533f7cad90fee9",
       "decision": "defer",
-      "reason": "The deposited abstract describes supplementary technical materials, empirical plots and proofs for another main text, not an intact primary decision-model abstract. Need the main-paper identity, learning/preference primitives and substantive result; a matching supplemental fingerprint does not supply them.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The verified source describes supplemental technical and empirical materials, not the main paper's decision model and results. The intact main abstract and matching model are needed; a matching supplement fingerprint is insufficient.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7546198": {
       "fingerprint": "dc3d1a32156bc731276b49b85bb2bf7bd5b4c447c55dace60ce3d445464c93ce",
@@ -4729,10 +4742,10 @@
     "10.2139/ssrn.7547520": {
       "fingerprint": "4ce307766ef89de311022563d996c0e9251a3db55ab16e84c6cb553c06d54fde",
       "decision": "defer",
-      "reason": "Evidence accumulation under endogenous trading-signal decay may yield financial information foundations. Need evidence acquisition, entry responses and the lifetime equilibrium to distinguish the economic result from a Gaussian statistical feasibility threshold. The prior model-evidence gap remains.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The certification threshold is statistical, while an endogenous arbitrage/decay equilibrium is also claimed. Entry incentives, evidence accumulation, and the market mechanism behind that equilibrium need the primary source before admitting it as economic rather than statistical theory.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7548635": {
       "fingerprint": "257a6474da40375e3cb697d89446675c2ee6daea99f3c8d2e910c504cf7480b7",
@@ -8402,18 +8415,17 @@
     "10.2139/ssrn.7705458": {
       "fingerprint": "66d842eb04c56545032ac9ceb6801d2d8b0f97836df1791c83e719c2ea2dd645",
       "decision": "defer",
-      "reason": "Mandate separation may be a commitment/institution-design result despite the monetary application. Need timing, policymakers' continuation problems, state transitions and rational-expectations equilibrium supporting the pressure threshold and finite-cost frontier. No readable current primary model was found, so the prior gap remains.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "Institutional separation may yield a substantive dynamic commitment result despite the monetary application. The policy timing, continuation incentives, rational-expectations equilibrium, and parameter domain behind the threshold must be checked in the primary paper.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7705418": {
       "fingerprint": "b98053ce7a16d06ba2ae21504201e16bff55488895f23741d39794ffd73c6cab",
-      "decision": "defer",
-      "reason": "Incomplete-market welfare valuation remains eligible. Need the preference domain, wealth-to-dividend identity and feasible complete-market counterfactual for the three claimed results. The full current abstract alone does not resolve the earlier primary-model gap.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
-      "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "decision": "include",
+      "reason": "Develops a welfare-valuation framework linking wealth-consumption ratios to the costs of incomplete international risk sharing and an exchange-rate-wedge decomposition, with complete-market counterfactual allocations conditional on homogeneous preferences and specified goods-market structures.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
+      "reviewer": "Codex-assisted content screening"
     },
     "10.2139/ssrn.7704038": {
       "fingerprint": "fb5ee31567c83937d78aba43ab2e56c0b8f8ddb15316b038434fb0ff67675212",
@@ -8432,10 +8444,10 @@
     "10.2139/ssrn.7715578": {
       "fingerprint": "916d74e8395f3d0cf124a5f85b8cf71ca1470f2b6e24d7cbc206d2ed4e9da18d",
       "decision": "defer",
-      "reason": "Two-attribute personalized service/pricing can be theoretical IO. Need utility, service costs and the joint-distribution domain behind information-value asymmetry, coarse observation and near-optimality. The current author publication page repeats the abstract but provides no paper link, so it does not resolve the earlier gap.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The value of observing base valuations versus add-on sensitivities could be substantive information/pricing theory, but customer utilities, service costs, and the joint-type distribution restrictions behind the comparisons remain unread. The coauthor page supplies only the abstract.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7714581": {
       "fingerprint": "51e03619195eee5e3b79b42deef4e0b10f09b5b332055d3bd7abc8aa06d8838b",
@@ -8454,10 +8466,10 @@
     "10.2139/ssrn.7712498": {
       "fingerprint": "ec5f959868d2568b6f14f93680e54f7b1132fea3f507a66c636f66887a029a1f",
       "decision": "defer",
-      "reason": "The assignment-premium iff ordering may be a substantive organization/decision result. Need admissible portfolios, capacity/dispatch choices and exact monotonicity restrictions; image/software measurement illustrations do not establish those assumptions. The full abstract supplies no new primary evidence.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The abstract claims an iff monotonicity condition for the assignment premium across admissible portfolios. Feasible expert dispatch, capacity, technology orderings, and the quantifier over portfolios need primary verification rather than relying on the sourcing narrative.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7712218": {
       "fingerprint": "770989d91677e907fa66234eafd3a235d20193ac699f8af6cbf2119b415b7a74",
@@ -8469,10 +8481,10 @@
     "10.2139/ssrn.7711658": {
       "fingerprint": "0ff88fefbd32ecaaa7d58bf2275f81d415649dbdaafa785cb3d2fa7c45020df1",
       "decision": "defer",
-      "reason": "The permanent-risk bound and incomplete-market mechanism may provide asset-pricing foundations. Need admissible discount factors, the analytical bound and intergenerational allocation primitives, distinct from fitting return patterns or quoting the numerical 34.4 percent estimate.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The asset-price bound and organization-capital channel require inspection of admissible discount factors, generation-specific risks, and incomplete-market allocations. The abstract does not separate the general theoretical restriction from quantitative asset-pricing fit.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7711578": {
       "fingerprint": "5b03b0f196cf15bf3b06607397f4c2fdf4ecbb0d530e49a6bf35195e77538a7e",
@@ -8491,18 +8503,18 @@
     "10.2139/ssrn.7710862": {
       "fingerprint": "8fe07829f4408dbd611a6979bbb49c0e5def8e012085e48316f9e6ea7ab0711c",
       "decision": "defer",
-      "reason": "Spectral uncertainty and welfare-robust targeting are directly relevant network-decision questions. Need the actual targeting/reserve-placement objectives and limiting regimes for the welfare equivalence and impossibility results. The current primary-source search did not obtain those models; matrix sensitivity alone cannot resolve the prior deferral.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The welfare distinction between intervention targeting and reserve placement is potentially substantive network theory, but the economic payoffs and asymptotic uncertainty regimes remain unread. A cached SSRN abstract differs from the freshly verified Crossref abstract, so it is not a substitute for the current model.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7707218": {
       "fingerprint": "497d597b68f2c558fb36721c9b63b7741f95dd354eb5ea28556e8a7127416148",
       "decision": "defer",
-      "reason": "Partial inventory integration without an exogenous cost may be substantive theoretical IO. Need fulfillment technology, how accessibility changes, the pricing sequence and the global-optimality domain. The current abstract and source search do not resolve the prior model-evidence gap.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The endogenous interior integration optimum may be a substantive pricing-competition result. Demand, fulfillment architecture, competitor responses, and the conditions securing global rather than local optimality need the primary model before admission.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7710702": {
       "fingerprint": "0c6c0e4d72caab49aa0e629462583506cb7e663530ddbf41fb34e41657004c9e",
@@ -8521,10 +8533,10 @@
     "10.2139/ssrn.7710462": {
       "fingerprint": "d53f55e7fecaf055d75912042b4db0daaa615bf2bd3d9f72c30577c0aea0978e",
       "decision": "defer",
-      "reason": "Payoff-based learning in a quoting game may be genuine game-theoretic learning, rather than generic online optimization. Need market payoff primitives, observation/experiment protocol and stochastic self-play assumptions behind vanishing Nash gap, distinguished from the adversarial internal-regret bound. No readable primary model was found.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The self-play Nash-gap guarantee may have economic learning content beyond adversarial regret. The market-making payoff model, observation structure, and stochastic/self-play assumptions must be inspected to distinguish equilibrium learning from a bandit algorithm application.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7706778": {
       "fingerprint": "820108154da2e3394dc83a6351cfa067ace52034b5b7b5a12f9428d28bf55603",
@@ -8563,11 +8575,10 @@
     },
     "10.2139/ssrn.7721679": {
       "fingerprint": "501c74b0a491fe09e5dabd92f145dcbf984f85c84cf7c42a645c60fd647d41a1",
-      "decision": "defer",
-      "reason": "Opt-in versus automatic transfers could yield a general screening/welfare result, but the full abstract chiefly reports pandemic-payment evidence and calibrated counterfactuals. Need eligibility information, participation and welfare primitives for the analytical targeting reversal before selecting its independent theory component.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
-      "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "decision": "exclude",
+      "reason": "After reading the primary model, the paper is primarily an administrative-data study of improper pandemic UI payments and calibrated benefit reform. Its theory supplies a local envelope/budget welfare decomposition taking the screening environment as given, rather than a substantive new screening mechanism or equilibrium foundation.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
+      "reviewer": "Codex-assisted content screening"
     },
     "10.2139/ssrn.7709681": {
       "fingerprint": "0745830f42072e16d0c14165c7cc96c887047eb5ddb9a04b450291e7c50efe2b",
@@ -8622,10 +8633,10 @@
     "10.2139/ssrn.7722958": {
       "fingerprint": "a7dd8a217b46cdbbdfe7cebff190609016798beee27000905ffac291ea1fac72",
       "decision": "defer",
-      "reason": "Constrained retirement choice and switching/singular-control duality can qualify as decision foundations. Need the current single-author utility model, admissible controls and action-order domain. The source search again located an older two-author paper with a different title and SSRN identifier; it cannot resolve this fingerprint's earlier evidence gap.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "A dual switching/singular-control game solves an individual retirement problem, but the current single-author model's utility, borrowing, simultaneous-action, and free-boundary assumptions need inspection. A saddle-point claim alone does not establish the relevant economic-theory contribution.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7721039": {
       "fingerprint": "9a3c4519c0e199a356acd526620d0e7da60fe8564454660fb8ec909e471dd030",
@@ -8679,10 +8690,10 @@
     "10.2139/ssrn.7719379": {
       "fingerprint": "d5a522e385ee418b161f5cf45c27635776c283f016693ef2bef926e42d8e095e",
       "decision": "defer",
-      "reason": "Attacker-victim effort and endogenous fraud-channel substitution could be economic contest theory. Need actual payoffs, information and channel-choice assumptions to isolate a substantive strategic result from the synthetic telemetry/risk-score exercise. The full abstract leaves the earlier model-evidence requirement unresolved.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The fraud model combines a modified contest with a synthetic risk-scoring exercise. Actual attacker/victim payoffs, information, and endogenous channel choice need examination before its comparative statics can be judged as substantive contest theory.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7718178": {
       "fingerprint": "8a67bcd497861855b0f3786d650b6cec151dacea01eb14d82a96e5d34e7a8e4d",
@@ -8708,10 +8719,10 @@
     "10.2139/ssrn.7717161": {
       "fingerprint": "dc8e72ccb54188a9546c92b10fec22e5062db8add9e51833333e201933ae3a7e",
       "decision": "defer",
-      "reason": "The pricing problem imposes a quadratic network unfairness budget and obtains KKT/spectral solutions. Need consumer trust/choice primitives and the economic basis of the constraint before judging a substantive fairness/price-discrimination foundation rather than optimization under a prescribed network penalty.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The abstract assumes a quadratic network unfairness constraint and then derives concave-program/KKT and spectral consequences. Primary foundations for consumer trust and the economic content beyond this imposed optimization problem need examination before admission.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7716998": {
       "fingerprint": "f063dbe9016a5a2056d2c85f7dd202fdec67cae279f7b59925d5b68ae1e5f02a",
@@ -8737,10 +8748,10 @@
     "10.2139/ssrn.7718339": {
       "fingerprint": "38bde7b509119e3008029af29c44705cef2d056d148957e13dde433f9c609f1e",
       "decision": "defer",
-      "reason": "The local price-neutrality compatibility result may be a monetary-equilibrium contribution. Need optimizing household/firm behavior, financing feasibility and the actual market-clearing closure to distinguish an economic foundation from a credit-flow accounting identity. The full abstract explicitly limits its results to local first-order comparisons, not welfare or stability.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The paper explicitly limits its compatibility theorem to local first-order effects within an accounting closure. Household optimization, price determination, and market clearing need inspection before that closure can be treated as an equilibrium foundation.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7722179": {
       "fingerprint": "6b1fa154c363b60dfd184877c15da840fb6d021afa6ff05c284e6fb99b1bb1b2",
@@ -8773,18 +8784,18 @@
     "10.2139/ssrn.7716498": {
       "fingerprint": "ef97d23d486cf5a4bcf2701e82fa7f184b940eaa67e7b095a23218c0310818c8",
       "decision": "defer",
-      "reason": "The financial-network funding-benefit mechanism is eligible in principle. Need household liquidity demand, sovereign bond prices and the country's ex-ante risk-choice problem to evaluate the centrality comparative static independently of empirical risk correlations. The earlier primary-model evidence gap remains unresolved.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "A financial-centrality risk-shifting mechanism may be eligible despite its international-finance application, but household liquidity demand, bond-price determination, and the originating country's risk choice need the primary model. The merged abstract-source DOI also requires careful identity handling.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7715480": {
       "fingerprint": "b80b9055b827134dd5a2ffdc20f031c0b7180304d8ddf9fb41b8b854f316b7e5",
       "decision": "defer",
-      "reason": "Liquidity-valued public debt and the fiscal-capacity threshold remain eligible equilibrium foundations. Need household/bond-market primitives, admissible fiscal policies and the stationary-versus-global log-utility distinction. Current ordinary SSRN PDF access returned 403; title searches did not provide the required model, so the prior gap remains.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The debt/liquidity model's fiscal-capacity threshold and log-utility global optimum are potentially eligible. Government feasibility, household preferences, bond pricing, and stationary versus global domains remain unread; the author-site request required sign-in and no paper was obtained.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7714618": {
       "fingerprint": "377e0181236816427df6a21d239deb3adb332a952566c774cbf2e1a39eb37132",
@@ -8803,26 +8814,25 @@
     "10.2139/ssrn.7713121": {
       "fingerprint": "fcc8b4c463b6db4d607ed9ee4bcde02d6ef9d039f3be5e58d8c9d67aa2b61c10",
       "decision": "defer",
-      "reason": "Fiscal centrality may be a production-network equilibrium statistic, not merely an empirical sectoral correlation. Need production/demand primitives, the budget-balanced financing experiment and exact incidence formula to assess its independent analytical contribution. The full abstract does not resolve the prior source gap.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "Fiscal centrality predicts sectoral incidence in input-output data, but the production, demand, financing, and budget-neutrality primitives behind the sufficient statistic are needed to establish its independent equilibrium-theoretic content.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7709858": {
       "fingerprint": "130d91620d9d1cffae2716462f7d5260d29c2ca3041cbd8ca0c66f4a03e19618",
       "decision": "defer",
-      "reason": "Habit formation in multi-period energy risk sharing could be substantive contract theory. Need consumer utility, admissible contracts and the hedgeability/fair-valuation constraints behind well-posedness and optimality. The retrieved primary seminar page still provides only an abstract, not the model or result conditions.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "Habit-sensitive retail contract design may contain substantive intertemporal risk-sharing theory, but the admissible contracts, utility domain, hedging constraints, and fair-valuation condition remain unavailable. The seminar abstract does not supply the underlying model.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7716279": {
       "fingerprint": "f29b6ecd7f6bc2848e478625a4a122a9d32816a56f7dc04afdf109035850cc9f",
-      "decision": "defer",
-      "reason": "Arbitrage-free financial-curve construction may contain pricing foundations, but the abstract chiefly presents weak regularity and finite-factor approximations. Need admissibility, positivity and true-martingale conditions and an independent economic pricing result before separating a foundation from a mathematical representation method.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
-      "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "decision": "exclude",
+      "reason": "The abstract's contribution is elliptic factor representation, weak HJM pricing equations, regularity, and finite-factor error bounds for financial curves. It does not develop preference, incentive, allocation, or strategic-equilibrium foundations; arbitrage-free representation alone is outside this microeconomic-theory list.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
+      "reviewer": "Codex-assisted content screening"
     },
     "10.2139/ssrn.7726378": {
       "fingerprint": "06f2919b23ec6c88b18c8d94c9cdd11c8761a4956865e49dd50765943439cfe5",
@@ -8834,10 +8844,10 @@
     "10.2139/ssrn.7726963": {
       "fingerprint": "dbed9dff2241cf0c110364d288e97a1b0370d2e0dc5cce3c95ab7bf6d8e39b5d",
       "decision": "defer",
-      "reason": "The maturity-law implementation and funding-network classifications could be substantive financial-contract foundations. Need the actual no-bubble implementation domain, admissible signed funding rules and original classification results, distinguished from cited concentration bounds and trading simulations; the full abstract alone does not resolve these issues.",
-      "reviewed_at": "2026-11-25T08:15:15+00:00",
+      "reason": "The abstract distinguishes original perpetual-funding characterizations from inherited matrix-exponential probability results, but the admissible funding/no-bubble conditions and economic implementation still need the primary model. The contract-pricing claims alone are insufficient for admission.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-27T08:15:15+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7726759": {
       "fingerprint": "ebc0e7a3d3da69b4fa6b29a933f92521b3a6bbb3cc55550011f16e926b5f49eb",
@@ -8863,26 +8873,26 @@
     "10.2139/ssrn.7724299": {
       "fingerprint": "c3aac83438f60df6366ea7ec80ef5ea3bcd5e2fa09f35a2fbb423b03dc927bb9",
       "decision": "defer",
-      "reason": "Online exchange with unknown linear-utility/endowment distributions is a legitimate equilibrium-learning question. Need the normalization, sampling/regularity and benchmark-welfare definitions supporting the minimax, regret and clearing comparisons before distinguishing the market-foundation result from an algorithmic rate claim. No readable primary model was obtained.",
-      "reviewed_at": "2026-11-25T08:15:15+00:00",
+      "reason": "Online exchange with endowments and linear utility is potentially eligible equilibrium theory. The distributional, price-normalization, demand-selection, and clearing/regret assumptions behind the claimed minimax and inventory-feedback results remain unverified because no primary model was accessible.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-27T08:15:15+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7724258": {
       "fingerprint": "32c97474af7335c81746515383df113171b710f44ee9278dccdfc4fd296138c1",
       "decision": "defer",
-      "reason": "The proposed inference exchange combines contract grades, capacity constraints and intertemporal bids. Need the auction's actual feasibility and incentive assumptions and the analytical free-entry/welfare domain, separate from posted-price observations and calibrated simulations, before admission as market-design theory.",
-      "reviewed_at": "2026-11-25T08:15:15+00:00",
+      "reason": "The proposed inference exchange combines physical service constraints, pricing identities, dynamic programs, and simulations. The auction's feasibility and strategic equilibrium/implementation results need primary-source examination before treating this exchange architecture as substantive market design.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-27T08:15:15+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7724082": {
       "fingerprint": "f78ee405d44fffb3fdaf538c278d32c17173fc72ef92315632f231d7d5ed9690",
       "decision": "defer",
-      "reason": "The full abstract mixes a trading-game survey and taxonomy with a claimed sharp uniform-horizon no-manipulation bound. Need the primary execution/payoff specification and bound to assess the independent financial-foundations contribution; a unified vocabulary or legal survey alone would not suffice.",
-      "reviewed_at": "2026-11-25T08:15:15+00:00",
+      "reason": "The survey claims a sharp horizon-uniform condition excluding profitable round trips, beyond a common taxonomy. The admissible strategies, impact kernel, and proof of sharpness need the primary source to establish the independent theoretical contribution.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-27T08:15:15+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7727001": {
       "fingerprint": "96abc60b0be0f7694e5bedd498f4c4ee746449b5b504dbc4b8e4ba58942771b7",
@@ -8901,10 +8911,10 @@
     "10.2139/ssrn.7741442": {
       "fingerprint": "2ee49ba79530e761d6b6953e497e5eed40679d55917fec577e42663bd91364c9",
       "decision": "defer",
-      "reason": "AI as adviser auditor versus outside option could yield a substantive delegation/information result. Need the actual contracting, belief and trust primitives and an analytical result separable from the financial-adviser evidence and 2021 calibration. The full abstract does not establish that boundary.",
-      "reviewed_at": "2026-11-25T08:15:15+00:00",
+      "reason": "AI auditing and outside options may yield a substantive trust/advice model, but the delegation contract, household information, and analytical comparison need inspection to separate theory from the calibrated advisory-industry expansion estimates.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-27T08:15:15+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7734460": {
       "fingerprint": "26982eb7c2f5209c3758cc5392e7cb290fea94e0eb0fc54579f811f95be72d54",
@@ -8937,10 +8947,10 @@
     "10.2139/ssrn.7720538": {
       "fingerprint": "862bb9fd974be088e02bc1983dda964213cc520b4fdcbcdc46c3075a0c96a673",
       "decision": "defer",
-      "reason": "The trust, evaluation and information-acceptance predictions may have a behavioral foundation, but the abstract primarily tests a proposed Mindsponge framework with simulations and rival classifiers. Need the actual choice/preferences/information primitives and independently derived result before treating it as decision theory.",
-      "reviewed_at": "2026-11-25T08:15:15+00:00",
+      "reason": "The abstract derives predictions from a cognitive framework with chosen mixture and observation rules. Primary assumptions about preferences and information processing are needed to judge whether these are independent decision-theoretic results rather than synthetic model-discrimination exercises.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-27T08:15:15+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7721964": {
       "fingerprint": "5e4f037f56ab68f339084957bab66f959d4512a718d640df5942236092723983",
@@ -8952,10 +8962,10 @@
     "10.2139/ssrn.7723561": {
       "fingerprint": "c756ea6f5dca2bfe873c31358eda0a878de9a88d9afd57ef69b8dbd08787209b",
       "decision": "defer",
-      "reason": "Donor welfare weights inferred from a planner's land-use/transfers problem could have a theoretical component. Need the actual welfare identification and implementability conditions, separate from grant regressions and carbon-price counterfactuals; neither the environmental application nor an FOC-based estimator alone determines theory eligibility.",
-      "reviewed_at": "2026-11-25T08:15:15+00:00",
+      "reason": "A land-use planner condition motivates grant-allocation estimation, but the transfer feasibility, resource constraints, and scope of the normative characterization must be read to distinguish an independent welfare result from an empirical estimating equation.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-27T08:15:15+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7723298": {
       "fingerprint": "687e3cfa3061feaff8c88616961d29a1c8b0361564f62f6cba0076cf4e863736",
@@ -8974,10 +8984,10 @@
     "10.2139/ssrn.7723138": {
       "fingerprint": "8e7af30106e7699e31fcfa461b77aeb01128bc3e1c2df275dc1dd6813dbf3c00",
       "decision": "defer",
-      "reason": "The abstract claims a carbon-settlement and reputation mechanism eliminates greenwashing and stabilizes finance. Need its actual reporting game, verifiable information, transfer feasibility and stochastic/repeated-game assumptions before assessing the scope of that universal-sounding claim.",
-      "reviewed_at": "2026-11-25T08:15:15+00:00",
+      "reason": "The claim that a repeated-game redistribution rule eliminates greenwashing requires explicit private information, verifiable outcomes, feasible transfers, and equilibrium assumptions. These primitives and the claimed proof are not available from the abstract.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-27T08:15:15+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7719158": {
       "fingerprint": "6198aef37bab9325025bc2170aac4e941dd91971b4bd4a63ab22a30a4c66e18c",
@@ -9017,10 +9027,10 @@
     "10.2139/ssrn.7727918": {
       "fingerprint": "5fbe60d486c06d083ceba11421929f2de56c57c1bb3b5d33f72b36f72aae9521",
       "decision": "defer",
-      "reason": "Strategic contest participation and first-best implementation could be substantive market-design theory, beyond the nonstrategic matchmaking approximation. Need the actual participation payoffs, token-transfer feasibility and mean-field equilibrium assumptions for that implementation result. Ordinary SSRN PDF access returned 403 and the source search did not yield a readable model.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The stated first-best implementation with strategic participation may be substantive market design, but the participation payoffs, feasible token transfers, and mean-field equilibrium conditions must be checked beyond the matchmaking approximation claims; no primary model was accessible.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7727521": {
       "fingerprint": "1af8ea6a48703cec0784339cbeb42edf81496fc69acb3e4baaf1b42a66780998",
@@ -9039,10 +9049,10 @@
     "10.2139/ssrn.7744961": {
       "fingerprint": "c2d47b69b49094789025fd626c68c987554101da0757a65fa0f6c7e850cb214f",
       "decision": "defer",
-      "reason": "The language-coordination and welfare question is in scope, but the deposited abstract breaks off in the stochastic-stability conclusion and runs into acknowledgements. A matching Crossref fingerprint does not make this a complete abstract. Need an intact current abstract and the equilibrium/selection domain before admission.",
-      "reviewed_at": "2026-11-26T07:38:34+00:00",
+      "reason": "The verified abstract is incomplete: its stochastic-stability conclusion ends mid-sentence and is followed by acknowledgements. Matching the collected fingerprint does not restore the missing result or justify admission.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-11-28T07:38:34+00:00"
+      "retry_after": "2026-12-02T02:12:46+00:00"
     },
     "10.2139/ssrn.7743460": {
       "fingerprint": "4396e8c01581ce03b97579632ef567ef323e0a83ca3fc62b6d80fe1f2e71463f",
@@ -9064,18 +9074,48 @@
       "reason": "The full abstract compares neural architectures for retail basket prediction using holdout cross-entropy, partial correlations and advertising marginal effects. This is predictive marketing methodology and managerial interpretation, not a microeconomic choice or strategic-equilibrium foundation.",
       "reviewed_at": "2026-11-26T07:38:34+00:00",
       "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7729019": {
+      "fingerprint": "24ce09bfd61d24cb68c39cb790fa73c309bdf76ad246877ff3bb55be11857f0a",
+      "decision": "exclude",
+      "reason": "The contribution is empirical prediction and association measurement using text embeddings across platforms, rather than an independent model or result about incentives, information, or equilibrium.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7753405": {
+      "fingerprint": "f44c868dee6c441e1794e6384fe4099d8be85706de4010be39df2b9beb3c9a35",
+      "decision": "defer",
+      "reason": "The abstract reports pension-dependent demographic asset-price and capital responses, but the household, pension, and market-clearing primitives are needed to distinguish a general equilibrium result from quantitative scenario comparisons. The author's research listing offers no draft.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
+      "reviewer": "Codex-assisted content screening",
+      "retry_after": "2026-12-02T02:12:46+00:00"
+    },
+    "10.2139/ssrn.7749963": {
+      "fingerprint": "d189bb5bbbb2a434346baee4a4423fcee6f10a67834ff003f98547f7eb02c9fd",
+      "decision": "defer",
+      "reason": "Limited arbitrage and government solvency could support relevant equilibrium theory, but the analytical regime assumptions and duration-price mechanism could not be read in the original NBB paper; the public PDF request was forbidden. Calibration results alone do not resolve scope.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
+      "reviewer": "Codex-assisted content screening",
+      "retry_after": "2026-12-02T02:12:46+00:00"
+    },
+    "10.2139/ssrn.7753820": {
+      "fingerprint": "fa548239918e3ef53b7a7e8b860519b15df5767402b1f4703a3d37d046a6b737",
+      "decision": "exclude",
+      "reason": "The primary paper uses wage-dependent separation rates and worker heterogeneity to recover and calibrate wage-churn distributions. Section 4 explicitly does not impose firms' wage-setting indifference condition; the main contribution is empirical/structural measurement rather than a new search-game equilibrium result.",
+      "reviewed_at": "2026-11-30T02:12:46+00:00",
+      "reviewer": "Codex-assisted content screening"
     }
   },
   "review_status": {
-    "last_completed": "2026-11-26T07:38:34+00:00",
-    "candidates_checked_through": "2026-11-25T08:42:25+00:00",
-    "collection_run": 45578533687,
+    "last_completed": "2026-11-30T02:12:46+00:00",
+    "candidates_checked_through": "2026-11-29T07:33:55+00:00",
+    "collection_run": 46238549432,
     "reviewed_count": 40,
     "decisions": {
-      "include": 4,
-      "exclude": 8,
-      "defer": 28
+      "exclude": 4,
+      "defer": 35,
+      "include": 1
     },
-    "remaining_candidates": 233
+    "remaining_candidates": 232
   }
 }
