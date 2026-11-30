@@ -59,6 +59,176 @@
       ]
     },
     {
+      "id": "7697138",
+      "doi": "10.2139/ssrn.7697138",
+      "title": "Who Benefits From Insider Information? A Theory of the Leader's Curse",
+      "authors": [
+        "Andrey Pankratov"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7697138",
+      "topics": [
+        "Information & Contracts",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "It is widely acknowledged that insiders profit from their access to privileged information. However, recent empirical findings suggest that the...",
+      "indexed_at": "2026-11-17T16:28:32+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7697138",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-17T16:58:33+00:00",
+      "first_seen": "2026-11-18T07:35:39+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7697138"
+      ],
+      "fingerprint": "c53dcef5a085d49d8d7afbec48f3cf56d12239c5ad8f69f2e25cfc8f9349dd6c",
+      "selection_note": "Studies information leakage in a sequential trading game: brokers transmit insiders' orders to followers, whose timing advantage can divert much of the informational trading profit away from the original insiders.",
+      "reviewed_at": "2026-11-30",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7697138"
+      ]
+    },
+    {
+      "id": "7696699",
+      "doi": "10.2139/ssrn.7696699",
+      "title": "Aspirations and Fair Risk-Taking",
+      "authors": [
+        "Minghao Yan"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7696699",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We study when the pursuit of an aspiration makes an actuarially fair risk worth taking. We analyze a static model...",
+      "indexed_at": "2026-11-17T16:05:16+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7696699",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-17T16:35:09+00:00",
+      "first_seen": "2026-11-18T07:35:39+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7696699"
+      ],
+      "fingerprint": "62168ea0a54cd14ce8a6419b269113a662087d0bdae4d06f346730961c3f8f74",
+      "selection_note": "Characterizes fair-gamble choice with aspiration-based nonconcave preferences. A common-tangent construction identifies a gambling interval and outcome targets, separating income's effect on success probabilities from the aspiration-dependent targets.",
+      "reviewed_at": "2026-11-30",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7696699"
+      ]
+    },
+    {
+      "id": "7688619",
+      "doi": "10.2139/ssrn.7688619",
+      "title": "Optimal Correction of Environmental Stochastic Externalities",
+      "authors": [
+        "Alexandre Pavlov"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7688619",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "Pollution raises climate risk by shifting the distribution of everyday climate shocks, making extreme weather events more frequent and more...",
+      "indexed_at": "2026-11-14T09:46:59+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7688619",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-14T09:46:59+00:00",
+      "first_seen": "2026-11-15T06:40:06+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7688619"
+      ],
+      "fingerprint": "c8a96f40ae5f639c71d5ec229b7b0284cddd542d05ef207829c9c5c1e86ba401",
+      "selection_note": "Derives a corrective-tax term when emissions change the distribution of climate damages, in addition to standard marginal damages. The planner model gives score and quantile representations and conditional sign results under regularity and risk-order assumptions.",
+      "reviewed_at": "2026-11-30",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7688619",
+        "https://alexandrepavlov.com/documents/Stochastic-Externalities.pdf"
+      ]
+    },
+    {
+      "id": "7687821",
+      "doi": "10.2139/ssrn.7687821",
+      "title": "Dual-Use AI: Competition and Governance",
+      "authors": [
+        "Marat Salikhov",
+        "Ekaterina Astashkina",
+        "Ruslan Momot",
+        "Oleh Stupak"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7687821",
+      "topics": [
+        "Industrial Organization Theory",
+        "Information & Contracts"
+      ],
+      "excerpt": "Many artificial intelligence capabilities are dual-use: the same model assistance can support legitimate work or enable harm to third parties...",
+      "indexed_at": "2026-11-13T16:47:39+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7687821",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-13T17:17:48+00:00",
+      "first_seen": "2026-11-14T06:31:09+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7687821"
+      ],
+      "fingerprint": "c511259819749f5b9619fb118b8151166bbd464c459212e9aca057bfea4ec993",
+      "selection_note": "Models providers' capability and refusal choices when users choose one provider for an entire session. Competition can weaken refusals; liability and training subsidies address different safety and investment distortions, yielding distinct regulatory and coordination comparisons.",
+      "reviewed_at": "2026-11-30",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7687821",
+        "https://ruslanmomot.info/"
+      ]
+    },
+    {
+      "id": "7556920",
+      "doi": "10.2139/ssrn.7556920",
+      "title": "Financial Globalization: Effects on Banks' Information Acquisition and Credit Risk",
+      "authors": [
+        "Christopher Paik"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7556920",
+      "topics": [
+        "Information & Contracts",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "Financial liberalization accelerates global banks' entry into new markets where host countries hope to spur investment and economic growth. However...",
+      "indexed_at": "2026-10-03T14:52:25+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7556920",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-10-03T14:52:25+00:00",
+      "first_seen": "2026-10-15T11:48:21+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7556920"
+      ],
+      "fingerprint": "e96a0bbb5d38432c9fcc4faf984cd06808817194cf67b515fd9a3b3cea73ece1",
+      "selection_note": "Screening-cost heterogeneity supports conditional coexistence of lenders serving different borrower-risk pools, linking loan pricing and information acquisition to credit allocation. The earlier 2021 institutional model was inspected; the current SSRN record was screened at abstract level.",
+      "reviewed_at": "2026-11-30",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7556920",
+        "https://www.bok.or.kr/eng/bbs/E0002902/view.do?menuNo=400206&nttId=10062729&pageIndex=2",
+        "https://www.bok.or.kr/fileSrc/eng/e04eb2ca871a12d7c92474953ddd37e2/1/202101290346511230.pdf"
+      ]
+    },
+    {
       "id": "7728123",
       "doi": "10.2139/ssrn.7728123",
       "title": "The Firm as a Cultivator of Internal Relationships: How Rotation Supports Favor Exchanges in Organizations",
@@ -5853,15 +6023,15 @@
   "curation_version": "micro-theory-curated-1",
   "last_selection_review": "2026-11-30",
   "review_status": {
-    "last_completed": "2026-11-30T02:12:46+00:00",
+    "last_completed": "2026-11-30T08:04:18+00:00",
     "candidates_checked_through": "2026-11-29T07:33:55+00:00",
     "collection_run": 46238549432,
     "reviewed_count": 40,
     "decisions": {
+      "defer": 31,
       "exclude": 4,
-      "defer": 35,
-      "include": 1
+      "include": 5
     },
-    "remaining_candidates": 232
+    "remaining_candidates": 223
   }
 }
