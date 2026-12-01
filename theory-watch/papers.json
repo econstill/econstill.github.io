@@ -25,6 +25,174 @@
   },
   "papers": [
     {
+      "id": "7684864",
+      "doi": "10.2139/ssrn.7684864",
+      "title": "When Does Preference Dispersion Contract the Nash Bargaining Policy?",
+      "authors": [
+        "Daeseok Kim"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7684864",
+      "topics": [
+        "Game Theory & Networks",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We study when greater dispersion of bargainers' ideal points moves the symmetric Nash bargaining policy toward the status quo without...",
+      "indexed_at": "2026-11-13T10:26:47+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7684864",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-13T10:26:47+00:00",
+      "first_seen": "2026-11-14T06:31:09+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7684864"
+      ],
+      "fingerprint": "559def31ab5f873f65a7bb44e1dea19dc88d6b408fcb4434a5d79c8116d0d909",
+      "selection_note": "Characterizes when dispersion of ideal points moves a symmetric Nash-bargaining policy toward the status quo with the agreement set fixed. The analysis separates score curvature from population-dependent feasibility and identifies limits to contraction beyond quadratic loss.",
+      "reviewed_at": "2026-12-01",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7684864"
+      ]
+    },
+    {
+      "id": "7684639",
+      "doi": "10.2139/ssrn.7684639",
+      "title": "Strength of Preference and Risk Attitude under Narrow Framing: Identification and Portfolio Implications",
+      "authors": [
+        "Zixuan Fang",
+        "Soosung Hwang",
+        "Athanasios A. Pantelous",
+        "Yuxin Xie"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7684639",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "What does an observed risky choice reveal about risk attitude? A one-stage utility index combines the value assigned to certain...",
+      "indexed_at": "2026-11-13T09:25:48+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7684639",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-13T09:25:48+00:00",
+      "first_seen": "2026-11-14T06:31:09+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7684639"
+      ],
+      "fingerprint": "5709338f5065601e570fc142cef8c842a70677db5e9085df58922b3e2259e929",
+      "selection_note": "Separates the value scale for certain outcomes from attitudes toward lotteries, deriving identification restrictions and portfolio implications under narrow framing. It explains why matching one portfolio allocation cannot generally identify both preference components.",
+      "reviewed_at": "2026-12-01",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7684639"
+      ]
+    },
+    {
+      "id": "7683862",
+      "doi": "10.2139/ssrn.7683862",
+      "title": "Optimal Auditing under Costly Falsification",
+      "authors": [
+        "Haosen He"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7683862",
+      "topics": [
+        "Mechanism & Market Design",
+        "Information & Contracts"
+      ],
+      "excerpt": "Governments allocate public funds based on self-reported needs, constrained by limited audit capacity and counterbalanced by private falsification costs. I...",
+      "indexed_at": "2026-11-10T20:26:48+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7683862",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-10T20:56:00+00:00",
+      "first_seen": "2026-11-11T06:32:09+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7683862"
+      ],
+      "fingerprint": "1a31e25bd94c9b262368119afdf217f6d3fefe86058945330fa1f0b30b0ba9a2",
+      "selection_note": "Studies joint transfer and audit design when agents can falsify reported needs at a private cost. It characterizes how linear versus convex falsification costs change audit concentration and how limited audit capacity reshapes incentive-compatible payments.",
+      "reviewed_at": "2026-12-01",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7683862"
+      ]
+    },
+    {
+      "id": "7683341",
+      "doi": "10.2139/ssrn.7683341",
+      "title": "Private Optimism and Compensation Design *",
+      "authors": [
+        "Jingxi Li"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7683341",
+      "topics": [
+        "Information & Contracts",
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "I study how a firm should design state-contingent compensation when workers differ in privately known optimism about future firm value...",
+      "indexed_at": "2026-11-10T15:39:17+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7683341",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-10T15:39:17+00:00",
+      "first_seen": "2026-11-11T06:32:09+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7683341"
+      ],
+      "fingerprint": "29ac3925b3af40dd1f7c24313cf10cc2f467423bc8d2c9a073e208a022b914a7",
+      "selection_note": "Analyzes compensation screening with privately known optimism under limited liability and monotone-claim constraints. A reduction to interval claims makes the menu problem tractable and links the location of payoff exposure to beliefs and information rents.",
+      "reviewed_at": "2026-12-01",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7683341"
+      ]
+    },
+    {
+      "id": "7681807",
+      "doi": "10.2139/ssrn.7681807",
+      "title": "Designing Leadership under Social Conformity",
+      "authors": [
+        "Jiacheng Fan"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7681807",
+      "topics": [
+        "Game Theory & Networks"
+      ],
+      "excerpt": "This paper studies the optimal design of leadership in a local-average network game, in which players differ in individual productivity...",
+      "indexed_at": "2026-11-10T09:36:16+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7681807",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-10T09:36:16+00:00",
+      "first_seen": "2026-11-11T06:32:09+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7681807"
+      ],
+      "fingerprint": "7616d0b626e1c013e22118aebce2f6945c0f43bd040ffafd8b4f5108d2140fbf",
+      "selection_note": "Characterizes leadership in a local-average network game with quadratic conformity costs. Moving first can raise or lower effort depending on productivity relative to the social norm; an explicit index combines that incentive with network propagation to select a single leader.",
+      "reviewed_at": "2026-12-01",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7681807",
+        "https://fanjch7.github.io/working-papers/designing-leadership-under-social-conformity.pdf?v=822d93d01e8b",
+        "https://fanjch7.github.io/zh.html"
+      ]
+    },
+    {
       "id": "7705418",
       "doi": "10.2139/ssrn.7705418",
       "title": "Valuing the Cost of Incomplete Global Markets",
@@ -6021,17 +6189,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-11-30",
+  "last_selection_review": "2026-12-01",
   "review_status": {
-    "last_completed": "2026-11-30T08:04:18+00:00",
-    "candidates_checked_through": "2026-11-29T07:33:55+00:00",
-    "collection_run": 46238549432,
+    "last_completed": "2026-12-01T07:45:49+00:00",
+    "candidates_checked_through": "2026-11-30T08:31:11+00:00",
+    "collection_run": 46382315019,
     "reviewed_count": 40,
     "decisions": {
-      "defer": 31,
-      "exclude": 4,
+      "defer": 32,
+      "exclude": 3,
       "include": 5
     },
-    "remaining_candidates": 223
+    "remaining_candidates": 215
   }
 }
