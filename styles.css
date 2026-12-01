@@ -118,16 +118,24 @@ a:focus {
 
 .profile-photo {
   float: right;
-  width: min(280px, 42%);
+  width: min(360px, 44%);
   margin: 2px 0 14px 24px;
 }
 
 .profile-photo img {
   display: block;
+  box-sizing: border-box;
   width: 100%;
   height: auto;
   border: 1px solid #ddd;
   border-radius: 4px;
+}
+
+.profile-photo figcaption {
+  margin-top: 8px;
+  color: #555;
+  font-size: 0.875rem;
+  line-height: 1.45;
 }
 
 .research-interests {
