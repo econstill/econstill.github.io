@@ -8,6 +8,62 @@
     <lastBuildDate>Tue, 01 Dec 2026 16:11:24 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <item>
+      <title>Reconstructing Risk Preferences from Data</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7733462</link>
+      <guid isPermaLink="false">10.2139/ssrn.7733462</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Anastasis Kratsios, Silvana M. Pesenti, PHILIPP ZIMMERMANN. Added 02 Dec 2026. DOI registered 01 Dec 2026. Decision &amp; Social Choice / Equilibrium &amp; Mathematical Economics. We consider the problem of reconstructing risk preferences from data. Specifically, for a finite dataset consisting of contingent claims and...</description>
+    </item>
+    <item>
+      <title>Repeated Evidence and the Efficiency of Learning</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7731119</link>
+      <guid isPermaLink="false">10.2139/ssrn.7731119</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Jonghyun Park. Added 02 Dec 2026. DOI registered 30 Nov 2026. Information &amp; Contracts / Decision &amp; Social Choice. Several reports can repeat the same independent observation. When each report is treated as independent evidence, repetition changes the influence...</description>
+    </item>
+    <item>
+      <title>Volatility and the Frequency of Optimal Menu-Cost Adjustment</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7730500</link>
+      <guid isPermaLink="false">10.2139/ssrn.7730500</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Hamed Ghoddusi, Julia Eisenberg. Added 02 Dec 2026. DOI registered 30 Nov 2026. Industrial Organization Theory. Does higher volatility make firms adjust prices more often? We study a firm whose desired price follows geometric Brownian motion...</description>
+    </item>
+    <item>
+      <title>The Taste Trap How Consumer Reviews Distort Quality Investment</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7730279</link>
+      <guid isPermaLink="false">10.2139/ssrn.7730279</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Alessandro Fedele. Added 02 Dec 2026. DOI registered 30 Nov 2026. Industrial Organization Theory / Information &amp; Contracts. We investigate how biased consumer reviews affect monopolistically competitive firms' investment in the quality of experience goods. Review bias arises...</description>
+    </item>
+    <item>
+      <title>A Simple Proof of Koray’s Theorem</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7729080</link>
+      <guid isPermaLink="false">10.2139/ssrn.7729080</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Hector Hermida-Rivera. Added 02 Dec 2026. DOI registered 30 Nov 2026. Decision &amp; Social Choice. In this note, I provide a direct and self-contained proof of Koray's (2000) theorem, by which a neutral and unanimous...</description>
+    </item>
+    <item>
+      <title>Minimum Tax Rates in Markov Perfect Equilibrium</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771379</link>
+      <guid isPermaLink="false">10.2139/ssrn.7771379</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Nikolaj Moretti. Added 02 Dec 2026. DOI registered 30 Nov 2026. Game Theory &amp; Networks. Static models of tax competition suggest that a minimum tax can make even low-tax jurisdictions better off, so that the...</description>
+    </item>
+    <item>
+      <title>Market Design of Contest Platforms</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7727918</link>
+      <guid isPermaLink="false">10.2139/ssrn.7727918</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Zongsen Yang, Pin Gao, Xiao Lei, Zizhuo Wang. Added 02 Dec 2026. DOI registered 24 Nov 2026. Mechanism &amp; Market Design / Game Theory &amp; Networks. Many online platforms in gaming, fitness, and education repeatedly organize large-scale contests to excite users. We study the market design...</description>
+    </item>
+    <item>
+      <title>The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7724299</link>
+      <guid isPermaLink="false">10.2139/ssrn.7724299</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Guangyuan Yuan, Jiawen Yang, Yao Liu, Caihua Chen, Yang Zhan, Yinyu Ye. Added 02 Dec 2026. DOI registered 24 Nov 2026. Equilibrium &amp; Mathematical Economics. The Arrow–Debreu model is a foundational framework for decentralized exchange. It coordinates individual choices and market clearing through prices without...</description>
+    </item>
+    <item>
       <title>When Does Preference Dispersion Contract the Nash Bargaining Policy?</title>
       <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7684864</link>
       <guid isPermaLink="false">10.2139/ssrn.7684864</guid>
@@ -650,62 +706,6 @@
       <guid isPermaLink="false">10.2139/ssrn.7556891</guid>
       <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
       <description>Akifumi Ishihara. Added 31 Oct 2026. DOI registered 03 Oct 2026. Information &amp; Contracts / Game Theory &amp; Networks. We investigate a model of an informed expert and an uninformed decision maker, in which the expert sends cheap-talk messages...</description>
-    </item>
-    <item>
-      <title>A Measure of Preference for Early Resolution of Uncertainty</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7556890</link>
-      <guid isPermaLink="false">10.2139/ssrn.7556890</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Hengjie Ai. Added 31 Oct 2026. DOI registered 03 Oct 2026. Decision &amp; Social Choice / Equilibrium &amp; Mathematical Economics. This paper develops a measure of preference for early resolution of uncertainty (PER) that parallels the Arrow-Pratt measure of risk...</description>
-    </item>
-    <item>
-      <title>Multilateral Bargaining With Caps</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7551062</link>
-      <guid isPermaLink="false">10.2139/ssrn.7551062</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Diego Carrasco, John Hillas, Alfonso Dela Cruz. Added 31 Oct 2026. DOI registered 03 Oct 2026. Game Theory &amp; Networks. We study the Baron-Ferejohn model of multilateral bargaining when each player's share is capped. The Baron-Ferejohn outcome remains the unique...</description>
-    </item>
-    <item>
-      <title>Dynamic Matching with Abandonment: Optimal Guarantees via Static Priority Policies</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7587238</link>
-      <guid isPermaLink="false">10.2139/ssrn.7587238</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Nick Arnosti, Rad Niazadeh, Pranav Nuti, Felipe Simon. Added 30 Oct 2026. DOI registered 09 Oct 2026. Mechanism &amp; Market Design. We study stochastic dynamic matching with abandonment, a fundamental model in which agents of different types arrive over time, may...</description>
-    </item>
-    <item>
-      <title>Information Divergence and Endogenous Evolution of Asymmetric Information</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7574978</link>
-      <guid isPermaLink="false">10.2139/ssrn.7574978</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Ratna Shrestha, Gaurav Subedi, Ayush Shrestha. Added 30 Oct 2026. DOI registered 09 Oct 2026. Information &amp; Contracts. Standard theories trace information asymmetry to privately held information, heterogeneous signals, or costly information acquisition. We identify a distinct mechanism...</description>
-    </item>
-    <item>
-      <title>Dynamic Mechanism and Information Design in AI-Agent Environments: A General Analytical Framework</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7580718</link>
-      <guid isPermaLink="false">10.2139/ssrn.7580718</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Guoqiang Tian. Added 30 Oct 2026. DOI registered 08 Oct 2026. Mechanism &amp; Market Design / Information &amp; Contracts. This paper develops a general framework for dynamic mechanism and information design with AI agents, encompassing optimal contracting and integrating...</description>
-    </item>
-    <item>
-      <title>Designing the Right to Cooperate Participation and Costly Communication Networks</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7553563</link>
-      <guid isPermaLink="false">10.2139/ssrn.7553563</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Taylor Canann. Added 30 Oct 2026. DOI registered 02 Oct 2026. Game Theory &amp; Networks / Mechanism &amp; Market Design. Institutions can control who may cooperate even when they cannot freely rewrite how cooperative surplus is shared. We study a...</description>
-    </item>
-    <item>
-      <title>The Value of Knowing a Coalition Allocation-Dependent Information and Stable Burden Sharing</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7553738</link>
-      <guid isPermaLink="false">10.2139/ssrn.7553738</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Taylor Canann. Added 30 Oct 2026. DOI registered 02 Oct 2026. Game Theory &amp; Networks / Information &amp; Contracts. An institution must choose both a cooperative allocation and which coalition technologies to verify. We study this joint decision in...</description>
-    </item>
-    <item>
-      <title>Social Welfare and Price Discovery in Double Auction Markets</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7552140</link>
-      <guid isPermaLink="false">10.2139/ssrn.7552140</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Teemu Pennanen. Added 30 Oct 2026. DOI registered 02 Oct 2026. Equilibrium &amp; Mathematical Economics / Mechanism &amp; Market Design. The tendency of the double auction mechanism to drive prices to competitive equilibrium has been well documented in laboratory experiments...</description>
     </item>
   </channel>
 </rss>

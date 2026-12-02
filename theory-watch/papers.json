@@ -25,6 +25,279 @@
   },
   "papers": [
     {
+      "id": "7733462",
+      "doi": "10.2139/ssrn.7733462",
+      "title": "Reconstructing Risk Preferences from Data",
+      "authors": [
+        "Anastasis Kratsios",
+        "Silvana M. Pesenti",
+        "PHILIPP ZIMMERMANN"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7733462",
+      "topics": [
+        "Decision & Social Choice",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "We consider the problem of reconstructing risk preferences from data. Specifically, for a finite dataset consisting of contingent claims and...",
+      "indexed_at": "2026-12-01T00:09:46+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7733462",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-01T00:39:49+00:00",
+      "first_seen": "2026-12-01T16:11:24+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7733462"
+      ],
+      "fingerprint": "039ad417d62b6e0a845dbedda93f84a75a17f2e8025f7664113e4106ba7a3a4b",
+      "selection_note": "Gives finite-data compatibility conditions and Lipschitz-optimal reconstruction of convex, cash-additive risk evaluations, with monotone extensions.",
+      "reviewed_at": "2026-12-02",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7733462",
+        "https://arxiv.org/html/2611.27692v1"
+      ]
+    },
+    {
+      "id": "7731119",
+      "doi": "10.2139/ssrn.7731119",
+      "title": "Repeated Evidence and the Efficiency of Learning",
+      "authors": [
+        "Jonghyun Park"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7731119",
+      "topics": [
+        "Information & Contracts",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "Several reports can repeat the same independent observation. When each report is treated as independent evidence, repetition changes the influence...",
+      "indexed_at": "2026-11-30T19:36:21+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7731119",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-30T20:06:22+00:00",
+      "first_seen": "2026-12-01T16:11:24+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7731119"
+      ],
+      "fingerprint": "d52d4dcb2c2b8263b8943eff4482845725e5ce55fb14cde829389468dba3545c",
+      "selection_note": "Characterizes learning-rate comparisons under repeated evidence and symmetric experiments, then derives optimal source-level repetition correction.",
+      "reviewed_at": "2026-12-02",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7731119"
+      ]
+    },
+    {
+      "id": "7730500",
+      "doi": "10.2139/ssrn.7730500",
+      "title": "Volatility and the Frequency of Optimal Menu-Cost Adjustment",
+      "authors": [
+        "Hamed Ghoddusi",
+        "Julia Eisenberg"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7730500",
+      "topics": [
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "Does higher volatility make firms adjust prices more often? We study a firm whose desired price follows geometric Brownian motion...",
+      "indexed_at": "2026-11-30T19:12:54+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7730500",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-30T19:42:51+00:00",
+      "first_seen": "2026-12-01T16:11:24+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7730500"
+      ],
+      "fingerprint": "24fe9f660895b06d97a3d4d43efa258f66e48647fbf7a233f136a8f7a1ac053e",
+      "selection_note": "Derives nonmonotonic adjustment-frequency responses to volatility in a menu-cost pricing model with positive expected target-price growth and endogenous resets.",
+      "reviewed_at": "2026-12-02",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7730500"
+      ]
+    },
+    {
+      "id": "7730279",
+      "doi": "10.2139/ssrn.7730279",
+      "title": "The Taste Trap How Consumer Reviews Distort Quality Investment",
+      "authors": [
+        "Alessandro Fedele"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7730279",
+      "topics": [
+        "Industrial Organization Theory",
+        "Information & Contracts"
+      ],
+      "excerpt": "We investigate how biased consumer reviews affect monopolistically competitive firms' investment in the quality of experience goods. Review bias arises...",
+      "indexed_at": "2026-11-30T18:53:11+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7730279",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-30T19:23:12+00:00",
+      "first_seen": "2026-12-01T16:11:24+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7730279"
+      ],
+      "fingerprint": "80e169d6f5a191f6be5f4c4dc6e568e17fcf1fc91e4dc2a2f1425c480435479e",
+      "selection_note": "Characterizes quality-investment distortions from taste-biased reviews and profit effects of unilateral versus market-wide improvements in review informativeness.",
+      "reviewed_at": "2026-12-02",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7730279"
+      ]
+    },
+    {
+      "id": "7729080",
+      "doi": "10.2139/ssrn.7729080",
+      "title": "A Simple Proof of Koray’s Theorem",
+      "authors": [
+        "Hector Hermida-Rivera"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7729080",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "In this note, I provide a direct and self-contained proof of Koray's (2000) theorem, by which a neutral and unanimous...",
+      "indexed_at": "2026-11-30T15:16:27+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7729080",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-30T15:46:22+00:00",
+      "first_seen": "2026-12-01T16:11:24+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7729080"
+      ],
+      "fingerprint": "713b6c8ccec5d91c3ef962a7e373fd35cfff3b38bcee861b8c7d699e6940e200",
+      "selection_note": "Gives a direct cyclic-profile proof connecting neutrality, unanimity and universal self-selection of social choice functions to dictatorship.",
+      "reviewed_at": "2026-12-02",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7729080"
+      ]
+    },
+    {
+      "id": "7771379",
+      "doi": "10.2139/ssrn.7771379",
+      "title": "Minimum Tax Rates in Markov Perfect Equilibrium",
+      "authors": [
+        "Nikolaj Moretti"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771379",
+      "topics": [
+        "Game Theory & Networks"
+      ],
+      "excerpt": "Static models of tax competition suggest that a minimum tax can make even low-tax jurisdictions better off, so that the...",
+      "indexed_at": "2026-11-30T14:37:02+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7771379",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-30T14:37:02+00:00",
+      "first_seen": "2026-12-01T16:11:24+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7771379"
+      ],
+      "fingerprint": "dab1f7eb6ef9e85f79961c6660edf23506595367d519e45e60e473146aa19b27",
+      "selection_note": "In a local Markov-perfect equilibrium, minimum taxes can remove dynamic incentive wedges and lower the high-tax player's rate.",
+      "reviewed_at": "2026-12-02",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7771379",
+        "https://www.zew.de/fileadmin/FTP/dp/dp26057.pdf"
+      ]
+    },
+    {
+      "id": "7727918",
+      "doi": "10.2139/ssrn.7727918",
+      "title": "Market Design of Contest Platforms",
+      "authors": [
+        "Zongsen Yang",
+        "Pin Gao",
+        "Xiao Lei",
+        "Zizhuo Wang"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7727918",
+      "topics": [
+        "Mechanism & Market Design",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "Many online platforms in gaming, fitness, and education repeatedly organize large-scale contests to excite users. We study the market design...",
+      "indexed_at": "2026-11-24T19:58:11+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7727918",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-24T20:28:11+00:00",
+      "first_seen": "2026-11-25T08:42:25+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7727918"
+      ],
+      "fingerprint": "5fbe60d486c06d083ceba11421929f2de56c57c1bb3b5d33f72b36f72aae9521",
+      "selection_note": "Designs matching and token transfers that implement first-best engagement with strategic participation in a mean-field contest model.",
+      "reviewed_at": "2026-12-02",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7727918"
+      ]
+    },
+    {
+      "id": "7724299",
+      "doi": "10.2139/ssrn.7724299",
+      "title": "The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond",
+      "authors": [
+        "Guangyuan Yuan",
+        "Jiawen Yang",
+        "Yao Liu",
+        "Caihua Chen",
+        "Yang Zhan",
+        "Yinyu Ye"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7724299",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "The Arrow–Debreu model is a foundational framework for decentralized exchange. It coordinates individual choices and market clearing through prices without...",
+      "indexed_at": "2026-11-24T04:07:52+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7724299",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-24T04:07:52+00:00",
+      "first_seen": "2026-11-24T09:58:53+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7724299"
+      ],
+      "fingerprint": "c3aac83438f60df6366ea7ec80ef5ea3bcd5e2fa09f35a2fbb423b03dc927bb9",
+      "selection_note": "Derives minimax price-learning bounds for sequential Arrow-Debreu exchange and studies inventory feedback to improve market clearing.",
+      "reviewed_at": "2026-12-02",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7724299"
+      ]
+    },
+    {
       "id": "7684864",
       "doi": "10.2139/ssrn.7684864",
       "title": "When Does Preference Dispersion Contract the Nash Bargaining Policy?",
@@ -6189,17 +6462,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-01",
+  "last_selection_review": "2026-12-02",
   "review_status": {
-    "last_completed": "2026-12-01T07:45:49+00:00",
-    "candidates_checked_through": "2026-11-30T08:31:11+00:00",
-    "collection_run": 46382315019,
-    "reviewed_count": 40,
+    "last_completed": "2026-12-02T07:54:02+00:00",
+    "candidates_checked_through": "2026-12-01T16:11:24+00:00",
+    "collection_run": 46687948192,
+    "reviewed_count": 60,
     "decisions": {
-      "defer": 32,
-      "exclude": 3,
-      "include": 5
+      "exclude": 22,
+      "defer": 30,
+      "include": 8
     },
-    "remaining_candidates": 215
+    "remaining_candidates": 224
   }
 }
