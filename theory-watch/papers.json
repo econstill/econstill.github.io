@@ -25,6 +25,274 @@
   },
   "papers": [
     {
+      "id": "7741020",
+      "doi": "10.2139/ssrn.7741020",
+      "title": "The Competitive Impacts of Horizontal Mergers in the Presence of Cost Asymmetry",
+      "authors": [
+        "Cuong Hung Vuong",
+        "Edmond Baranes"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7741020",
+      "topics": [
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "Motta and Tarantino (2021) develop a general framework with symmetric …rms and show that, absent e¢ ciency gains, horizontal mergers...",
+      "indexed_at": "2026-12-02T20:48:56+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7741020",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-02T20:48:56+00:00",
+      "first_seen": "2026-12-02T21:39:38+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7741020"
+      ],
+      "fingerprint": "58394cdacf6a48b4d1a87fc127f5b3880bc006df86a7495122f0ae442270ddb6",
+      "selection_note": "Shows how cost asymmetry and within-merger investment reallocation can make profitable horizontal mergers increase industry investment and consumer surplus.",
+      "reviewed_at": "2026-12-03",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7741020"
+      ]
+    },
+    {
+      "id": "7740978",
+      "doi": "10.2139/ssrn.7740978",
+      "title": "General Allocation Problems: the Uniform Rule",
+      "authors": [
+        "Xiuxia Yin"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7740978",
+      "topics": [
+        "Mechanism & Market Design",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "This paper studies the uniform rule in general allocation problems, where an endowment is distributed among individuals with heterogeneous claims...",
+      "indexed_at": "2026-12-02T20:38:24+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7740978",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-02T20:38:24+00:00",
+      "first_seen": "2026-12-02T21:39:38+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7740978"
+      ],
+      "fingerprint": "0198b0188dbaccfcc95177fafac9bcff6b3174b869409b478737e6fd0007c5b7",
+      "selection_note": "Characterizes the uniform allocation rule through endowment monotonicity, mergeproofness and alternative combinations of fairness and consistency axioms.",
+      "reviewed_at": "2026-12-03",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7740978"
+      ]
+    },
+    {
+      "id": "7737518",
+      "doi": "10.2139/ssrn.7737518",
+      "title": "When Does a Union Have a Representative Worker?",
+      "authors": [
+        "Joshua S. Gans"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7737518",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "If voters differ in how they value a policy and how much they will pay for it, majority voting is...",
+      "indexed_at": "2026-12-02T12:41:32+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7737518",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-02T12:41:32+00:00",
+      "first_seen": "2026-12-02T21:39:38+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7737518"
+      ],
+      "fingerprint": "bbc946bd2b733f5b01f42c8e230ffcf3bb5ee532b0006da6e6cb07c3ef8683a3",
+      "selection_note": "Characterizes representative-worker aggregation in union contract voting, connecting majority acyclicity to shared relative gains and restrictions on seniority and risk preferences.",
+      "reviewed_at": "2026-12-03",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7737518"
+      ]
+    },
+    {
+      "id": "7736081",
+      "doi": "10.2139/ssrn.7736081",
+      "title": "Risk-Taking Opportunities and Friedman-Savage Preferences",
+      "authors": [
+        "Yuliyan Mitkov"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736081",
+      "topics": [
+        "Decision & Social Choice",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "Friedman and Savage (1948) proposed an ingenious explanation for why the same person can seem both risk-averse and risk-loving: utility...",
+      "indexed_at": "2026-12-02T11:08:19+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7736081",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-02T11:08:19+00:00",
+      "first_seen": "2026-12-02T21:39:38+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7736081"
+      ],
+      "fingerprint": "632b8685570ad1fec758f6ad78e36af86b2a933b6fa8e1889b08ddc46100747d",
+      "selection_note": "Derives Friedman-Savage utility shapes from income-rank competition and costly risky production, and shows how access to fair gambles changes the convex region.",
+      "reviewed_at": "2026-12-03",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7736081"
+      ]
+    },
+    {
+      "id": "7772901",
+      "doi": "10.2139/ssrn.7772901",
+      "title": "Peer Influence and Capacity Design in School Choice",
+      "authors": [
+        "Lizhong Chen"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7772901",
+      "topics": [
+        "Mechanism & Market Design",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "We use school priorities and capacities to identify whose placement each student can change under deferred acceptance while keeping her...",
+      "indexed_at": "2026-12-01T21:49:31+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7772901",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-01T21:49:31+00:00",
+      "first_seen": "2026-12-02T21:39:38+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7772901"
+      ],
+      "fingerprint": "f8267ef713d41b1b73ffd38d46af98c0e62365b00487769624b0dbf0d23169ee",
+      "selection_note": "Characterizes peer influence under deferred acceptance and the contact networks compatible with stable, strategy-proof assignment, then derives protective capacity expansions.",
+      "reviewed_at": "2026-12-03",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7772901"
+      ]
+    },
+    {
+      "id": "7771828",
+      "doi": "10.2139/ssrn.7771828",
+      "title": "CEO Compensation with Patient and Impatient Shareholders",
+      "authors": [
+        "Elyes Jouini",
+        "Rose-Anne Dana",
+        "Milo Bianchi"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771828",
+      "topics": [
+        "Information & Contracts",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "Consider a firm owned by shareholders with heterogeneous time preferences and run by a manager whose production strategy is unobservable...",
+      "indexed_at": "2026-12-01T18:54:03+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7771828",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-01T18:54:03+00:00",
+      "first_seen": "2026-12-02T21:39:38+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7771828"
+      ],
+      "fingerprint": "8363461210f9f5db04772b88e219461a8fcd9479a42abf429e6a13c7dfa2f65c",
+      "selection_note": "Establishes manager-shareholder equilibrium with heterogeneous patience and characterizes output-linked compensation that offsets intertemporal incentive differences under trading restrictions.",
+      "reviewed_at": "2026-12-03",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7771828"
+      ]
+    },
+    {
+      "id": "7715578",
+      "doi": "10.2139/ssrn.7715578",
+      "title": "Personalized Service Design",
+      "authors": [
+        "Bogyeom Lee",
+        "Hyun-Soo Ahn",
+        "Joline Uichanco"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7715578",
+      "topics": [
+        "Industrial Organization Theory",
+        "Information & Contracts"
+      ],
+      "excerpt": "Problem definition. Regulations and customer privacy concerns can limit the data firms collect, so firms often design personalized offers using...",
+      "indexed_at": "2026-11-19T19:51:07+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7715578",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-19T20:21:16+00:00",
+      "first_seen": "2026-11-20T07:22:46+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7715578"
+      ],
+      "fingerprint": "916d74e8395f3d0cf124a5f85b8cf71ca1470f2b6e24d7cbc206d2ed4e9da18d",
+      "selection_note": "Characterizes pricing and add-on service design with partial customer information, showing why observing add-on sensitivity and base valuation have asymmetric profit value.",
+      "reviewed_at": "2026-12-03",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7715578"
+      ]
+    },
+    {
+      "id": "7707218",
+      "doi": "10.2139/ssrn.7707218",
+      "title": "Inventory Integration and Price Competition in Omnichannel Retailing",
+      "authors": [
+        "Chuan He",
+        "Qihong Liu",
+        "Jie Shuai"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7707218",
+      "topics": [
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "This paper identifies an endogenous limit to inventory integration in omnichannel retail competition. We study inventory integration as a fulfillment-architecture...",
+      "indexed_at": "2026-11-19T15:05:44+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7707218",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-11-19T15:05:45+00:00",
+      "first_seen": "2026-11-20T07:22:46+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7707218"
+      ],
+      "fingerprint": "497d597b68f2c558fb36721c9b63b7741f95dd354eb5ea28556e8a7127416148",
+      "selection_note": "Derives conditions for partial inventory integration to be globally optimal because improved fulfillment and a wider competitive footprint have different equilibrium-pricing effects.",
+      "reviewed_at": "2026-12-03",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7707218"
+      ]
+    },
+    {
       "id": "7733462",
       "doi": "10.2139/ssrn.7733462",
       "title": "Reconstructing Risk Preferences from Data",
@@ -6462,17 +6730,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-02",
+  "last_selection_review": "2026-12-03",
   "review_status": {
-    "last_completed": "2026-12-02T07:54:02+00:00",
-    "candidates_checked_through": "2026-12-01T16:11:24+00:00",
-    "collection_run": 46687948192,
+    "last_completed": "2026-12-03T08:17:26+00:00",
+    "candidates_checked_through": "2026-12-02T21:39:38+00:00",
+    "collection_run": 46976505822,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 22,
-      "defer": 30,
-      "include": 8
+      "include": 8,
+      "exclude": 15,
+      "defer": 37
     },
-    "remaining_candidates": 224
+    "remaining_candidates": 235
   }
 }
