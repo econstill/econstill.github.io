@@ -25,6 +25,140 @@
   },
   "papers": [
     {
+      "id": "7746059",
+      "doi": "10.2139/ssrn.7746059",
+      "title": "A Dynamic Principal-Agent Model for Stochastic Games",
+      "authors": [
+        "Sasa Zorc"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746059",
+      "topics": [
+        "Information & Contracts",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "We provide a method for a class of dynamic contracting problems beyond the reach of existing recursive techniques: a principal...",
+      "indexed_at": "2026-12-03T18:56:03+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7746059",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-03T18:56:03+00:00",
+      "first_seen": "2026-12-04T01:09:07+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7746059"
+      ],
+      "fingerprint": "3364fc3c8ba44dfffba8acef25f2c23548d13ef142eb7bdef02555866fa42890",
+      "selection_note": "Characterizes dynamic contracting when a principal takes hidden actions without commitment, distinguishing memoryless renegotiation-proof contracts from principal-promised-value second-best recursion.",
+      "reviewed_at": "2026-12-05",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7746059"
+      ]
+    },
+    {
+      "id": "7743798",
+      "doi": "10.2139/ssrn.7743798",
+      "title": "Promotion Tournaments with a Fast Track",
+      "authors": [
+        "YOUYOU WANG",
+        "Jie Zheng"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7743798",
+      "topics": [
+        "Mechanism & Market Design",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "We study promotion tournaments with guaranteed promotion at a fast-track performance target and a separate rank-order prize for nonqualifiers. With...",
+      "indexed_at": "2026-12-03T15:47:04+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7743798",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-03T15:47:04+00:00",
+      "first_seen": "2026-12-04T01:09:07+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7743798"
+      ],
+      "fingerprint": "bd4c9ccc4a4d007c06339398c309d1a2ab1b03024cfe545b36c79775c280666f",
+      "selection_note": "Studies how fast-track qualification and rank-order promotion interact, deriving output-improving minimum standards and conditions for selective eligibility thresholds.",
+      "reviewed_at": "2026-12-05",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7743798"
+      ]
+    },
+    {
+      "id": "7780399",
+      "doi": "10.2139/ssrn.7780399",
+      "title": "A Sequential Foundation for Two-Level Nested Logit",
+      "authors": [
+        "Davide Luparello"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7780399",
+      "topics": [
+        "Decision & Social Choice",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "I show that the two-level nested logit model arises exactly from a sequential choice process in which group, subgroup, and...",
+      "indexed_at": "2026-12-03T15:25:07+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7780399",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-03T15:25:07+00:00",
+      "first_seen": "2026-12-04T01:09:07+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7780399"
+      ],
+      "fingerprint": "0116463a2ac85be2dfa3af09d8b4c95b1c6e0fc0ab8791fd2e63dd783df5fa85",
+      "selection_note": "Derives nested-logit demand from sequentially revealed independent extreme-value shocks, allowing nesting parameters below one without static random-utility ordering restrictions.",
+      "reviewed_at": "2026-12-05",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7780399",
+        "https://arxiv.org/html/2610.38098v1"
+      ]
+    },
+    {
+      "id": "7743078",
+      "doi": "10.2139/ssrn.7743078",
+      "title": "Stability and Efficiency in School Choice with Weak Priorities",
+      "authors": [
+        "Yusuke Iwase"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7743078",
+      "topics": [
+        "Mechanism & Market Design",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "In school choice, stability and efficiency are incompatible in general. We study which priorities and capacities admit a stable and...",
+      "indexed_at": "2026-12-03T14:02:21+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7743078",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-03T14:02:21+00:00",
+      "first_seen": "2026-12-04T01:09:07+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7743078"
+      ],
+      "fingerprint": "91b16f644c376f7f306927144ec6379611b2d6c26fce9d9cae1d8449cc651410",
+      "selection_note": "Identifies scarce priority reversals as an obstruction to stable, efficient school choice and gives conditional sufficiency, including a two-school characterization.",
+      "reviewed_at": "2026-12-05",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7743078"
+      ]
+    },
+    {
       "id": "7741020",
       "doi": "10.2139/ssrn.7741020",
       "title": "The Competitive Impacts of Horizontal Mergers in the Presence of Cost Asymmetry",
@@ -6730,17 +6864,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-03",
+  "last_selection_review": "2026-12-05",
   "review_status": {
-    "last_completed": "2026-12-03T08:17:26+00:00",
-    "candidates_checked_through": "2026-12-02T21:39:38+00:00",
-    "collection_run": 46976505822,
+    "last_completed": "2026-12-05T08:21:01+00:00",
+    "candidates_checked_through": "2026-12-05T07:55:33+00:00",
+    "collection_run": 47496352182,
     "reviewed_count": 60,
     "decisions": {
-      "include": 8,
-      "exclude": 15,
-      "defer": 37
+      "include": 4,
+      "defer": 45,
+      "exclude": 11
     },
-    "remaining_candidates": 235
+    "remaining_candidates": 278
   }
 }

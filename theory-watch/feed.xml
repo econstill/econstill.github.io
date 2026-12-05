@@ -8,6 +8,34 @@
     <lastBuildDate>Sat, 05 Dec 2026 07:55:33 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <item>
+      <title>A Dynamic Principal-Agent Model for Stochastic Games</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746059</link>
+      <guid isPermaLink="false">10.2139/ssrn.7746059</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Sasa Zorc. Added 05 Dec 2026. DOI registered 03 Dec 2026. Information &amp; Contracts / Game Theory &amp; Networks. We provide a method for a class of dynamic contracting problems beyond the reach of existing recursive techniques: a principal...</description>
+    </item>
+    <item>
+      <title>Promotion Tournaments with a Fast Track</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7743798</link>
+      <guid isPermaLink="false">10.2139/ssrn.7743798</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>YOUYOU WANG, Jie Zheng. Added 05 Dec 2026. DOI registered 03 Dec 2026. Mechanism &amp; Market Design / Game Theory &amp; Networks. We study promotion tournaments with guaranteed promotion at a fast-track performance target and a separate rank-order prize for nonqualifiers. With...</description>
+    </item>
+    <item>
+      <title>A Sequential Foundation for Two-Level Nested Logit</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7780399</link>
+      <guid isPermaLink="false">10.2139/ssrn.7780399</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Davide Luparello. Added 05 Dec 2026. DOI registered 03 Dec 2026. Decision &amp; Social Choice / Industrial Organization Theory. I show that the two-level nested logit model arises exactly from a sequential choice process in which group, subgroup, and...</description>
+    </item>
+    <item>
+      <title>Stability and Efficiency in School Choice with Weak Priorities</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7743078</link>
+      <guid isPermaLink="false">10.2139/ssrn.7743078</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Yusuke Iwase. Added 05 Dec 2026. DOI registered 03 Dec 2026. Mechanism &amp; Market Design / Decision &amp; Social Choice. In school choice, stability and efficiency are incompatible in general. We study which priorities and capacities admit a stable and...</description>
+    </item>
+    <item>
       <title>The Competitive Impacts of Horizontal Mergers in the Presence of Cost Asymmetry</title>
       <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7741020</link>
       <guid isPermaLink="false">10.2139/ssrn.7741020</guid>
@@ -678,34 +706,6 @@
       <guid isPermaLink="false">10.2139/ssrn.7555438</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
       <description>Masahiro Asami. Added 04 Nov 2026. DOI registered 05 Oct 2026. Decision &amp; Social Choice. Observed multi-criteria choices are often interpreted retrospectively as evidence about which criterion mattered most. Classical value analysis has long emphasized...</description>
-    </item>
-    <item>
-      <title>Heterogeneous Beliefs, Double Thresholds, and the Timing of Group Investment Decisions</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7545374</link>
-      <guid isPermaLink="false">10.2139/ssrn.7545374</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Rodrigo Cardenas. Added 04 Nov 2026. DOI registered 30 Sep 2026. Decision &amp; Social Choice / Game Theory &amp; Networks. This paper studies how disagreement within decision-making groups affects investment decisions. I develop a real options model with heterogeneous beliefs...</description>
-    </item>
-    <item>
-      <title>Due Diligence Regulation in Informal Auctions</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7666319</link>
-      <guid isPermaLink="false">10.2139/ssrn.7666319</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Orestis Vravosinos. Added 03 Nov 2026. DOI registered 30 Oct 2026. Mechanism &amp; Market Design / Information &amp; Contracts. A house purchase is for many people the largest financial decision of their lives. Yet 15-30% of American homebuyers waive...</description>
-    </item>
-    <item>
-      <title>Speed of Intervention in Algorithmic Markets: Controlling Collusion and Stability</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7577079</link>
-      <guid isPermaLink="false">10.2139/ssrn.7577079</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Tong Xie, Rene Caldentey, Martin B. Haugh. Added 03 Nov 2026. DOI registered 08 Oct 2026. Game Theory &amp; Networks / Industrial Organization Theory. Algorithmic pricing is prevalent in online marketplaces, raising concerns that learning algorithms may sustain supracompetitive outcomes. We study two sellers...</description>
-    </item>
-    <item>
-      <title>The Remarkable Efficiency of the Probabilistic Serial Mechanism</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7546440</link>
-      <guid isPermaLink="false">10.2139/ssrn.7546440</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Josué Ortega, Geng Zhao. Added 03 Nov 2026. DOI registered 01 Oct 2026. Mechanism &amp; Market Design. Is the choice of allocation mechanism irrelevant in the random assignment problem? Existing results conflict: unlike Probabilistic Serial (PS), Random...</description>
     </item>
   </channel>
 </rss>
