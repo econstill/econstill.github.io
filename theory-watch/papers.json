@@ -25,6 +25,483 @@
   },
   "papers": [
     {
+      "id": "7755860",
+      "doi": "10.2139/ssrn.7755860",
+      "title": "Revealing Objectives in Disclosure Games of Verifiable Information",
+      "authors": [
+        "Jinliang Liu"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755860",
+      "topics": [
+        "Information & Contracts",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "Allowing senders to reveal their objectives need not improve verifiable disclosure. I study a disclosure game of verfiable information in...",
+      "indexed_at": "2026-12-05T14:13:40+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7755860",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-05T14:13:40+00:00",
+      "first_seen": "2026-12-06T07:40:45+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7755860"
+      ],
+      "fingerprint": "f11d0c12e791354127c7037379899b109f081fa510a2bfa3d507f32002066504",
+      "selection_note": "Characterizes when revealing sender objectives worsens verifiable-disclosure equilibria and why mandatory revelation need not eliminate the displacement of evidence.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7755860"
+      ]
+    },
+    {
+      "id": "7751619",
+      "doi": "10.2139/ssrn.7751619",
+      "title": "Disclosure of Complex Information",
+      "authors": [
+        "Agata Farina",
+        "Kirtivardhan Singh"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7751619",
+      "topics": [
+        "Information & Contracts",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "Firms disclose proprietary information to investors through financial statements, shareholder reports, and other public communications that are often excessively complex...",
+      "indexed_at": "2026-12-05T11:53:57+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7751619",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-05T11:53:57+00:00",
+      "first_seen": "2026-12-06T07:40:45+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7751619"
+      ],
+      "fingerprint": "b0c6977376bbf90a6d7a7cd808388e4af7074d6967530336a093e984a297ef58",
+      "selection_note": "Models firms' endogenous disclosure complexity with differently sophisticated investors, characterizing strategic obfuscation and why welfare-optimal information volumes can be above or below firms' choices.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7751619"
+      ]
+    },
+    {
+      "id": "7753978",
+      "doi": "10.2139/ssrn.7753978",
+      "title": "Certification Design and Client Selection",
+      "authors": [
+        "Bin R. Chen",
+        "Ting Pei"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7753978",
+      "topics": [
+        "Information & Contracts",
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "We study a monopolistic certifier who chooses a verifiable test and a flat fee for privately informed sellers who may...",
+      "indexed_at": "2026-12-05T10:13:46+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7753978",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-05T10:13:46+00:00",
+      "first_seen": "2026-12-06T07:40:45+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7753978"
+      ],
+      "fingerprint": "b1f664fb3ef6e122d05b948379638e8a6765c05312def84d3b1401047979d8c4",
+      "selection_note": "Uses upper-tail weak majorization to characterize feasible certification demand with seller retention and derives optimal fee and client-selection structure under stated regularity.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7753978"
+      ]
+    },
+    {
+      "id": "7752578",
+      "doi": "10.2139/ssrn.7752578",
+      "title": "Evidence, Deadlines, and Delay in Litigation",
+      "authors": [
+        "Takakazu Honryo",
+        "Hidenori Takahashi"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7752578",
+      "topics": [
+        "Game Theory & Networks",
+        "Information & Contracts"
+      ],
+      "excerpt": "We develop a continuous-time model of litigation with private information about liability and gradual evidence arrival, allowing for last-minute settlements...",
+      "indexed_at": "2026-12-05T07:00:10+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7752578",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-05T07:00:10+00:00",
+      "first_seen": "2026-12-05T07:55:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7752578"
+      ],
+      "fingerprint": "81b2dadd9b495b9828c738928ab41472f5c46d84a27d68e06b95212b3f8e1a41",
+      "selection_note": "Characterizes evidence-driven litigation through attrition and waiting phases, showing why slower pretrial proceedings and a later trial date can affect settlement in opposite directions.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7752578"
+      ]
+    },
+    {
+      "id": "7753939",
+      "doi": "10.2139/ssrn.7753939",
+      "title": "Depositor Democracy in a Fragile Bank",
+      "authors": [
+        "Stylianos Papageorgiou"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7753939",
+      "topics": [
+        "Mechanism & Market Design",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "We compare ex ante depositor welfare under utilitarian and majoritarian rules governing whether a bank resumes payments after cash exhaustion...",
+      "indexed_at": "2026-12-04T20:53:11+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7753939",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-04T20:53:11+00:00",
+      "first_seen": "2026-12-05T07:55:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7753939"
+      ],
+      "fingerprint": "cea791827f8d99a33ed2db0a898d6a3c3015061e2e795dc7a10e06b07628226e",
+      "selection_note": "Compares depositor voting with utilitarian payment-resumption rules, identifying first-best implementation limits under liquidity uncertainty and gains from changing the voting franchise.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7753939"
+      ]
+    },
+    {
+      "id": "7753865",
+      "doi": "10.2139/ssrn.7753865",
+      "title": "The Largest Consistent Set in the Housing Matching Model",
+      "authors": [
+        "Claudia van Ravenswaaij",
+        "P. Jean-Jacques Herings"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7753865",
+      "topics": [
+        "Mechanism & Market Design",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "In the context of social environments and under the assumption that agents are fully farsighted, Chwe (1994) introduces the largest...",
+      "indexed_at": "2026-12-04T20:47:02+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7753865",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-04T20:47:02+00:00",
+      "first_seen": "2026-12-05T07:55:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7753865"
+      ],
+      "fingerprint": "e0f958f495f41a2f6b80822953260ae1b0d1f20f7310ffd5772c2f5a0c5ccb5d",
+      "selection_note": "Shows that farsighted housing-market stability selects top trading cycles under indirect antisymmetric weak dominance, while an alternative dominance notion can admit additional allocations.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7753865"
+      ]
+    },
+    {
+      "id": "7751801",
+      "doi": "10.2139/ssrn.7751801",
+      "title": "The Demand Side Assumes a Person: Measuring What Delegated Choice Costs Households",
+      "authors": [
+        "Simarjot Singh"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7751801",
+      "topics": [
+        "Decision & Social Choice",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "When an agent chooses a household's basket, the receipt shows what the household spent. We ask what evidence reveals how...",
+      "indexed_at": "2026-12-04T17:39:10+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7751801",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-04T17:39:10+00:00",
+      "first_seen": "2026-12-05T07:55:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7751801"
+      ],
+      "fingerprint": "d18fa6a9e1c078d23ac1942ea31c9b1edf0ae312b751c2d7b771a5e971f61dd1",
+      "selection_note": "Separates detecting and measuring delegation-induced welfare losses from choice histories, with explicit preference and price-path restrictions for homothetic and nonhomothetic demand.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7751801"
+      ]
+    },
+    {
+      "id": "7749538",
+      "doi": "10.2139/ssrn.7749538",
+      "title": "The Limits of Recommender Systems",
+      "authors": [
+        "Mingsheng Zhang"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749538",
+      "topics": [
+        "Industrial Organization Theory",
+        "Information & Contracts"
+      ],
+      "excerpt": "Recommender systems affect welfare through product discovery and sellers' pricing incentives. In a market with costly sequential search, an increasing...",
+      "indexed_at": "2026-12-04T16:58:33+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7749538",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-04T16:58:33+00:00",
+      "first_seen": "2026-12-05T07:55:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7749538"
+      ],
+      "fingerprint": "071f3aad30b4296eac2191c14a2c3ca945b9ce64a6d5e606a8fc2d20365f4917",
+      "selection_note": "Characterizes the welfare region of quality-price softmax recommendations in a two-quality sequential-search market under hazard and curvature restrictions, distinguishing finite implementations from limiting optima.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7749538",
+        "https://arxiv.org/html/2612.00886v1"
+      ]
+    },
+    {
+      "id": "7749978",
+      "doi": "10.2139/ssrn.7749978",
+      "title": "An Evolutionary Theory of Preference for Early Resolution of Uncertainty",
+      "authors": [
+        "Hengjie Ai",
+        "Qian Lin",
+        "Xianming Sun"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749978",
+      "topics": [
+        "Decision & Social Choice",
+        "Information & Contracts"
+      ],
+      "excerpt": "Several leading asset pricing models rely on investors' preference for early resolution (PER) of uncertainty, such as the long-run risks...",
+      "indexed_at": "2026-12-04T16:09:04+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7749978",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-04T16:09:04+00:00",
+      "first_seen": "2026-12-05T07:55:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7749978"
+      ],
+      "fingerprint": "1bad7c2ff92275d5e180d812e55c9fe78ecd0f110f46949a39e19dc02439360b",
+      "selection_note": "Shows how costly information acquisition can let stronger preferences for early uncertainty resolution dominate in long-run portfolio selection despite greater risk aversion.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7749978"
+      ]
+    },
+    {
+      "id": "7782759",
+      "doi": "10.2139/ssrn.7782759",
+      "title": "Profitability Constraints And Price Leadership In A Bayesian Insurance Duopoly",
+      "authors": [
+        "Tim J. Boonen",
+        "Bonsoo Koo",
+        "Fotios Mourdoukoutas",
+        "Athanasios A. Pantelous"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7782759",
+      "topics": [
+        "Industrial Organization Theory",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "An insurer's profitability requirement can change the value of announcing its premium before a competitor. We study this decision in...",
+      "indexed_at": "2026-12-04T14:02:43+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7782759",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-04T14:02:43+00:00",
+      "first_seen": "2026-12-05T07:55:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7782759"
+      ],
+      "fingerprint": "426546c31ea4ba6073c3eedf5ea2908b0d2b8f3fe1fea5d386e3396bf895fd34",
+      "selection_note": "Gives sufficient conditions for a profitability-constrained insurer to lead a Bayesian pricing duopoly, with commitment gains sensitive to targets and risk dispersion.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7782759"
+      ]
+    },
+    {
+      "id": "7783999",
+      "doi": "10.2139/ssrn.7783999",
+      "title": "Money is Memory, Credit is Forecast: Information and the Value of Credit Records",
+      "authors": [
+        "Michele Berardi"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7783999",
+      "topics": [
+        "Information & Contracts",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "Credit records are usually judged by how well they predict repayment, but they also determine who receives credit in an...",
+      "indexed_at": "2026-12-04T13:52:11+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7783999",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-04T13:52:11+00:00",
+      "first_seen": "2026-12-05T07:55:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7783999"
+      ],
+      "fingerprint": "bea585a89d2ab41d003534334a7d43a8d89ac2ca80042394973d3ea1a4635362",
+      "selection_note": "Compares credit records by allocation surplus in a life-cycle money economy, showing why better repayment prediction need not yield more valuable information.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7783999"
+      ]
+    },
+    {
+      "id": "7747938",
+      "doi": "10.2139/ssrn.7747938",
+      "title": "Competing over Transparency in a Stackelberg Duopoly",
+      "authors": [
+        "Hiroki Arato",
+        "Tomoya Nakamura"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7747938",
+      "topics": [
+        "Industrial Organization Theory",
+        "Information & Contracts"
+      ],
+      "excerpt": "We study a Stackelberg duopoly with private demand signals. The leader conceals its output and the follower monitors it, at...",
+      "indexed_at": "2026-12-04T12:58:03+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7747938",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-04T12:58:03+00:00",
+      "first_seen": "2026-12-05T07:55:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7747938"
+      ],
+      "fingerprint": "3a7a07490d53a5afcb3f2f5d8dee0e1a434bed483c8d19ac71df854e3ce4efa2",
+      "selection_note": "In affine equilibria of a Stackelberg duopoly, derives when follower monitoring defeats concealment yet reduces welfare, distinguishing surplus losses from investment costs.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7747938"
+      ]
+    },
+    {
+      "id": "7746120",
+      "doi": "10.2139/ssrn.7746120",
+      "title": "Convergence in Course Allocation The Role of Schedule Constraints",
+      "authors": [
+        "Antonio Romero-Medina",
+        "Matteo Maria Triossi Verondini"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746120",
+      "topics": [
+        "Mechanism & Market Design",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "We study course allocation through a process in which students seek their mostpreferred available bundles and courses consider applicants according...",
+      "indexed_at": "2026-12-04T11:14:48+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7746120",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-04T11:14:48+00:00",
+      "first_seen": "2026-12-05T07:55:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7746120"
+      ],
+      "fingerprint": "db93ff64d137fede3e4310f84151bc5865af2ea047d71f5c8488b84f97322d52",
+      "selection_note": "Under stated course-dropping and feasible-addition preferences, characterizes schedule constraints guaranteeing best-response convergence, distinguishes improving-response dynamics, and studies capacity remedies.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7746120"
+      ]
+    },
+    {
+      "id": "7746939",
+      "doi": "10.2139/ssrn.7746939",
+      "title": "Peer Pressure and Peer Effects in Networks",
+      "authors": [
+        "Diego San Román",
+        "Kenan Huremovic"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746939",
+      "topics": [
+        "Game Theory & Networks",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "We study peer effects in networks where agents can exert costly peer pressure that directly influences others' incentives. We develop...",
+      "indexed_at": "2026-12-04T07:30:55+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7746939",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-04T07:30:55+00:00",
+      "first_seen": "2026-12-05T07:55:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7746939"
+      ],
+      "fingerprint": "c3d48389e95b05a025667d404f17e8c914c86448d48f2e1970eaba443bf17928",
+      "selection_note": "Characterizes peer-pressure and effort equilibrium across two networks under spectral bounds, linking endogenous targeting to effort amplification and underprovision relative to a constrained planner.",
+      "reviewed_at": "2026-12-06",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7746939",
+        "https://sites.google.com/site/kenanhuremovic/research",
+        "https://www.dropbox.com/scl/fi/jswpahqu5y6nvp0yxb7ki/PeerPressure.pdf?dl=1&rlkey=4o828t79akccmp7o1ii61tzp5"
+      ]
+    },
+    {
       "id": "7746059",
       "doi": "10.2139/ssrn.7746059",
       "title": "A Dynamic Principal-Agent Model for Stochastic Games",
@@ -6864,17 +7341,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-05",
+  "last_selection_review": "2026-12-06",
   "review_status": {
-    "last_completed": "2026-12-05T08:21:01+00:00",
-    "candidates_checked_through": "2026-12-05T07:55:33+00:00",
-    "collection_run": 47496352182,
+    "last_completed": "2026-12-06T18:39:33+00:00",
+    "candidates_checked_through": "2026-12-06T07:40:45+00:00",
+    "collection_run": 47623975742,
     "reviewed_count": 60,
     "decisions": {
-      "include": 4,
-      "defer": 45,
-      "exclude": 11
+      "exclude": 21,
+      "defer": 25,
+      "include": 14
     },
-    "remaining_candidates": 278
+    "remaining_candidates": 258
   }
 }
