@@ -25,6 +25,40 @@
   },
   "papers": [
     {
+      "id": "7737698",
+      "doi": "10.2139/ssrn.7737698",
+      "title": "Context-dependent Perceptions and Decision Making",
+      "authors": [
+        "Keyu Wu"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7737698",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "Most decisions are made based on perceived information about available options, yet the same information is often perceived or evaluated...",
+      "indexed_at": "2026-12-03T07:49:12+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7737698",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-03T07:49:12+00:00",
+      "first_seen": "2026-12-04T01:09:07+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7737698"
+      ],
+      "fingerprint": "85c998c369350ebe406c671bc0ff8fd384fc62cea60634fc62eb83d0681b23ed",
+      "selection_note": "Models contextual perception through a distinguishability-weighted combination of assimilation and contrast, deriving conditional comparative statics for uncertainty and value differences.",
+      "reviewed_at": "2026-12-07",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7737698",
+        "https://sites.google.com/view/keyuwu/research",
+        "https://www.dropbox.com/scl/fi/j9ljanj3fqtbh4u8fxfe9/JMP_KeyuWu_latest.pdf?rlkey=2kn6qe2d02izwgkpd6od8funh&dl=1"
+      ]
+    },
+    {
       "id": "7755860",
       "doi": "10.2139/ssrn.7755860",
       "title": "Revealing Objectives in Disclosure Games of Verifiable Information",
@@ -7341,17 +7375,16 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-06",
+  "last_selection_review": "2026-12-07",
   "review_status": {
-    "last_completed": "2026-12-06T18:39:33+00:00",
-    "candidates_checked_through": "2026-12-06T07:40:45+00:00",
-    "collection_run": 47623975742,
+    "last_completed": "2026-12-07T09:35:33+00:00",
+    "candidates_checked_through": "2026-12-07T08:21:46+00:00",
+    "collection_run": 47779560237,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 21,
-      "defer": 25,
-      "include": 14
+      "defer": 59,
+      "include": 1
     },
-    "remaining_candidates": 258
+    "remaining_candidates": 257
   }
 }
