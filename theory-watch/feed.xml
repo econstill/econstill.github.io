@@ -5,7 +5,7 @@
     <link>https://econstill.github.io/theory-watch/</link>
     <description>Content-screened microeconomic-theory selections, newest additions first. Feed publication dates are selection dates, not SSRN posting dates. Discovery runs daily; selections have no daily quota. Not peer review.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:21:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:59:02 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <item>
       <title>Context-dependent Perceptions and Decision Making</title>
@@ -83,13 +83,6 @@
       <guid isPermaLink="false">10.2139/ssrn.7782759</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <description>Tim J. Boonen, Bonsoo Koo, Fotios Mourdoukoutas, Athanasios A. Pantelous. Added 06 Dec 2026. DOI registered 04 Dec 2026. Industrial Organization Theory / Game Theory &amp; Networks. An insurer's profitability requirement can change the value of announcing its premium before a competitor. We study this decision in...</description>
-    </item>
-    <item>
-      <title>Money is Memory, Credit is Forecast: Information and the Value of Credit Records</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7783999</link>
-      <guid isPermaLink="false">10.2139/ssrn.7783999</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Michele Berardi. Added 06 Dec 2026. DOI registered 04 Dec 2026. Information &amp; Contracts / Equilibrium &amp; Mathematical Economics. Credit records are usually judged by how well they predict repayment, but they also determine who receives credit in an...</description>
     </item>
     <item>
       <title>Competing over Transparency in a Stackelberg Duopoly</title>
@@ -706,6 +699,13 @@
       <guid isPermaLink="false">10.2139/ssrn.7681784</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <description>Bharadwaj Kannan, Roberto Pinheiro, Jan-Peter Siedlarek. Added 10 Nov 2026. DOI registered 09 Nov 2026. Industrial Organization Theory. We study how firm size and market concentration drive price dispersion and margins in a market with information frictions. We...</description>
+    </item>
+    <item>
+      <title>Allowing for Heterogeneous Preferences on Unobserved Quality in Random Coefficient Demand Models</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7569998</link>
+      <guid isPermaLink="false">10.2139/ssrn.7569998</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Kyoo il Kim, Amil Petrin, Amit Gandhi, Mons Chan. Added 10 Nov 2026. DOI registered 06 Oct 2026. Equilibrium &amp; Mathematical Economics / Industrial Organization Theory. We study a generalization of the BLP random coefficient demand model in which consumers have heterogeneous tastes for unobserved product...</description>
     </item>
   </channel>
 </rss>
