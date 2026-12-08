@@ -7377,13 +7377,12 @@
   "curation_version": "micro-theory-curated-1",
   "last_selection_review": "2026-12-07",
   "review_status": {
-    "last_completed": "2026-12-07T09:35:33+00:00",
+    "last_completed": "2026-12-08T07:42:00+00:00",
     "candidates_checked_through": "2026-12-07T08:21:46+00:00",
     "collection_run": 47779560237,
     "reviewed_count": 60,
     "decisions": {
-      "defer": 59,
-      "include": 1
+      "defer": 60
     },
     "remaining_candidates": 257
   }
