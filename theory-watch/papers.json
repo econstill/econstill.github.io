@@ -25,6 +25,174 @@
   },
   "papers": [
     {
+      "id": "7760961",
+      "doi": "10.2139/ssrn.7760961",
+      "title": "Killer Acquisitions and Social Welfare: The Role of Product Substitutability and R&D Costs",
+      "authors": [
+        "Yukinari Hayashi"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7760961",
+      "topics": [
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "This paper analyzes the effects of acquisitions of drug-discovery biotech startup by incumbent pharmaceutical firms on R&D incentives and social...",
+      "indexed_at": "2026-12-08T09:37:44+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7760961",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-08T09:37:44+00:00",
+      "first_seen": "2026-12-08T10:59:02+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7760961"
+      ],
+      "fingerprint": "ab547b4db5435b27e0ccdb7c3da84bb4628706c4b1f7197202ce8d0901db79d3",
+      "selection_note": "Uses a three-stage differentiated-Cournot model to separate R&D-cost savings from cannibalization incentives, identifying when terminating a project raises total welfare while reducing consumer surplus.",
+      "reviewed_at": "2026-12-09",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7760961"
+      ]
+    },
+    {
+      "id": "7756818",
+      "doi": "10.2139/ssrn.7756818",
+      "title": "When is an Ambiguous Platform Just a Lottery?",
+      "authors": [
+        "Daeseok Kim"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7756818",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "Ambiguous political platforms may be represented either as feasible policy sets or as lotteries over policies. We ask when these...",
+      "indexed_at": "2026-12-08T08:13:37+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7756818",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-08T08:13:37+00:00",
+      "first_seen": "2026-12-08T10:59:02+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7756818"
+      ],
+      "fingerprint": "3f7cb2aae92933da5b2b91f7a4b2e45e6810625b3b2891d54bc87cf394612974",
+      "selection_note": "Characterizes when interval-valued political platforms and common policy lotteries induce identical spatial-voter rankings, and distinguishes individual representation from majority stability under specified loss and ambiguity weights.",
+      "reviewed_at": "2026-12-09",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7756818"
+      ]
+    },
+    {
+      "id": "7754762",
+      "doi": "10.2139/ssrn.7754762",
+      "title": "Strategic Pricing and Quality Decisions in Nonprofit versus For-profit Markets: The Role of Consumer Heterogeneity",
+      "authors": [
+        "Peng Wang",
+        "Charles Weinberg"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7754762",
+      "topics": [
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "There exist various explanations for the quality and price differences between for-profit businesses (FPs) and their nonprofit organizations competitors (NPOs)...",
+      "indexed_at": "2026-12-08T07:23:21+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7754762",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-08T07:23:21+00:00",
+      "first_seen": "2026-12-08T10:59:02+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7754762"
+      ],
+      "fingerprint": "f43742d14bda7cb8600fcf8ab978dba94a5e97cbc00a4e4dfe71fcd4f8ab7848",
+      "selection_note": "Studies price-quality competition between nonprofit and for-profit providers, showing how heterogeneous quality valuations and the nonprofit's priorities can reverse their equilibrium quality and price rankings.",
+      "reviewed_at": "2026-12-09",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7754762"
+      ]
+    },
+    {
+      "id": "7759298",
+      "doi": "10.2139/ssrn.7759298",
+      "title": "Algorithmic Price-Driven Curation",
+      "authors": [
+        "Ming Hu",
+        "Wentao Lu",
+        "Ozge Sahin"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7759298",
+      "topics": [
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "Online marketplaces such as Amazon often feature one seller's offer as the default, with competing offers available through an extra...",
+      "indexed_at": "2026-12-07T17:45:01+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7759298",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-07T17:45:01+00:00",
+      "first_seen": "2026-12-08T10:59:02+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7759298"
+      ],
+      "fingerprint": "132907dac2b049599a81a663d33e8fa4400ba40fdba2c0f85a6df17340513737",
+      "selection_note": "Characterizes prices sustained by platform curation with costly consumer comparison, distinguishing deterministic from dispersed seller pricing and showing why minimum-exposure regulation need not benefit consumers.",
+      "reviewed_at": "2026-12-09",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7759298"
+      ]
+    },
+    {
+      "id": "7793958",
+      "doi": "10.2139/ssrn.7793958",
+      "title": "Stable Leadership and Coups in Political Networks",
+      "authors": [
+        "Matthew O. Jackson",
+        "Shahir Safi",
+        "Konstantin Sonin"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7793958",
+      "topics": [
+        "Game Theory & Networks",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "Power often changes hands not through elections but through a \"coup\" within a limited elite. In a military junta, parliamentary...",
+      "indexed_at": "2026-12-07T16:59:57+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7793958",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-07T16:59:57+00:00",
+      "first_seen": "2026-12-08T10:59:02+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7793958"
+      ],
+      "fingerprint": "691b02f4a364b6e0d44e362b540799472e7a91b52ea3a4e9f4f34df164b764c9",
+      "selection_note": "With distance-based preferences and absolute-majority challenges, derives network conditions for coup-stable leadership and conditional robustness contrasts between trees and core-periphery networks.",
+      "reviewed_at": "2026-12-09",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7793958",
+        "https://arxiv.org/html/2612.10120v1",
+        "https://web.stanford.edu/~jacksonm/papersarticles.html"
+      ]
+    },
+    {
       "id": "7737698",
       "doi": "10.2139/ssrn.7737698",
       "title": "Context-dependent Perceptions and Decision Making",
@@ -7342,15 +7510,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-07",
+  "last_selection_review": "2026-12-09",
   "review_status": {
-    "last_completed": "2026-12-08T07:42:00+00:00",
-    "candidates_checked_through": "2026-12-07T08:21:46+00:00",
-    "collection_run": 47779560237,
+    "last_completed": "2026-12-09T07:47:05+00:00",
+    "candidates_checked_through": "2026-12-08T10:59:02+00:00",
+    "collection_run": 48045043739,
     "reviewed_count": 60,
     "decisions": {
-      "defer": 60
+      "include": 5,
+      "defer": 29,
+      "exclude": 26
     },
-    "remaining_candidates": 257
+    "remaining_candidates": 270
   }
 }
