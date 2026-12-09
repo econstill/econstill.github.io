@@ -6,22 +6,22 @@
   "archive_kind": "selected_papers",
   "selection": "Content-screened microeconomic-theory selections; automatic discovery alone never authorizes publication",
   "rule_version": "semantic-3.0-micro-candidates",
-  "last_successful_check": "2026-12-08T10:59:02+00:00",
+  "last_successful_check": "2026-12-09T11:32:49+00:00",
   "screening": {
-    "retrieved": 246,
-    "included": 12,
-    "review": 53,
-    "excluded": 801,
-    "cached": 333
+    "retrieved": 271,
+    "included": 23,
+    "review": 70,
+    "excluded": 1016,
+    "cached": 549
   },
   "coverage_start": "2026-09-30",
   "last_collection": {
-    "from": "2026-12-05",
-    "through": "2026-12-08",
+    "from": "2026-12-06",
+    "through": "2026-12-09",
     "date_field": "deposit",
-    "records_checked": 866,
-    "new_matches": 43,
-    "changed_matches": 1
+    "records_checked": 1109,
+    "new_matches": 48,
+    "changed_matches": 0
   },
   "papers": [
     {
