@@ -25,6 +25,483 @@
   },
   "papers": [
     {
+      "id": "7764998",
+      "doi": "10.2139/ssrn.7764998",
+      "title": "The Role of Patience in Strategic Experimentation",
+      "authors": [
+        "Shraman Banerjee",
+        "Soumik Saha"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7764998",
+      "topics": [
+        "Information & Contracts",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "We study strategic experimentation between two players with identical experimentation technologies and instantaneous payoffs but different discount rates. We establish...",
+      "indexed_at": "2026-12-09T10:33:21+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7764998",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T10:33:21+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7764998"
+      ],
+      "fingerprint": "52f91c6bf5328c48d2cda937855ce4e81f6c56401e5e10360f863c57dab8680c",
+      "selection_note": "Studies experimentation with unequal discount rates, separating the threshold for cutoff equilibria from non-cutoff Markov equilibria and identifying how patience heterogeneity changes experimentation and welfare.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7764998"
+      ]
+    },
+    {
+      "id": "7763878",
+      "doi": "10.2139/ssrn.7763878",
+      "title": "Revealed Preference and Probabilistic Sophistication on General State Spaces: A Cumulative Dominance Approach",
+      "authors": [
+        "Martin Egozcue"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7763878",
+      "topics": [
+        "Decision & Social Choice",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "We characterize when incomplete revealed comparisons between simple acts on an arbitrary state space admit a probabilistically sophisticated weak-order rationalization...",
+      "indexed_at": "2026-12-09T08:17:20+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7763878",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T08:17:20+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7763878"
+      ],
+      "fingerprint": "5cc3acc94e7a9f15ecc54142eee640ed89ea11d16a4c7c6714355fdbf3fcd0be",
+      "selection_note": "Characterizes probabilistically sophisticated rationalizations of incomplete act comparisons, distinguishing finite-algebra tests from general-state-space rationalization and giving computational limits for finite data.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7763878"
+      ]
+    },
+    {
+      "id": "7760699",
+      "doi": "10.2139/ssrn.7760699",
+      "title": "Consumption Inertia, Peer Comparisons, and Downside Risk",
+      "authors": [
+        "Kyoung Jin Choi",
+        "Junkee Jeon"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7760699",
+      "topics": [
+        "Game Theory & Networks",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We study a mean field consumption and investment game in which households incur costs for revising living standards relative to...",
+      "indexed_at": "2026-12-09T06:31:41+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7760699",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T06:31:41+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7760699"
+      ],
+      "fingerprint": "6df7360feeb72c0f82c4b40b1ae65ca4accff6252ff9ebd6ea0ff13743cbba54",
+      "selection_note": "Establishes weak-interaction equilibrium existence for peer-dependent consumption adjustment, exact finite-group implementation under common risk, and local limits of individual-model risk calibration.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7760699",
+        "https://arxiv.org/html/2610.16019v2"
+      ]
+    },
+    {
+      "id": "7764478",
+      "doi": "10.2139/ssrn.7764478",
+      "title": "Electoral Competition with Information Campaigns",
+      "authors": [
+        "Giovanni Andreottola",
+        "Barton E. Lee",
+        "Ephraim Shimko"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7764478",
+      "topics": [
+        "Information & Contracts",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "Can electoral competition induce parties to provide policy-relevant information to voters, even when the parties collectively prefer not to? We...",
+      "indexed_at": "2026-12-09T05:04:23+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7764479",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T05:06:56+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7764478",
+        "7764479"
+      ],
+      "fingerprint": "14214fc0551ad76bac05a8f65bf32ce78bd42129ccd6068cea20445a6c29e395",
+      "selection_note": "In a binary-state electoral model, shows how commitment to platforms sustains informative campaigns, while revision flexibility permits uninformative equilibria.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7764479",
+        "https://api.crossref.org/works/10.2139/ssrn.7764478",
+        "https://www.research-collection.ethz.ch/server/api/core/bitstreams/ed0968f6-b961-4600-8352-18cbb7ead41e/content"
+      ]
+    },
+    {
+      "id": "7760880",
+      "doi": "10.2139/ssrn.7760880",
+      "title": "Limiting Manipulation in Stable Matching",
+      "authors": [
+        "Zishuo Zhang"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7760880",
+      "topics": [
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "Can one stable matching rule protect agents whenever some stable rule could protect them? I study balanced one-to-one markets in...",
+      "indexed_at": "2026-12-09T03:47:41+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7760880",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T03:47:41+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7760880"
+      ],
+      "fingerprint": "c7e5fa0fee4a663ae4666262397aa42a61cd956437de50fada7315544befe736",
+      "selection_note": "Characterizes sharp rank-probability manipulation bounds for lotteries over stable matchings, showing how protecting profiles that admit truthful implementation changes the attainable full-domain guarantees.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7760880"
+      ]
+    },
+    {
+      "id": "7767979",
+      "doi": "10.2139/ssrn.7767979",
+      "title": "Crowded Execution under Singular Price Impact",
+      "authors": [
+        "Letao Ouyang"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7767979",
+      "topics": [
+        "Game Theory & Networks",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "When several traders execute overlapping positions over a common horizon under transient price impact, trading ahead of competitors lowers execution...",
+      "indexed_at": "2026-12-08T21:45:14+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7767979",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-08T21:45:14+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7767979"
+      ],
+      "fingerprint": "117f21a53c3cd4b53b861c7e5746b4cecafaf1b1aa72ac689e0febd0d229a98a",
+      "selection_note": "With convex, nonincreasing singular impact kernels, constructs the unique equilibrium in predetermined trading schedules and quantifies coordination losses.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7767979",
+        "https://raw.githubusercontent.com/130U/RESEARCH-Crowded-Execution-under-Singular-Price-Impact/main/paper/source/manuscript.tex"
+      ]
+    },
+    {
+      "id": "7765659",
+      "doi": "10.2139/ssrn.7765659",
+      "title": "More Capable Agents, Worse for Consumers? Strategic Seller Access and Competition in LLM Agentic Shopping",
+      "authors": [
+        "Ziqian Ding",
+        "Runshan Fu",
+        "Zhaohui (Zoey) Jiang",
+        "Kannan Srinivasan"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7765659",
+      "topics": [
+        "Industrial Organization Theory",
+        "Information & Contracts"
+      ],
+      "excerpt": "LLM shopping agents can help consumers discover products, assess product fit, and increasingly purchase on their behalf. However, we show...",
+      "indexed_at": "2026-12-08T19:16:41+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7765659",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-08T19:16:41+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7765659"
+      ],
+      "fingerprint": "58922edfa4a9be38b0e9a6e536e64238da24ab5f20e23bf0bf5291f43fcdfc6f",
+      "selection_note": "Models sellers' endogenous access and pricing choices under shopping agents, explaining how withheld access and differentiated product information can overturn consumer benefits from better advice or delegation.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7765659"
+      ]
+    },
+    {
+      "id": "7764220",
+      "doi": "10.2139/ssrn.7764220",
+      "title": "Delegation and Oversight: The Design of AI Products",
+      "authors": [
+        "Johann Caro-Burnett"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7764220",
+      "topics": [
+        "Information & Contracts",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "AI products combine richer interfaces with higher autonomy. I study how an AI provider designs and prices a product line...",
+      "indexed_at": "2026-12-08T18:46:31+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7764220",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-08T18:46:31+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7764220"
+      ],
+      "fingerprint": "51db41e098bd85484b98de9dc5137e8f03f116f7b0802cca2077db0a593246bb",
+      "selection_note": "Characterizes optimal deterministic AI product menus under regularity conditions, linking interface quality, autonomy limits and user information rents in a two-stage screening problem.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7764220",
+        "https://arxiv.org/html/2611.37517v1"
+      ]
+    },
+    {
+      "id": "7764061",
+      "doi": "10.2139/ssrn.7764061",
+      "title": "Cost Evidence and Welfare in Optimal Procurement",
+      "authors": [
+        "Patrick W. Schmitz"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7764061",
+      "topics": [
+        "Mechanism & Market Design",
+        "Information & Contracts"
+      ],
+      "excerpt": "A buyer seeks to procure a good or service from one of two ex ante identical suppliers who privately know...",
+      "indexed_at": "2026-12-08T17:38:38+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7764061",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-08T17:38:38+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7764061"
+      ],
+      "fingerprint": "7517e9309c4828af968c0a5faca6989baf894d746c2d67cb2732671fd020b6ed",
+      "selection_note": "Characterizes optimal procurement with private cost evidence, showing how evidence can increase buyer profit yet distort supplier selection and reduce total surplus.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7764061"
+      ]
+    },
+    {
+      "id": "7798138",
+      "doi": "10.2139/ssrn.7798138",
+      "title": "Procurement Contracts and Buyer Power: Insights from Hotelling",
+      "authors": [
+        "GianCarlo Moschini",
+        "T. Jake Smith"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7798138",
+      "topics": [
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "We study a Hotelling duopsony model of price discrimination and procurement contracts. Suppliers are distributed along a linear segment of...",
+      "indexed_at": "2026-12-08T15:46:02+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7798138",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-08T15:46:02+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7798138"
+      ],
+      "fingerprint": "2e2d2275a18a212db7bb92c53963474ea7be101d20fc124ac7771971276c2d70",
+      "selection_note": "In Hotelling duopsony, separates conduct and supplier-composition markdowns from cash-price-referencing contracts and identifies a contracting externality; the contract-share ceiling is conditional on symmetric interior equilibrium.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7798138"
+      ]
+    },
+    {
+      "id": "7797581",
+      "doi": "10.2139/ssrn.7797581",
+      "title": "Strategic Yield Experiment",
+      "authors": [
+        "Tao Lu"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797581",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "excerpt": "Technological advances increasingly allow manufacturers to calibrate yield assessment and share predictive data with downstream buyers before mass production. Motivated...",
+      "indexed_at": "2026-12-08T15:28:55+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7797581",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-08T15:28:55+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7797581"
+      ],
+      "fingerprint": "d753bda2db1c2c15afbed68426c7059b3b0dd54b03cf68d6f9015395f57f7390",
+      "selection_note": "Studies a supplier's yield-information experiment, showing how buyer participation and precautionary ordering jointly determine disclosure incentives and how payment terms can reduce the resulting information friction.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7797581"
+      ]
+    },
+    {
+      "id": "7762559",
+      "doi": "10.2139/ssrn.7762559",
+      "title": "A Finite Revealed Preference Characterization of Probabilistic Sophistication",
+      "authors": [
+        "Martin Egozcue"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7762559",
+      "topics": [
+        "Decision & Social Choice",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "Echenique (2020, p. 310) identifies the revealed preference characterization of probabilistic sophistication as an open problem. We provide a necessary...",
+      "indexed_at": "2026-12-08T14:57:26+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7762559",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-08T14:57:26+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7762559"
+      ],
+      "fingerprint": "cab6b16ef59672ac90589311f812352c8c0d48cd71ae1c633e34db1cba9ad152",
+      "selection_note": "Gives a finite-data revealed-preference test for probabilistic sophistication on linear budgets, using event-probability partitions and graph acyclicity without imposing expected utility or risk aversion.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7762559"
+      ]
+    },
+    {
+      "id": "7762418",
+      "doi": "10.2139/ssrn.7762418",
+      "title": "Smooth Truth Serum Mechanisms: Two-Player Characterization, Equilibrium Non-Domination, and Information Sensitivity",
+      "authors": [
+        "Jaksa Cvitanic",
+        "Drazen Prelec",
+        "Hrvoje Sikic",
+        "Sonja Radas"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7762418",
+      "topics": [
+        "Mechanism & Market Design",
+        "Information & Contracts"
+      ],
+      "excerpt": "We construct mechanisms of Bayesian Truth Serum (BTS) type for eliciting honest answers and predictions on the distribution of the...",
+      "indexed_at": "2026-12-08T14:37:06+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7762418",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-08T14:37:06+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7762418"
+      ],
+      "fingerprint": "426e798b6d6b188bb3205d27739dcf041f527439e82db10da105237ec128cab0",
+      "selection_note": "Characterizes smooth peer-prediction payments under exchangeable types and constructs truthful Bayesian equilibria that no dishonest finite-payoff equilibrium Pareto-improves ex ante.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7762418",
+        "https://arxiv.org/html/2611.38434v1"
+      ]
+    },
+    {
+      "id": "7758538",
+      "doi": "10.2139/ssrn.7758538",
+      "title": "Second-best Compromise Rules",
+      "authors": [
+        "Xi Yang"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7758538",
+      "topics": [
+        "Mechanism & Market Design",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "Two agents with opposing favorite alternatives privately value a common compromise. Under independent uniform compromise valuations and equal welfare weights...",
+      "indexed_at": "2026-12-08T10:18:56+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7758538",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-08T10:18:56+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7758538"
+      ],
+      "fingerprint": "104b17f940766081a35d89e693ff76b532429eff9c76c49987108f53990776dc",
+      "selection_note": "For two agents with independent uniform compromise values and equal welfare weights, solves welfare-maximizing no-transfer BIC compromise and distinguishes uniquely determined allocation components from multiple optimal implementations.",
+      "reviewed_at": "2026-12-10",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7758538"
+      ]
+    },
+    {
       "id": "7760961",
       "doi": "10.2139/ssrn.7760961",
       "title": "Killer Acquisitions and Social Welfare: The Role of Product Substitutability and R&D Costs",
@@ -7510,17 +7987,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-09",
+  "last_selection_review": "2026-12-10",
   "review_status": {
-    "last_completed": "2026-12-09T07:47:05+00:00",
-    "candidates_checked_through": "2026-12-08T10:59:02+00:00",
-    "collection_run": 48045043739,
+    "last_completed": "2026-12-10T07:42:08+00:00",
+    "candidates_checked_through": "2026-12-09T11:32:49+00:00",
+    "collection_run": 48292311160,
     "reviewed_count": 60,
     "decisions": {
-      "include": 5,
+      "include": 14,
       "defer": 29,
-      "exclude": 26
+      "exclude": 17
     },
-    "remaining_candidates": 270
+    "remaining_candidates": 287
   }
 }
