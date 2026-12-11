@@ -6,22 +6,22 @@
   "archive_kind": "selected_papers",
   "selection": "Content-screened microeconomic-theory selections; automatic discovery alone never authorizes publication",
   "rule_version": "semantic-3.0-micro-candidates",
-  "last_successful_check": "2026-12-10T14:32:07+00:00",
+  "last_successful_check": "2026-12-11T15:14:40+00:00",
   "screening": {
-    "retrieved": 247,
-    "included": 31,
-    "review": 100,
-    "excluded": 1574,
-    "cached": 1154
+    "retrieved": 229,
+    "included": 35,
+    "review": 96,
+    "excluded": 1843,
+    "cached": 1352
   },
   "coverage_start": "2026-09-30",
   "last_collection": {
-    "from": "2026-12-07",
-    "through": "2026-12-10",
+    "from": "2026-12-08",
+    "through": "2026-12-11",
     "date_field": "deposit",
-    "records_checked": 1705,
-    "new_matches": 35,
-    "changed_matches": 2
+    "records_checked": 1974,
+    "new_matches": 29,
+    "changed_matches": 1
   },
   "papers": [
     {
@@ -1273,40 +1273,6 @@
       "review_level": "abstract_and_source",
       "review_sources": [
         "https://api.crossref.org/works/10.2139/ssrn.7747938"
-      ]
-    },
-    {
-      "id": "7746120",
-      "doi": "10.2139/ssrn.7746120",
-      "title": "Convergence in Course Allocation The Role of Schedule Constraints",
-      "authors": [
-        "Antonio Romero-Medina",
-        "Matteo Maria Triossi Verondini"
-      ],
-      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746120",
-      "topics": [
-        "Mechanism & Market Design",
-        "Game Theory & Networks"
-      ],
-      "excerpt": "We study course allocation through a process in which students seek their mostpreferred available bundles and courses consider applicants according...",
-      "indexed_at": "2026-12-04T11:14:48+00:00",
-      "selection_reason": "Content-screened selection",
-      "has_abstract": true,
-      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7746120",
-      "jel_codes": [],
-      "posted_date": null,
-      "source_metadata_updated_at": "2026-12-04T11:14:48+00:00",
-      "first_seen": "2026-12-05T07:55:33+00:00",
-      "record_updated_at": null,
-      "ssrn_ids": [
-        "7746120"
-      ],
-      "fingerprint": "db93ff64d137fede3e4310f84151bc5865af2ea047d71f5c8488b84f97322d52",
-      "selection_note": "Under stated course-dropping and feasible-addition preferences, characterizes schedule constraints guaranteeing best-response convergence, distinguishes improving-response dynamics, and studies capacity remedies.",
-      "reviewed_at": "2026-12-06",
-      "review_level": "abstract_and_source",
-      "review_sources": [
-        "https://api.crossref.org/works/10.2139/ssrn.7746120"
       ]
     },
     {

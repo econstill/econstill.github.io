@@ -5,7 +5,7 @@
     <link>https://econstill.github.io/theory-watch/</link>
     <description>Content-screened microeconomic-theory selections, newest additions first. Feed publication dates are selection dates, not SSRN posting dates. Discovery runs daily; selections have no daily quota. Not peer review.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:32:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:14:40 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <item>
       <title>Certainty as a Second Best: A Theory of Capitalization</title>
@@ -265,13 +265,6 @@
       <guid isPermaLink="false">10.2139/ssrn.7747938</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <description>Hiroki Arato, Tomoya Nakamura. Added 06 Dec 2026. DOI registered 04 Dec 2026. Industrial Organization Theory / Information &amp; Contracts. We study a Stackelberg duopoly with private demand signals. The leader conceals its output and the follower monitors it, at...</description>
-    </item>
-    <item>
-      <title>Convergence in Course Allocation The Role of Schedule Constraints</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746120</link>
-      <guid isPermaLink="false">10.2139/ssrn.7746120</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Antonio Romero-Medina, Matteo Maria Triossi Verondini. Added 06 Dec 2026. DOI registered 04 Dec 2026. Mechanism &amp; Market Design / Game Theory &amp; Networks. We study course allocation through a process in which students seek their mostpreferred available bundles and courses consider applicants according...</description>
     </item>
     <item>
       <title>Peer Pressure and Peer Effects in Networks</title>
@@ -706,6 +699,13 @@
       <guid isPermaLink="false">10.2139/ssrn.7685158</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <description>Takayuki Sakuma. Added 19 Nov 2026. DOI registered 11 Nov 2026. Equilibrium &amp; Mathematical Economics. Individual behavior can have several equilibria at the same reward. When choices also change market prices, which information is needed...</description>
+    </item>
+    <item>
+      <title>Public Information, Participation, and Equilibrium Polarization</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7571118</link>
+      <guid isPermaLink="false">10.2139/ssrn.7571118</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <description>David T. Yi. Added 19 Nov 2026. DOI registered 06 Oct 2026. Information &amp; Contracts / Game Theory &amp; Networks. This paper examines how information disclosed during competitionaffects the positions competitors choose when participation isvoluntary. Two competitors choose their platforms...</description>
     </item>
   </channel>
 </rss>
