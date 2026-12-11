@@ -25,6 +25,204 @@
   },
   "papers": [
     {
+      "id": "7771742",
+      "doi": "10.2139/ssrn.7771742",
+      "title": "Certainty as a Second Best: A Theory of Capitalization",
+      "authors": [
+        "Oliver Binz"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771742",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "excerpt": "Accounting standards traditionally require firms to expense investments in intangibles because their future benefits are too uncertain, yet standard setters...",
+      "indexed_at": "2026-12-09T19:50:09+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7771742",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T19:50:09+00:00",
+      "first_seen": "2026-12-10T14:32:07+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7771742"
+      ],
+      "fingerprint": "4dfae8435bc17a33fff3469baadc2fd282199e47e3739c9ceeb9c8d90589ad97",
+      "selection_note": "Models how fabricable managerial evidence changes asset-recognition standards, separating verifiability incentives from priced risk as explanations for certainty requirements.",
+      "reviewed_at": "2026-12-11",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7771742"
+      ]
+    },
+    {
+      "id": "7771582",
+      "doi": "10.2139/ssrn.7771582",
+      "title": "A New Approach to Multidimensional Ordinal Welfare Measurement",
+      "authors": [
+        "M. Azhar Hussain",
+        "Ismir Mulalic",
+        "Lars Peter Østerdal"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771582",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We develop a framework for comparing welfare across populations when individual well-being is described by multiple ordinal indicators. We provide...",
+      "indexed_at": "2026-12-09T19:46:42+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7771582",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T19:46:42+00:00",
+      "first_seen": "2026-12-10T14:32:07+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7771582"
+      ],
+      "fingerprint": "9ec8707a8942ea80524f121f758868496ea4e947f8bd173809c865fd028ff119",
+      "selection_note": "Axiomatizes multidimensional ordinal welfare comparisons through net domination probabilities, including a population-size-invariant measure and an associated inequality index.",
+      "reviewed_at": "2026-12-11",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7771582"
+      ]
+    },
+    {
+      "id": "7771278",
+      "doi": "10.2139/ssrn.7771278",
+      "title": "Intergenerational Discounting and Inequality",
+      "authors": [
+        "Frikk Nesje",
+        "Paolo G. Piacquadio"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771278",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We study theories of intergenerational justice that disentangle ethical attitudes toward discounting from ethical attitudes toward intergenerational inequalities. We call...",
+      "indexed_at": "2026-12-09T19:02:53+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7771278",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T19:02:53+00:00",
+      "first_seen": "2026-12-10T14:32:07+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7771278"
+      ],
+      "fingerprint": "d5ac901bf0dd8bcfb99f53ccacb1668af2d5a08b0bfa87c07a02ff953fe4ed36",
+      "selection_note": "Characterizes intergenerational welfare criteria that separate time discounting from inequality attitudes, with representation uniqueness under Pareto and weak continuity.",
+      "reviewed_at": "2026-12-11",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7771278"
+      ]
+    },
+    {
+      "id": "7771158",
+      "doi": "10.2139/ssrn.7771158",
+      "title": "Heterogeneous Learning Costs and Demand",
+      "authors": [
+        "David Walker-Jones"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771158",
+      "topics": [
+        "Decision & Social Choice",
+        "Information & Contracts"
+      ],
+      "excerpt": "Studying how demand changes with price is a standard comparative static and tool for analysis in economics, and yet an...",
+      "indexed_at": "2026-12-09T18:59:13+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7771158",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T18:59:13+00:00",
+      "first_seen": "2026-12-10T14:32:07+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7771158"
+      ],
+      "fingerprint": "275cdb1080328754e1b4ea18a81d24ea831f9068c16433e105e1a63fc96739db",
+      "selection_note": "Studies demand rationalization under costly learning; in the binary-state model, heterogeneous posterior-separable learning costs expand demand patterns beyond a representative-agent specification.",
+      "reviewed_at": "2026-12-11",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7771158",
+        "https://www.dwalkerjones.com/_files/ugd/87a949_a4a9adecf0974283b7e23d8e252b062a.pdf"
+      ]
+    },
+    {
+      "id": "7803821",
+      "doi": "10.2139/ssrn.7803821",
+      "title": "When Social Learning Meets Machine Learning: Virtues and Vices of the Digital Economy",
+      "authors": [
+        "Stefano Lovo",
+        "Fabrizio Germano"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7803821",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "excerpt": "We study how engagement-maximizing recommendation algorithms affect learning about an unknown state. A reinforcement-learning algorithm personalizes content using users' consulting...",
+      "indexed_at": "2026-12-09T14:27:20+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7803821",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T14:27:20+00:00",
+      "first_seen": "2026-12-10T14:32:07+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7803821"
+      ],
+      "fingerprint": "c501c59c53f18333322a9c761d6ff58a8b47f78b207d5020dd2c7beed3ea8761",
+      "selection_note": "Studies how engagement-driven personalization changes social learning, contrasting Bayesian and personalization-unaware users and the exploration schedules that sustain learning.",
+      "reviewed_at": "2026-12-11",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7803821"
+      ]
+    },
+    {
+      "id": "7768998",
+      "doi": "10.2139/ssrn.7768998",
+      "title": "Assortative Mating as Stable Matching",
+      "authors": [
+        "Aldo Rustichini"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7768998",
+      "topics": [
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "Assortative mating is any nonrandom pairing with respect to traits; it has crucial importance because it changes the genetic and...",
+      "indexed_at": "2026-12-09T13:15:21+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7768998",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T13:15:21+00:00",
+      "first_seen": "2026-12-10T14:32:07+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7768998"
+      ],
+      "fingerprint": "caec93c7dd1a6c7ed24c0550ef877892e20cbe438c73cf254f8e258de72cf13d",
+      "selection_note": "Derives spouse correlations from preferences and matching institutions; Gaussian traits with conditional random matching imply a testable rank-one restriction under single-index rankings.",
+      "reviewed_at": "2026-12-11",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7768998"
+      ]
+    },
+    {
       "id": "7764998",
       "doi": "10.2139/ssrn.7764998",
       "title": "The Role of Patience in Strategic Experimentation",
@@ -7987,17 +8185,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-10",
+  "last_selection_review": "2026-12-11",
   "review_status": {
-    "last_completed": "2026-12-10T07:42:08+00:00",
-    "candidates_checked_through": "2026-12-09T11:32:49+00:00",
-    "collection_run": 48292311160,
+    "last_completed": "2026-12-11T07:45:07+00:00",
+    "candidates_checked_through": "2026-12-10T14:32:07+00:00",
+    "collection_run": 48568804940,
     "reviewed_count": 60,
     "decisions": {
-      "include": 14,
-      "defer": 29,
-      "exclude": 17
+      "exclude": 18,
+      "defer": 36,
+      "include": 6
     },
-    "remaining_candidates": 287
+    "remaining_candidates": 299
   }
 }
