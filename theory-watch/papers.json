@@ -25,6 +25,176 @@
   },
   "papers": [
     {
+      "id": "7812458",
+      "doi": "10.2139/ssrn.7812458",
+      "title": "Simple-to-Participate Transaction Fee Mechanisms for Scarce Block Space Need Encrypted Bids",
+      "authors": [
+        "Tingyi Lin"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7812458",
+      "topics": [
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "We study plaintext transaction fee mechanisms (TFMs), the auctions in which users of a blockchain bid for the limited space...",
+      "indexed_at": "2026-12-11T14:40:14+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7812458",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-11T14:40:14+00:00",
+      "first_seen": "2026-12-11T15:14:40+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7812458"
+      ],
+      "fingerprint": "2435bece103033e5dc55df2bf546558185ceeb1284b9dbcba5f34b419a598586",
+      "selection_note": "Studies finite-capacity transaction-fee auctions under truthful bidding and miner deviations, deriving plaintext allocation impossibilities and contrasting encrypted-bid implementation.",
+      "reviewed_at": "2026-12-12",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7812458"
+      ]
+    },
+    {
+      "id": "7775720",
+      "doi": "10.2139/ssrn.7775720",
+      "title": "BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion",
+      "authors": [
+        "Mingyue Zhong",
+        "Nan Chen",
+        "Ruixun Zhang",
+        "Yumin Xu"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7775720",
+      "topics": [
+        "Game Theory & Networks",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "We propose a belief-augmented two-timescale learning (BATTLE) algorithm for general-sum multi-agent reinforcement learning. Rather than solving a Nash equilibrium each...",
+      "indexed_at": "2026-12-11T11:52:16+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7775720",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-11T11:52:16+00:00",
+      "first_seen": "2026-12-11T15:14:40+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7775720"
+      ],
+      "fingerprint": "aa611c2983d04c00779949e864a3275b5341b0bf98a89f7c26e754c42fffc31e",
+      "selection_note": "Develops belief-based learning in finite stochastic games, with high-probability local convergence near stable stationary points under exploration and two-timescale conditions; collusion applications are numerical.",
+      "reviewed_at": "2026-12-12",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7775720",
+        "https://arxiv.org/html/2612.07868v1"
+      ]
+    },
+    {
+      "id": "7774242",
+      "doi": "10.2139/ssrn.7774242",
+      "title": "Pricing, Returns, and the Reversal of Information Asymmetry",
+      "authors": [
+        "Kiarash Mohammad Hassani",
+        "Yanzhe (Murray) Lei",
+        "Anton Ovchinnikov"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7774242",
+      "topics": [
+        "Information & Contracts",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "Much of economic analysis rests on the assumption of information asymmetry: buyers know more about what they want than sellers...",
+      "indexed_at": "2026-12-11T08:39:56+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7774242",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-11T08:39:57+00:00",
+      "first_seen": "2026-12-11T15:14:40+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7774242"
+      ],
+      "fingerprint": "408fa900bf978a40a932f0f242dd287ce13251f6bfe801f49949927757a5f48e",
+      "selection_note": "Studies monopoly pricing when sellers know more about tastes than buyers, showing how return policies can support credible personalization rather than only insure consumers.",
+      "reviewed_at": "2026-12-12",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7774242"
+      ]
+    },
+    {
+      "id": "7772520",
+      "doi": "10.2139/ssrn.7772520",
+      "title": "Half as Substitutable as Cobb–Douglas: A Sharp Condition for Uniqueness of Competitive Equilibrium",
+      "authors": [
+        "Sushmit Deb"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7772520",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "Suppose every consumer in a pure exchange economy has homothetic, strictly monotone preferences whose substitution effects are at least half...",
+      "indexed_at": "2026-12-11T06:38:11+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7772520",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-11T06:38:11+00:00",
+      "first_seen": "2026-12-11T15:14:40+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7772520"
+      ],
+      "fingerprint": "7d28d4e7eb863434cfddb19d0cfa2a89e6857b9dbeef7d4e4449f100276a1b34",
+      "selection_note": "Studies competitive-equilibrium uniqueness under homothetic preferences through a substitution bound, with a sharp CES threshold and extensions to nested demands.",
+      "reviewed_at": "2026-12-12",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7772520"
+      ]
+    },
+    {
+      "id": "7772099",
+      "doi": "10.2139/ssrn.7772099",
+      "title": "Learning Together, Pricing Together: How Algorithmic Rival-Response Learning Affects Prices",
+      "authors": [
+        "Xavier Lambin",
+        "Ibrahim Abada"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7772099",
+      "topics": [
+        "Industrial Organization Theory",
+        "Information & Contracts"
+      ],
+      "excerpt": "We show that pricing algorithms can generate monopoly prices through simple learning mechanisms requiring neither communication, repeated-game punishments, nor forward-looking...",
+      "indexed_at": "2026-12-11T05:19:52+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7772099",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-11T05:19:52+00:00",
+      "first_seen": "2026-12-11T15:14:40+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7772099"
+      ],
+      "fingerprint": "8551fdb71bae904d540e1dd21719c6ef048048f04e67a903ce07f5d52a330173",
+      "selection_note": "Studies pricing feedback when firms learn rival responses from jointly generated data, contrasting confounded response estimates with unilateral experimentation and firms' algorithm choices.",
+      "reviewed_at": "2026-12-12",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7772099"
+      ]
+    },
+    {
       "id": "7771742",
       "doi": "10.2139/ssrn.7771742",
       "title": "Certainty as a Second Best: A Theory of Capitalization",
@@ -8151,17 +8321,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-11",
+  "last_selection_review": "2026-12-12",
   "review_status": {
-    "last_completed": "2026-12-11T07:45:07+00:00",
-    "candidates_checked_through": "2026-12-10T14:32:07+00:00",
-    "collection_run": 48568804940,
+    "last_completed": "2026-12-12T07:37:06+00:00",
+    "candidates_checked_through": "2026-12-11T15:14:40+00:00",
+    "collection_run": 48811171071,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 18,
-      "defer": 36,
-      "include": 6
+      "defer": 44,
+      "include": 5,
+      "exclude": 11
     },
-    "remaining_candidates": 299
+    "remaining_candidates": 313
   }
 }

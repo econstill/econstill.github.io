@@ -8,6 +8,41 @@
     <lastBuildDate>Fri, 11 Dec 2026 15:14:40 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <item>
+      <title>Simple-to-Participate Transaction Fee Mechanisms for Scarce Block Space Need Encrypted Bids</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7812458</link>
+      <guid isPermaLink="false">10.2139/ssrn.7812458</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Tingyi Lin. Added 12 Dec 2026. DOI registered 11 Dec 2026. Mechanism &amp; Market Design. We study plaintext transaction fee mechanisms (TFMs), the auctions in which users of a blockchain bid for the limited space...</description>
+    </item>
+    <item>
+      <title>BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7775720</link>
+      <guid isPermaLink="false">10.2139/ssrn.7775720</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Mingyue Zhong, Nan Chen, Ruixun Zhang, Yumin Xu. Added 12 Dec 2026. DOI registered 11 Dec 2026. Game Theory &amp; Networks / Industrial Organization Theory. We propose a belief-augmented two-timescale learning (BATTLE) algorithm for general-sum multi-agent reinforcement learning. Rather than solving a Nash equilibrium each...</description>
+    </item>
+    <item>
+      <title>Pricing, Returns, and the Reversal of Information Asymmetry</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7774242</link>
+      <guid isPermaLink="false">10.2139/ssrn.7774242</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Kiarash Mohammad Hassani, Yanzhe (Murray) Lei, Anton Ovchinnikov. Added 12 Dec 2026. DOI registered 11 Dec 2026. Information &amp; Contracts / Industrial Organization Theory. Much of economic analysis rests on the assumption of information asymmetry: buyers know more about what they want than sellers...</description>
+    </item>
+    <item>
+      <title>Half as Substitutable as Cobb–Douglas: A Sharp Condition for Uniqueness of Competitive Equilibrium</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7772520</link>
+      <guid isPermaLink="false">10.2139/ssrn.7772520</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Sushmit Deb. Added 12 Dec 2026. DOI registered 11 Dec 2026. Equilibrium &amp; Mathematical Economics. Suppose every consumer in a pure exchange economy has homothetic, strictly monotone preferences whose substitution effects are at least half...</description>
+    </item>
+    <item>
+      <title>Learning Together, Pricing Together: How Algorithmic Rival-Response Learning Affects Prices</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7772099</link>
+      <guid isPermaLink="false">10.2139/ssrn.7772099</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Xavier Lambin, Ibrahim Abada. Added 12 Dec 2026. DOI registered 11 Dec 2026. Industrial Organization Theory / Information &amp; Contracts. We show that pricing algorithms can generate monopoly prices through simple learning mechanisms requiring neither communication, repeated-game punishments, nor forward-looking...</description>
+    </item>
+    <item>
       <title>Certainty as a Second Best: A Theory of Capitalization</title>
       <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771742</link>
       <guid isPermaLink="false">10.2139/ssrn.7771742</guid>
@@ -671,41 +706,6 @@
       <guid isPermaLink="false">10.2139/ssrn.7698818</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <description>Hyungkyu Cheon. Added 19 Nov 2026. DOI registered 19 Nov 2026. Game Theory &amp; Networks. Is von Neumann-Morgenstern stability of the core preserved when the worth of the grand coalition increases while all proper-coalition worths...</description>
-    </item>
-    <item>
-      <title>Strategic Repayment and Latent Fragility in Financial Networks: Why Banks Withhold Payable Liquidity</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7709218</link>
-      <guid isPermaLink="false">10.2139/ssrn.7709218</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Hicham El Kaissi. Added 19 Nov 2026. DOI registered 18 Nov 2026. Game Theory &amp; Networks / Equilibrium &amp; Mathematical Economics. A network in which every bank pays in full can nevertheless admit a self-fulfilling settlement freeze under the same balance-sheet...</description>
-    </item>
-    <item>
-      <title>Unified vs. Classified Policy Regimes in Political Delegation</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7703981</link>
-      <guid isPermaLink="false">10.2139/ssrn.7703981</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Jidong Chen, Zhaomin Li. Added 19 Nov 2026. DOI registered 18 Nov 2026. Information &amp; Contracts / Mechanism &amp; Market Design. Political delegation sometimes features exceptional policy regimes. We develop a spatial model with information acquisition to identify conditions and implications...</description>
-    </item>
-    <item>
-      <title>Can a School District Keep Two Stability Commitments?</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7703779</link>
-      <guid isPermaLink="false">10.2139/ssrn.7703779</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Lizhong Chen. Added 19 Nov 2026. DOI registered 18 Nov 2026. Mechanism &amp; Market Design. Can a school district protect families against joint manipulation while keeping the stable outcomes of its current admissions rule? With...</description>
-    </item>
-    <item>
-      <title>Behavioral Comparative Statics with Multiple Aggregates</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7685158</link>
-      <guid isPermaLink="false">10.2139/ssrn.7685158</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Takayuki Sakuma. Added 19 Nov 2026. DOI registered 11 Nov 2026. Equilibrium &amp; Mathematical Economics. Individual behavior can have several equilibria at the same reward. When choices also change market prices, which information is needed...</description>
-    </item>
-    <item>
-      <title>Public Information, Participation, and Equilibrium Polarization</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7571118</link>
-      <guid isPermaLink="false">10.2139/ssrn.7571118</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>David T. Yi. Added 19 Nov 2026. DOI registered 06 Oct 2026. Information &amp; Contracts / Game Theory &amp; Networks. This paper examines how information disclosed during competitionaffects the positions competitors choose when participation isvoluntary. Two competitors choose their platforms...</description>
     </item>
   </channel>
 </rss>
