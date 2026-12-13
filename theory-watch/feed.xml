@@ -8,6 +8,27 @@
     <lastBuildDate>Sat, 12 Dec 2026 14:52:37 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <item>
+      <title>On the Uniqueness of Clearing Payments in Financial Networks with Senior Obligations</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7774420</link>
+      <guid isPermaLink="false">10.2139/ssrn.7774420</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Péter Csóka, P. Jean-Jacques Herings. Added 13 Dec 2026. DOI registered 12 Dec 2026. Game Theory &amp; Networks / Equilibrium &amp; Mathematical Economics. We study clearing payments in financial networks with unrestricted real-valued initial endowments. Negative initial endowments represent senior obligations that take...</description>
+    </item>
+    <item>
+      <title>Near-Optimal Instance-Dependent Sample Complexity for Finding Nash Equilibrium in Bounded Two-Player Zero-Sum Matrix Games</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7775979</link>
+      <guid isPermaLink="false">10.2139/ssrn.7775979</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Haichen Hu, David Simchi-Levi. Added 13 Dec 2026. DOI registered 11 Dec 2026. Game Theory &amp; Networks. We study the optimal instance-dependent sample complexity of finding an εapproximate Nash equilibrium (ε-NE) of an unknown bounded two-player zero-sum...</description>
+    </item>
+    <item>
+      <title>Information Acquisition in Coordination Games with Heterogeneous Players</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7776938</link>
+      <guid isPermaLink="false">10.2139/ssrn.7776938</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Omer Edhan, Alessia Isopi. Added 13 Dec 2026. DOI registered 11 Dec 2026. Information &amp; Contracts / Game Theory &amp; Networks. We study information acquisition in coordination games with heterogeneous convex attention costs. Players acquire information from multiple public sources, and...</description>
+    </item>
+    <item>
       <title>Simple-to-Participate Transaction Fee Mechanisms for Scarce Block Space Need Encrypted Bids</title>
       <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7812458</link>
       <guid isPermaLink="false">10.2139/ssrn.7812458</guid>
@@ -685,27 +706,6 @@
       <guid isPermaLink="false">10.2139/ssrn.7710678</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
       <description>Nurten Ulusay, Kemal Guler. Added 20 Nov 2026. DOI registered 19 Nov 2026. Game Theory &amp; Networks / Mechanism &amp; Market Design. When demands can be negative as well as positive, as with the imbalances that balance responsible parties cause in electricity...</description>
-    </item>
-    <item>
-      <title>A Theory of Private Credit</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7706778</link>
-      <guid isPermaLink="false">10.2139/ssrn.7706778</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Anjan V. Thakor. Added 20 Nov 2026. DOI registered 19 Nov 2026. Information &amp; Contracts / Mechanism &amp; Market Design. Private credit is a multi-trillion-dollar market that specializes in customized, relatively long-maturity loans held to maturity by their originators, and...</description>
-    </item>
-    <item>
-      <title>Regulating Muddled Financial Information Broadcasting</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7699998</link>
-      <guid isPermaLink="false">10.2139/ssrn.7699998</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Zeqian Li, Wendao Xue, Yifan Yu. Added 19 Nov 2026. DOI registered 19 Nov 2026. Information &amp; Contracts. Financial representatives increasingly communicate with retail investors through broadcasting technologies, such as mutual fund live streaming, which deliver one message...</description>
-    </item>
-    <item>
-      <title>Core Stability is Not a Strong Prosperity Property</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7698818</link>
-      <guid isPermaLink="false">10.2139/ssrn.7698818</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Hyungkyu Cheon. Added 19 Nov 2026. DOI registered 19 Nov 2026. Game Theory &amp; Networks. Is von Neumann-Morgenstern stability of the core preserved when the worth of the grand coalition increases while all proper-coalition worths...</description>
     </item>
   </channel>
 </rss>

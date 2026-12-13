@@ -25,6 +25,109 @@
   },
   "papers": [
     {
+      "id": "7774420",
+      "doi": "10.2139/ssrn.7774420",
+      "title": "On the Uniqueness of Clearing Payments in Financial Networks with Senior Obligations",
+      "authors": [
+        "Péter Csóka",
+        "P. Jean-Jacques Herings"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7774420",
+      "topics": [
+        "Game Theory & Networks",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "We study clearing payments in financial networks with unrestricted real-valued initial endowments. Negative initial endowments represent senior obligations that take...",
+      "indexed_at": "2026-12-12T06:47:13+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7774420",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-12T06:47:13+00:00",
+      "first_seen": "2026-12-12T14:52:37+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7774420"
+      ],
+      "fingerprint": "eb98a80a26a081a0c544c721c2d4609b8ae7a5f38568a164dabd5edecf8991ab",
+      "selection_note": "Uses liability-network structure to characterize unique clearing payments with senior obligations, and establishes generic uniqueness as initial endowments vary.",
+      "reviewed_at": "2026-12-13",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7774420",
+        "https://research.tilburguniversity.edu/en/publications/on-the-uniqueness-of-clearing-payments-in-financial-networks-with/"
+      ]
+    },
+    {
+      "id": "7775979",
+      "doi": "10.2139/ssrn.7775979",
+      "title": "Near-Optimal Instance-Dependent Sample Complexity for Finding Nash Equilibrium in Bounded Two-Player Zero-Sum Matrix Games",
+      "authors": [
+        "Haichen Hu",
+        "David Simchi-Levi"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7775979",
+      "topics": [
+        "Game Theory & Networks"
+      ],
+      "excerpt": "We study the optimal instance-dependent sample complexity of finding an εapproximate Nash equilibrium (ε-NE) of an unknown bounded two-player zero-sum...",
+      "indexed_at": "2026-12-11T19:51:33+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7775979",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-11T19:51:33+00:00",
+      "first_seen": "2026-12-12T14:52:37+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7775979"
+      ],
+      "fingerprint": "f5ee4843f644a028b4ae6ffa61a67073e3073390a55541ac450855dd792c38b9",
+      "selection_note": "Studies sample-efficient identification of approximate equilibria in unknown zero-sum games, with instance-specific lower bounds and asymptotically optimal adaptive payoff queries.",
+      "reviewed_at": "2026-12-13",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7775979"
+      ]
+    },
+    {
+      "id": "7776938",
+      "doi": "10.2139/ssrn.7776938",
+      "title": "Information Acquisition in Coordination Games with Heterogeneous Players",
+      "authors": [
+        "Omer Edhan",
+        "Alessia Isopi"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7776938",
+      "topics": [
+        "Information & Contracts",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "We study information acquisition in coordination games with heterogeneous convex attention costs. Players acquire information from multiple public sources, and...",
+      "indexed_at": "2026-12-11T19:23:13+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7776938",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-11T19:23:13+00:00",
+      "first_seen": "2026-12-12T14:52:37+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7776938"
+      ],
+      "fingerprint": "963e506b8fdcf35088603a559b115c4f5b1f18f59b70ac1639b5c678ebfeddbc",
+      "selection_note": "Within translation-equivariant strategies, derives unique efficient information acquisition and characterizes when heterogeneous expertise sustains specialisation despite strong coordination incentives.",
+      "reviewed_at": "2026-12-13",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7776938",
+        "https://arxiv.org/html/2612.03633v1"
+      ]
+    },
+    {
       "id": "7812458",
       "doi": "10.2139/ssrn.7812458",
       "title": "Simple-to-Participate Transaction Fee Mechanisms for Scarce Block Space Need Encrypted Bids",
@@ -8321,17 +8424,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-12",
+  "last_selection_review": "2026-12-13",
   "review_status": {
-    "last_completed": "2026-12-12T07:37:06+00:00",
-    "candidates_checked_through": "2026-12-11T15:14:40+00:00",
-    "collection_run": 48811171071,
+    "last_completed": "2026-12-13T07:39:08+00:00",
+    "candidates_checked_through": "2026-12-12T14:52:37+00:00",
+    "collection_run": 48987902866,
     "reviewed_count": 60,
     "decisions": {
-      "defer": 44,
-      "include": 5,
-      "exclude": 11
+      "exclude": 8,
+      "defer": 49,
+      "include": 3
     },
-    "remaining_candidates": 313
+    "remaining_candidates": 318
   }
 }
