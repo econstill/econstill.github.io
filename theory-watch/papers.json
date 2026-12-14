@@ -25,6 +25,39 @@
   },
   "papers": [
     {
+      "id": "7810421",
+      "doi": "10.2139/ssrn.7810421",
+      "title": "From Markets to Meters: How Index Investing Affects Utility Tariffs",
+      "authors": [
+        "Christian Kontz"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7810421",
+      "topics": [
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "Regulated energy prices depend on estimates of firms' cost of equity. I show that index investing distorts these estimates and...",
+      "indexed_at": "2026-12-11T14:57:44+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7810421",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-11T14:57:44+00:00",
+      "first_seen": "2026-12-11T15:14:40+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7810421"
+      ],
+      "fingerprint": "ad733494759069b1d29eca2aa7701313b0005966af004a69185cc5ef36408a78",
+      "selection_note": "A delegated-investment and utility-regulation equilibrium separates flow-driven measured risk from required returns; tariff feedback attenuates, but cannot reverse, excess compensation when the utility has greater relative flow exposure.",
+      "reviewed_at": "2026-12-14",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7810421",
+        "https://christiankontz.com/files/Kontz_Markets2Meters.pdf"
+      ]
+    },
+    {
       "id": "7774420",
       "doi": "10.2139/ssrn.7774420",
       "title": "On the Uniqueness of Clearing Payments in Financial Networks with Senior Obligations",
@@ -8424,17 +8457,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-13",
+  "last_selection_review": "2026-12-14",
   "review_status": {
-    "last_completed": "2026-12-13T07:39:08+00:00",
-    "candidates_checked_through": "2026-12-12T14:52:37+00:00",
-    "collection_run": 48987902866,
+    "last_completed": "2026-12-14T08:55:21+00:00",
+    "candidates_checked_through": "2026-12-13T13:32:08+00:00",
+    "collection_run": 49115800972,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 8,
-      "defer": 49,
-      "include": 3
+      "exclude": 2,
+      "include": 1,
+      "defer": 57
     },
-    "remaining_candidates": 318
+    "remaining_candidates": 316
   }
 }
