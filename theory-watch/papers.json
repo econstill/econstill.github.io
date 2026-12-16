@@ -25,6 +25,341 @@
   },
   "papers": [
     {
+      "id": "7784722",
+      "doi": "10.2139/ssrn.7784722",
+      "title": "Inequality and Asset Prices",
+      "authors": [
+        "Daniel Barczyk",
+        "Matthias Kredler"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7784722",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "This paper studies a class of incomplete-markets economies with shocks that are correlated in the sense that they are common...",
+      "indexed_at": "2026-12-15T17:53:47+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7784722",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-15T17:53:47+00:00",
+      "first_seen": "2026-12-15T19:36:50+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7784722"
+      ],
+      "fingerprint": "0156a0aa8829da602cebad8e6d84f4a608a2e828e5b41f7cdb24462fa1b0f4aa",
+      "selection_note": "Derives pricing equations in two-agent incomplete markets, separating consumption-inequality effects from binding borrowing constraints in asset valuation and relating wealth distribution to equilibrium returns.",
+      "reviewed_at": "2026-12-16",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7784722",
+        "https://www.dropbox.com/scl/fi/q6edca771ekmh90yknb2i/IneqAsset_July16.pdf?rlkey=g79u2mmm7go2ibi6258j1gi6d&dl=0"
+      ]
+    },
+    {
+      "id": "7784241",
+      "doi": "10.2139/ssrn.7784241",
+      "title": "Hindsight for Sale: Look-Ahead Leakage and Acceptance Testing of Forecasting Vendors",
+      "authors": [
+        "Jinhyung Bae"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7784241",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "excerpt": "Problem definition: Firms buying forecasting and AI models from vendors judge them by backtests on historical data. A vendor can...",
+      "indexed_at": "2026-12-15T17:48:49+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7784241",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-15T17:48:49+00:00",
+      "first_seen": "2026-12-15T19:36:50+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7784241"
+      ],
+      "fingerprint": "3f0fd8724b5426eaf6f2f2a29e16a90a04fde84cb8a5fb5511cb2ab63e6eb34d",
+      "selection_note": "Models hidden backtest leakage as a screening game between differently capable vendors and a Bayesian buyer, relating buyer losses and audit design to how leakage changes type separation.",
+      "reviewed_at": "2026-12-16",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7784241"
+      ]
+    },
+    {
+      "id": "7826038",
+      "doi": "10.2139/ssrn.7826038",
+      "title": "Ex-ante Heterogeneity in Directed Search Games",
+      "authors": [
+        "William Duan"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826038",
+      "topics": [
+        "Game Theory & Networks"
+      ],
+      "excerpt": "We study a directed search game in which finitely many workers each apply to one of two firms paying different...",
+      "indexed_at": "2026-12-15T15:57:09+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7826038",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-15T15:57:09+00:00",
+      "first_seen": "2026-12-15T19:36:50+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7826038"
+      ],
+      "fingerprint": "dff584462461609a5d43e6e3f64045a0ce347cd3926475e24e04e6d86435ade1",
+      "selection_note": "In finite directed-search games, small skill-distribution differences select asymmetric application thresholds; the paper characterizes robustness to such heterogeneity under its smoothness and genericity assumptions.",
+      "reviewed_at": "2026-12-16",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7826038",
+        "https://william96123.github.io/second-year-paper.pdf"
+      ]
+    },
+    {
+      "id": "7783958",
+      "doi": "10.2139/ssrn.7783958",
+      "title": "Inconsistent Relational Games: Certain and Possible Power in Simple Games with Contested Rules",
+      "authors": [
+        "Duc Nghia Vu",
+        "Pham Viet Anh",
+        "Janos Demetrovics",
+        "Duc Thi Vu",
+        "Quang Minh Le"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7783958",
+      "topics": [
+        "Game Theory & Networks"
+      ],
+      "excerpt": "Cooperative games are often specified by rules rather than by an explicit characteristic function. Relational games encode a simple game...",
+      "indexed_at": "2026-12-15T14:30:47+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7783958",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-15T14:30:47+00:00",
+      "first_seen": "2026-12-15T19:36:50+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7783958"
+      ],
+      "fingerprint": "ce12ff5943f6094ed51fdff10d25fb896c57ca185aebcda7128779d30f11e599",
+      "selection_note": "Represents contested coalition rules through consistent repairs of simple games, distinguishing allocations stable across all resolutions from those stable under some resolution and characterizing associated veto power.",
+      "reviewed_at": "2026-12-16",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7783958"
+      ]
+    },
+    {
+      "id": "7780800",
+      "doi": "10.2139/ssrn.7780800",
+      "title": "Smoothing without Sharing: Optimal Pension Investment with an Endogenous Intergenerational Standard",
+      "authors": [
+        "Luke Servat",
+        "Antoon A. J. Pelsser"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7780800",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We study life-cycle investment in individual pension accounts when cohorts evaluate their pension relative to those of earlier retirees. When...",
+      "indexed_at": "2026-12-15T06:40:42+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7780800",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-15T06:40:42+00:00",
+      "first_seen": "2026-12-15T19:36:50+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7780800"
+      ],
+      "fingerprint": "8c45438c50299ec0cbb95db95516200938d53a201f3e0ca8513d83c6df0e2f8a",
+      "selection_note": "Studies pension choices with endogenous intergenerational reference standards, contrasting decentralized cohort rules with a common rule that internalizes reference spillovers despite the absence of risk sharing.",
+      "reviewed_at": "2026-12-16",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7780800"
+      ]
+    },
+    {
+      "id": "7782398",
+      "doi": "10.2139/ssrn.7782398",
+      "title": "Act, Ask, or Defer? Designing Human Oversight for Agentic AI",
+      "authors": [
+        "Wichinpong Park Sinchaisri",
+        "Haonan Deng"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7782398",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "excerpt": "Problem definition: Firms using AI agents must decide which proposals to execute, which to send for human review, and which...",
+      "indexed_at": "2026-12-14T21:41:53+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7782398",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-14T21:41:54+00:00",
+      "first_seen": "2026-12-15T19:36:50+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7782398"
+      ],
+      "fingerprint": "599ce8ccafe2947c7b79655ad6053bae3495d3034d5ab19cd5e57966126e86f3",
+      "selection_note": "Jointly designs review admissions and information disclosure when reviewers' attention responds to expected errors, characterizing when attention gains from pooling outweigh the opportunity cost of changing the case mix.",
+      "reviewed_at": "2026-12-16",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7782398"
+      ]
+    },
+    {
+      "id": "7768058",
+      "doi": "10.2139/ssrn.7768058",
+      "title": "Optimal Size-Based Menus for Every Number of Independent Uniform Goods",
+      "authors": [
+        "Claudius Thelen"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7768058",
+      "topics": [
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "A seller offers N goods to one buyer whose additive values are independent and uniform on [0,1]. Giannakopoulos and Koutsoupias...",
+      "indexed_at": "2026-12-14T20:31:24+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7768058",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-14T20:31:24+00:00",
+      "first_seen": "2026-12-15T19:36:50+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7768058"
+      ],
+      "fingerprint": "69acc3b45c92e0e7511b94f6d24538e50beb346b98e35d2a0039401ede04db03",
+      "selection_note": "Presents a computer-assisted revenue-optimality argument for bundle-size menus for one risk-neutral buyer with independent uniform additive values, comparing these menus with incentive-compatible and individually rational randomized alternatives.",
+      "reviewed_at": "2026-12-16",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7768058",
+        "https://zenodo.org/records/24656646",
+        "https://zenodo.org/api/records/24656646/files/Thelen_2026_Optimal_size-based_menus_v2.1.pdf/content"
+      ]
+    },
+    {
+      "id": "7822419",
+      "doi": "10.2139/ssrn.7822419",
+      "title": "Data-Driven Multidimensional Screening",
+      "authors": [
+        "Maxwell Rosenthal"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7822419",
+      "topics": [
+        "Mechanism & Market Design",
+        "Information & Contracts"
+      ],
+      "excerpt": "This paper introduces a data-driven multidimensional screening problem in which the agent has unknown information about his valuations. Allocations have...",
+      "indexed_at": "2026-12-14T14:52:02+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7822419",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-14T14:52:02+00:00",
+      "first_seen": "2026-12-15T19:36:50+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7822419"
+      ],
+      "fingerprint": "f95fceaef7d5f2768118ca8c63662708ecc9aa8e1f4e95553778159339a3eb9f",
+      "selection_note": "With linear buyer values and strictly convex costs, finite-menu choice data support robust screening by a single bundle in variable quantities; the paper characterizes the optimal bundle and allowable menu extensions.",
+      "reviewed_at": "2026-12-16",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7822419",
+        "https://arxiv.org/html/2612.20334v1"
+      ]
+    },
+    {
+      "id": "7779763",
+      "doi": "10.2139/ssrn.7779763",
+      "title": "Paying for Completion",
+      "authors": [
+        "Zhecheng Luo"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7779763",
+      "topics": [
+        "Information & Contracts",
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "How should a principal allocate a fixed budget across a sequence of verifiable actions when action costs are private and...",
+      "indexed_at": "2026-12-14T13:23:27+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7779763",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-14T13:23:27+00:00",
+      "first_seen": "2026-12-14T14:17:17+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7779763"
+      ],
+      "fingerprint": "a2974a38f76408d532bf375246c6204e9d213811c5dd0a12a05586f09e199012",
+      "selection_note": "Characterizes completion incentives under a fixed budget and private sequential costs: independent costs eliminate gains from elicitation, while correlation can make menus of deferred reward schedules valuable.",
+      "reviewed_at": "2026-12-16",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7779763"
+      ]
+    },
+    {
+      "id": "7778958",
+      "doi": "10.2139/ssrn.7778958",
+      "title": "Axioms for Interval Cardinal Representations in Connected Spaces",
+      "authors": [
+        "Kanta Okuda"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7778958",
+      "topics": [
+        "Decision & Social Choice",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "A function u : X → R such that (x, y) ≿ (z, w) ⇐⇒ u(x)-u(y) ≥ u(z)-u(w) for all...",
+      "indexed_at": "2026-12-14T12:29:28+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7778958",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-14T12:29:28+00:00",
+      "first_seen": "2026-12-14T14:17:17+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7778958"
+      ],
+      "fingerprint": "383b97e7e633961faacf03ce901414a845cc525eec46f9dadd7412820510dd39",
+      "selection_note": "Extends interval-cardinal utility representation to connected spaces by linking consistency and crossover axioms to reversal and concatenation, clarifying the topological requirements for comparing utility differences.",
+      "reviewed_at": "2026-12-16",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7778958"
+      ]
+    },
+    {
       "id": "7810421",
       "doi": "10.2139/ssrn.7810421",
       "title": "From Markets to Meters: How Index Investing Affects Utility Tariffs",
@@ -8457,17 +8792,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-14",
+  "last_selection_review": "2026-12-16",
   "review_status": {
-    "last_completed": "2026-12-14T08:55:21+00:00",
-    "candidates_checked_through": "2026-12-13T13:32:08+00:00",
-    "collection_run": 49115800972,
+    "last_completed": "2026-12-16T07:39:45+00:00",
+    "candidates_checked_through": "2026-12-15T19:36:50+00:00",
+    "collection_run": 49629071568,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 2,
-      "include": 1,
-      "defer": 57
+      "defer": 34,
+      "exclude": 16,
+      "include": 10
     },
-    "remaining_candidates": 316
+    "remaining_candidates": 332
   }
 }
