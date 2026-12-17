@@ -6,22 +6,22 @@
   "archive_kind": "selected_papers",
   "selection": "Content-screened microeconomic-theory selections; automatic discovery alone never authorizes publication",
   "rule_version": "semantic-3.0-micro-candidates",
-  "last_successful_check": "2026-12-16T11:46:37+00:00",
+  "last_successful_check": "2026-12-17T05:58:24+00:00",
   "screening": {
-    "retrieved": 159,
-    "included": 18,
-    "review": 51,
-    "excluded": 1221,
-    "cached": 934
+    "retrieved": 122,
+    "included": 23,
+    "review": 64,
+    "excluded": 1530,
+    "cached": 1293
   },
   "coverage_start": "2026-09-30",
   "last_collection": {
-    "from": "2026-12-13",
-    "through": "2026-12-16",
+    "from": "2026-12-14",
+    "through": "2026-12-17",
     "date_field": "deposit",
-    "records_checked": 1290,
-    "new_matches": 26,
-    "changed_matches": 1
+    "records_checked": 1617,
+    "new_matches": 17,
+    "changed_matches": 0
   },
   "papers": [
     {
@@ -1489,14 +1489,15 @@
       "indexed_at": "2026-12-07T16:59:57+00:00",
       "selection_reason": "Content-screened selection",
       "has_abstract": true,
-      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7793958",
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7830059",
       "jel_codes": [],
       "posted_date": null,
-      "source_metadata_updated_at": "2026-12-07T16:59:57+00:00",
+      "source_metadata_updated_at": "2026-12-16T17:29:04+00:00",
       "first_seen": "2026-12-08T10:59:02+00:00",
       "record_updated_at": null,
       "ssrn_ids": [
-        "7793958"
+        "7793958",
+        "7830059"
       ],
       "fingerprint": "691b02f4a364b6e0d44e362b540799472e7a91b52ea3a4e9f4f34df164b764c9",
       "selection_note": "With distance-based preferences and absolute-majority challenges, derives network conditions for coup-stable leadership and conditional robustness contrasts between trees and core-periphery networks.",
