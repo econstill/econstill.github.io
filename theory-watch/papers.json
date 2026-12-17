@@ -25,6 +25,208 @@
   },
   "papers": [
     {
+      "id": "7794680",
+      "doi": "10.2139/ssrn.7794680",
+      "title": "Exclusivity in Collaborative Innovation",
+      "authors": [
+        "Kanglin Chen",
+        "Wei Wang",
+        "Ying-Ju Chen"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7794680",
+      "topics": [
+        "Industrial Organization Theory",
+        "Information & Contracts"
+      ],
+      "excerpt": "Manufacturers often collaborate with specialized suppliers to develop innovative products, but must decide how long to restrict suppliers from commercializing...",
+      "indexed_at": "2026-12-16T18:59:24+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7794680",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-16T18:59:24+00:00",
+      "first_seen": "2026-12-17T05:58:24+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7794680"
+      ],
+      "fingerprint": "6338d994aa4103d87438aacb3904ccbad5fff1b86cc79cf5617ce25f2bfa7b0c",
+      "selection_note": "Characterizes temporal exclusivity when a manufacturer supplies scarce innovation resources and a supplier exerts costly effort, tracing how resource capacity and outside-commercialization incentives jointly shape restrictions.",
+      "reviewed_at": "2026-12-17",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7794680"
+      ]
+    },
+    {
+      "id": "7829807",
+      "doi": "10.2139/ssrn.7829807",
+      "title": "Sequential Search and Pandora's Box under Bayesian Learning",
+      "authors": [
+        "Stephen Xu",
+        "Manel Baucells",
+        "Sasa Zorc"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829807",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "A searcher sampling offers from an unfamiliar source must learn what it can deliver while deciding when to stop. For...",
+      "indexed_at": "2026-12-16T17:09:16+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7829807",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-16T17:09:17+00:00",
+      "first_seen": "2026-12-17T05:58:24+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7829807"
+      ],
+      "fingerprint": "038acb2ddff213395b910418b7a1f35361c4f8aed0efdb97a90e9744628d04b7",
+      "selection_note": "Develops history-dependent search indices under Bayesian learning, distinguishing recall and no-recall behavior and characterizing when predictive location-scale statistics reduce policy computation.",
+      "reviewed_at": "2026-12-17",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7829807"
+      ]
+    },
+    {
+      "id": "7789358",
+      "doi": "10.2139/ssrn.7789358",
+      "title": "Kantian Implementation",
+      "authors": [
+        "Alejandro Saporiti"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7789358",
+      "topics": [
+        "Mechanism & Market Design",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We characterize which social choice rules can be implemented when agents evaluate common changes in everyone's actions. When the designer...",
+      "indexed_at": "2026-12-16T01:38:11+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7789358",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-16T01:38:11+00:00",
+      "first_seen": "2026-12-16T11:46:37+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7789358"
+      ],
+      "fingerprint": "ab26f410f110ada9d1dd1ffdecf28a612feb4b5f59bdf5bcc2bf0e9c2a22e743",
+      "selection_note": "Characterizes implementation under common-action comparisons, linking feasible social choice rules to unanimity-based monotonicity and showing how fixed Kantian comparisons restrict menu and outside-option representations.",
+      "reviewed_at": "2026-12-17",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7789358"
+      ]
+    },
+    {
+      "id": "7789078",
+      "doi": "10.2139/ssrn.7789078",
+      "title": "Monetizing Prominence: Sponsored Listings and Platform Fee Design",
+      "authors": [
+        "Dmitri Kuksov",
+        "Mohammad Zia"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7789078",
+      "topics": [
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "As online marketplaces improve data collection and processing, their information about consumer-product fit may become superior to the sellers' information...",
+      "indexed_at": "2026-12-16T00:03:25+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7789078",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-16T00:03:26+00:00",
+      "first_seen": "2026-12-16T11:46:37+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7789078"
+      ],
+      "fingerprint": "65eea94db0dd28451ed2330cb148a5dfe474a155b3afb96cab3a36c88f4d88db",
+      "selection_note": "Shows how sponsored-slot auctions can discriminate across sellers when a platform has superior match information, with endogenous commission cuts offsetting reduced search efficiency in the model.",
+      "reviewed_at": "2026-12-17",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7789078"
+      ]
+    },
+    {
+      "id": "7786738",
+      "doi": "10.2139/ssrn.7786738",
+      "title": "Monkeys, Pedestals, and Moonshots: Optimal Stopping and Prioritization in Multi-Component Projects",
+      "authors": [
+        "Sasa Zorc",
+        "Ilia Tsetlin",
+        "Vladimir Smirnov"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786738",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We study optimal stopping and prioritization in multi-component projects in which all components must be completed before any reward is...",
+      "indexed_at": "2026-12-15T20:06:46+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7786738",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-15T20:06:46+00:00",
+      "first_seen": "2026-12-16T11:46:37+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7786738"
+      ],
+      "fingerprint": "9fd0e4a7504d936cba0b461c773940b3483b9e48a71382b8eff1842093382330",
+      "selection_note": "In Bayesian projects requiring every component, Poisson feasibility learning can make uninterrupted work or abandonment optimal, whereas uncertainty about completion speed can favor switching and alter task priority.",
+      "reviewed_at": "2026-12-17",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7786738"
+      ]
+    },
+    {
+      "id": "7786258",
+      "doi": "10.2139/ssrn.7786258",
+      "title": "Screening and Concealed Completion in Two-Period R&D Contracts",
+      "authors": [
+        "Kazuyuki Higashi"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786258",
+      "topics": [
+        "Information & Contracts",
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "A sponsor chooses when to finance research and how much to pay for delivery. A researcher privately knows whether a...",
+      "indexed_at": "2026-12-15T19:06:02+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7786258",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-15T19:06:02+00:00",
+      "first_seen": "2026-12-16T11:46:37+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7786258"
+      ],
+      "fingerprint": "7985fc81f331cc09b554b4f4f58c856f6f45872a50906eda23fbce373ee83385",
+      "selection_note": "Studies R&D funding with hidden project difficulty, effort, and strategic withholding; delivery bonuses address information rents, while differing delivery values can make screening menus profitable.",
+      "reviewed_at": "2026-12-17",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7786258"
+      ]
+    },
+    {
       "id": "7784722",
       "doi": "10.2139/ssrn.7784722",
       "title": "Inequality and Asset Prices",
@@ -8793,17 +8995,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-16",
+  "last_selection_review": "2026-12-17",
   "review_status": {
-    "last_completed": "2026-12-16T07:39:45+00:00",
-    "candidates_checked_through": "2026-12-15T19:36:50+00:00",
-    "collection_run": 49629071568,
+    "last_completed": "2026-12-17T07:42:07+00:00",
+    "candidates_checked_through": "2026-12-17T05:58:24+00:00",
+    "collection_run": 49987867971,
     "reviewed_count": 60,
     "decisions": {
-      "defer": 34,
-      "exclude": 16,
-      "include": 10
+      "exclude": 25,
+      "defer": 29,
+      "include": 6
     },
-    "remaining_candidates": 332
+    "remaining_candidates": 345
   }
 }
