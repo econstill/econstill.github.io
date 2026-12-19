@@ -445,18 +445,18 @@
       "10.2139/ssrn.7541180": {
         "fingerprint": "62997913fb74230dab1c739743da56868c097d54c3dc3e542f7766786627e446",
         "decision": "defer",
-        "reason": "The private-information index-insurance model still requires utility and distribution restrictions and the basis-risk ambiguity specification. The exactness of its quadratic penalty and unique equilibrium is unverified; the climate application is not the reason for deferral.",
-        "reviewed_at": "2026-12-16T07:39:45+00:00",
+        "reason": "The optimal index-insurance claims use ambiguity preferences, a quadratic penalty and insurer constraints. The exact preference, distribution and penalty assumptions behind the closed-form results remain unverified in a matching primary source.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
         "reviewer": "Codex-assisted content screening",
-        "retry_after": "2026-12-18T07:39:45+00:00"
+        "retry_after": "2026-12-21T08:22:01+00:00"
       },
       "10.2139/ssrn.7542541": {
         "fingerprint": "3bbd4a20fab3f995493f73d959efd6909c2e6d768078a37bd52c929aa73ea993",
         "decision": "defer",
-        "reason": "Explainability-contingent AI liability remains potentially eligible incentive theory. Primary payoffs, observability, and the derivation of the optimal liability rule remain unavailable, so the legal-policy abstract alone does not resolve the prior model-evidence gap.",
-        "reviewed_at": "2026-12-16T07:39:45+00:00",
+        "reason": "Explainability-contingent liability is proposed to improve AI-related incentives. A specified payoff, observability and welfare model is needed to evaluate the claimed optimal liability rule beyond the policy proposal.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
         "reviewer": "Codex-assisted content screening",
-        "retry_after": "2026-12-18T07:39:45+00:00"
+        "retry_after": "2026-12-21T08:22:01+00:00"
       },
       "10.2139/ssrn.7540682": {
         "fingerprint": "e030cffdba2afc890a82e709ee25e2c4a42641407db599f99c09467e359f9cad",
@@ -1621,18 +1621,18 @@
       "10.2139/ssrn.7545350": {
         "fingerprint": "074e87f447ee2f480392181a2776ae4b14a7a611aa6ee95ed9a80799d4aa9efa",
         "decision": "defer",
-        "reason": "The bank's endogenous reserves, payout, and risk choices could yield eligible regulation theory. The regulator objective and primary conditions generating nonmonotone guarantee depth remain unresolved; negative rates are not themselves a scope exclusion.",
-        "reviewed_at": "2026-12-16T07:39:45+00:00",
+        "reason": "Interest rates affect bank reserves, payouts and risk alongside a regulator's closure decision. The primary regulatory objective and equilibrium restrictions behind the nonmonotone guarantees result remain unverified.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
         "reviewer": "Codex-assisted content screening",
-        "retry_after": "2026-12-18T07:39:45+00:00"
+        "retry_after": "2026-12-21T08:22:01+00:00"
       },
       "10.2139/ssrn.7545346": {
         "fingerprint": "1a7ccac3844ff622d01742b381a81ca94cfdeda8fa1eae5a36fc1894d01da9de",
         "decision": "defer",
-        "reason": "The current authors and identifier must be matched to a primary model of preemptive learning and runs. The earlier different-author record cannot establish investment timing, screening, equilibrium selection, or welfare for this queued version.",
-        "reviewed_at": "2026-12-16T07:39:45+00:00",
+        "reason": "The interaction of innovation preemption, learning and depositor runs could be theory-relevant. The current primary game and timing are still missing, and an earlier differing author or identifier record cannot establish this version's results.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
         "reviewer": "Codex-assisted content screening",
-        "retry_after": "2026-12-18T07:39:45+00:00"
+        "retry_after": "2026-12-21T08:22:01+00:00"
       },
       "10.2139/ssrn.7545341": {
         "fingerprint": "6ba065c5691cb630ca32f86ed015519b77b7942a0a357770bee9a1500064bcfa",
@@ -1949,10 +1949,10 @@
       "10.2139/ssrn.7542678": {
         "fingerprint": "c447e598ecd08ede1175ce8658ce0afaa2cdd31468a188d767a09d9380678425",
         "decision": "defer",
-        "reason": "The collective-benefit complementarity still needs primary utility, participation dynamics, and parameter restrictions for the if-and-only-if fold threshold and transfer bound. A positive cross-partial alone does not establish those conclusions.",
-        "reviewed_at": "2026-12-16T07:39:45+00:00",
+        "reason": "The complementary-benefit threshold and transfer bound depend on the underlying utilities and participation dynamics. These primary restrictions remain unavailable, so the threshold claims cannot yet be assessed.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
         "reviewer": "Codex-assisted content screening",
-        "retry_after": "2026-12-18T07:39:45+00:00"
+        "retry_after": "2026-12-21T08:22:01+00:00"
       },
       "10.2139/ssrn.7542158": {
         "fingerprint": "5d2199b4a51d6de1e12ea77bfc2e6c4225eca8bb278f33628ece1c16b3488670",
@@ -2242,10 +2242,10 @@
       "10.2139/ssrn.7546422": {
         "fingerprint": "291f4e886f14c04f00472a90553cda96e7a13f8f7c9be6336d827f0631bd0aed",
         "decision": "defer",
-        "reason": "The heterogeneous bid-rent contribution remains eligible spatial-equilibrium theory. The marginal housing-buyer types, household budgets, and labor/housing clearing restrictions behind the three propositions remain unverified.",
-        "reviewed_at": "2026-12-16T07:39:45+00:00",
+        "reason": "The spatial-equilibrium argument attributes apparent wage convergence to sorting and marginal housing bidders. Primary household budgets, market clearing and conditions determining the marginal type remain necessary.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
         "reviewer": "Codex-assisted content screening",
-        "retry_after": "2026-12-18T07:39:45+00:00"
+        "retry_after": "2026-12-21T08:22:01+00:00"
       },
       "10.2139/ssrn.7546440": {
         "fingerprint": "4a1b09c9eab6e646d5d8e5a04747766ddda20c843fd6d02c3e4a330f1330bf37",
@@ -2264,10 +2264,10 @@
       "10.2139/ssrn.7546398": {
         "fingerprint": "b827e4627634edbeae8b91d064b62abc295a2254398b29f846533f7cad90fee9",
         "decision": "defer",
-        "reason": "The fetched abstract continues to describe supplemental materials rather than the main titled decision model. Matching source identity is insufficient without the substantive main-paper question, assumptions, and results.",
-        "reviewed_at": "2026-12-16T07:39:45+00:00",
+        "reason": "The available record describes supplemental materials rather than supplying the main decision-theory manuscript and its results. A matching primary paper is needed.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
         "reviewer": "Codex-assisted content screening",
-        "retry_after": "2026-12-18T07:39:45+00:00"
+        "retry_after": "2026-12-21T08:22:01+00:00"
       },
       "10.2139/ssrn.7546198": {
         "fingerprint": "dc3d1a32156bc731276b49b85bb2bf7bd5b4c447c55dace60ce3d445464c93ce",
@@ -2531,10 +2531,10 @@
       "10.2139/ssrn.7547520": {
         "fingerprint": "4ce307766ef89de311022563d996c0e9251a3db55ab16e84c6cb553c06d54fde",
         "decision": "defer",
-        "reason": "The alpha-certification problem may contain economic information foundations, but primary arbitrage-entry incentives, decay, and competition feedback are still needed beyond Gaussian evidence bounds.",
-        "reviewed_at": "2026-12-16T07:39:45+00:00",
+        "reason": "The capacity result combines statistical evidence with decay and endogenous arbitrage. Primary entry incentives, the decay mechanism and the welfare benchmark remain unverified.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
         "reviewer": "Codex-assisted content screening",
-        "retry_after": "2026-12-18T07:39:45+00:00"
+        "retry_after": "2026-12-21T08:22:01+00:00"
       },
       "10.2139/ssrn.7548635": {
         "fingerprint": "257a6474da40375e3cb697d89446675c2ee6daea99f3c8d2e910c504cf7480b7",
@@ -4498,18 +4498,18 @@
       "10.2139/ssrn.7566606": {
         "fingerprint": "145a9f89a30d86269d302a3edf3a45b41877ea40c469bee331bd83919b5b9544",
         "decision": "defer",
-        "reason": "The record still has the title Senior Economist while its abstract describes urban residual claims and developer ownership. Resolve this title/paper identity defect before publishing the otherwise potentially eligible incomplete-contracts contribution.",
-        "reviewed_at": "2026-12-16T07:39:45+00:00",
+        "reason": "The abstract discusses urban residual ownership and noncontractible investment, but the generic title 'Senior Economist' leaves the paper identity unresolved. A matching primary title, author list and manuscript are still required.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
         "reviewer": "Codex-assisted content screening",
-        "retry_after": "2026-12-18T07:39:45+00:00"
+        "retry_after": "2026-12-21T08:22:01+00:00"
       },
       "10.2139/ssrn.7559038": {
         "fingerprint": "c42784df90bec83122a3f91488174add3154f77cc504c58abc12183552ee61ba",
         "decision": "defer",
-        "reason": "The lottery-Blotto abstract was reread. Its heterogeneous-belief uniqueness threshold, capital constraints, and arbitrage-loss treatment still require the matching primary game; neither the empirical liquidity tests nor a paper by the same author is a substitute.",
-        "reviewed_at": "2026-12-16T07:39:45+00:00",
+        "reason": "The claimed liquidity-allocation equilibrium and efficiency bounds require the actual contest payoffs, capital constraints and loss assumptions. The current abstract does not resolve those primary-model gaps.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
         "reviewer": "Codex-assisted content screening",
-        "retry_after": "2026-12-18T07:39:45+00:00"
+        "retry_after": "2026-12-21T08:22:01+00:00"
       },
       "10.2139/ssrn.7566488": {
         "fingerprint": "89fdf6087c2faa75e7475eb8b0a49c6822390fafbdd58957129311a2aa5037c2",
@@ -9796,19 +9796,393 @@
         "reason": "Studies R&D funding with hidden project difficulty, effort, and strategic withholding; delivery bonuses address information rents, while differing delivery values can make screening menus profitable.",
         "reviewed_at": "2026-12-17T07:42:07+00:00",
         "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7800385": {
+        "fingerprint": "480bacec33bd858039cf19ac8edf42179d42414d3b9e986686220d804b52232c",
+        "decision": "defer",
+        "reason": "The overlapping-generations analysis uses transition debt to redistribute climate costs across cohorts. The primary budget, solvency and compensation conditions are needed to distinguish an equilibrium-foundations contribution from the calibrated fiscal-policy application.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7800139": {
+        "fingerprint": "42db90c2b2cd60b8f4c001edcd0ccadfe7f0ec1f188ee83838e33933bc0d8490",
+        "decision": "defer",
+        "reason": "The abstract concerns protocol-specific validator security. There is insufficient verified evidence for a general economic mechanism result separable from the protocol-security analysis; that analysis was not pursued.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7800007": {
+        "fingerprint": "23694aa7155f2f3f455376898265dc4f5954f6aca4945d58f98f051dfbfb4a6f",
+        "decision": "defer",
+        "reason": "Benchmark-window choice trades off execution risk and price variability in a calibrated foreign-exchange setting. The underlying strategic trading game and welfare benchmark need primary-source inspection before treating this as microstructure theory.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7807799": {
+        "fingerprint": "18578281dc7a9a8e0f415c8a16e89779f5c89e5e6502fb983895c7a5d54c37cc",
+        "decision": "defer",
+        "reason": "The contribution presented is a distributed operator-splitting method for distributionally robust generalized Nash equilibria, illustrated by Cournot competition. Primary economic model and results are needed to establish a substantive theory contribution beyond equilibrium computation.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7807123": {
+        "fingerprint": "cc3fc498392ffa0408c970f56e52b1a29c17a9ea527e385d1a087fe974769d40",
+        "decision": "exclude",
+        "reason": "The contribution is empirical identification of how portfolio-manager livestreaming redirects attention and affects fund performance, rather than an analytical economic-theory result.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7806602": {
+        "fingerprint": "0e00f19a0fffbb31adf2785f981bc38dd18da05e2e6adf3874720ae7e5f9a3ae",
+        "decision": "defer",
+        "reason": "Delegation across linked AI tasks under a shared verification resource could inform organizational theory. The primary decision-rights, verification technology and incentive constraints are needed to distinguish that contribution from an operational resource-allocation framework.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7806109": {
+        "fingerprint": "341ec86400ee55e94df32355da6310b5b2483743aadba1e43df95a82c4425317",
+        "decision": "include",
+        "reason": "Studies robust price lotteries under distributional ambiguity, characterizing optimal finite price supports and how revenue losses shrink as pricing complexity increases.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7805460": {
+        "fingerprint": "fae8ef9258451da829ebf2908a3865199bc1f7205e5d4b89b60cd7a0cf011603",
+        "decision": "exclude",
+        "reason": "The main contribution estimates language barriers and migration frictions in an applied spatial general-equilibrium model and quantifies counterfactual welfare, rather than developing equilibrium foundations.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7804282": {
+        "fingerprint": "ae67edc8cede2ebb7fb552bc1529e21768a631c918d2667a007bd1feced386b2",
+        "decision": "defer",
+        "reason": "The abstract combines neutrality claims under alternative fiscal closures with a calibrated monetary-policy application. The exact preference, fiscal-backing and accounting assumptions are needed to assess the claimed foundational result.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7805279": {
+        "fingerprint": "de0a65f755aa1bfdb7b5be66134e9a70a29b79e11cfc79035591747db37cd3ad",
+        "decision": "exclude",
+        "reason": "Household bank records are used to estimate liquid-asset adjustment behavior and monetary transmission. The contribution is empirical and quantitative rather than a new choice or equilibrium foundation.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7804809": {
+        "fingerprint": "d0f67d39b66d1ad2c2ab1b660d4c0b362eac1d2a54465acffb28a7fcd586d104",
+        "decision": "defer",
+        "reason": "The comparison of maxmin utility and minmax regret concerns representation invariance and falsifiability. The baseline preference domain and permissible utility transformations are essential to interpreting the claims; an exact primary model was not obtained.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7804659": {
+        "fingerprint": "049e3c96368f7f259f15094da6937e6b156cb60b38fc19d9e0f7f2284ac5ac06",
+        "decision": "defer",
+        "reason": "A nonmonotone relation between volatility and high-frequency liquidity provision may be a microstructure result, but the primary market-maker objective, information structure and equilibrium conditions were not available for assessment.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7803759": {
+        "fingerprint": "15b78c99d917c0721d9747ad69016558160e4a6ea3e7f4a00ef7ba05cfad9392",
+        "decision": "defer",
+        "reason": "Joint digitalisation and defensive-security choice leads to an investment-invariance claim and policy comparisons under different externalities. The functional restrictions behind these results require the primary economic model.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7837159": {
+        "fingerprint": "608ce4a0090dc5cc26a0b2cba281fc0b7133df5882808c97abd589c7bff4d965",
+        "decision": "defer",
+        "reason": "Temporal-tree representations of covariate-dependent random utility could have a choice-foundations contribution. The representation domain and restrictions must be checked separately from the estimation algorithms and predictive application.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7839778": {
+        "fingerprint": "018548444c9f7ac89d263a6647ccc6e57451ff36585dc97a93dc290dcacb4b11",
+        "decision": "defer",
+        "reason": "The abstract claims existence, feedback stability and welfare results when marketing changes preferences and peer effects. Precise consumer preferences, firm objectives and adjustment dynamics are needed to assess these broad claims.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7839301": {
+        "fingerprint": "9cf271511a4418b49bd7be2fc6e691c47c9b413e7b792dd9854e7efa6d73b2ff",
+        "decision": "exclude",
+        "reason": "The analysis combines assumed recovery-cost curves with a thermodynamic analogy and deterministic logistics simulations, rather than an economic incentive, choice or equilibrium theory.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7839598": {
+        "fingerprint": "0f13c2d7de95b56cf6755b5f911ea3012cb4f9222c5775690da48a06ea7e0afc",
+        "decision": "defer",
+        "reason": "Mobilisation is explained through anticipated costs of inaction and shared salience. The strategic participation game, beliefs and source of complementarities must be specified before the claimed self-reinforcing equilibrium result can be assessed.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7839521": {
+        "fingerprint": "976bf2230f757120804f4b373714bf8176a86620b6e5f14e4d481ce35cff0a71",
+        "decision": "exclude",
+        "reason": "This is a proposal for defensive publication and patent-related digital commons, with tools for producing disclosures, rather than a substantive analytical economic model.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7803258": {
+        "fingerprint": "37c4bf5ca4a1fd4b2c8f6fbc98cc521922d7a3a4bbe25c58312c0c75ddf51a00",
+        "decision": "exclude",
+        "reason": "The contribution concerns units, compounding conventions and identities for spot and forward interest rates. It is financial mathematics and exposition rather than economic-theory foundations.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7803078": {
+        "fingerprint": "4fe6a47579ba65f893aa269d08ca05a8c21090e0342cb5bca8a4a2a6789ec474",
+        "decision": "exclude",
+        "reason": "The contribution is a multi-signal fraud-detection and decision-threshold system. Its statistical and engineering performance does not establish a substantive economic incentive or preference result.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7799618": {
+        "fingerprint": "f683f979babc7523bef6c44e70bc10e165fef679ffb98ff59308707a034d4ae2",
+        "decision": "exclude",
+        "reason": "The abstract develops graph-coloring and tournament-domination combinatorics without an economic allocation, incentive or equilibrium model.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7799178": {
+        "fingerprint": "de17f1e1dfa292173c4e4121044b7e2afa23bb739e3e8dfa9718ae6f7d5861b0",
+        "decision": "exclude",
+        "reason": "The paper offers an applied governance diagnosis and an index of policy suboptimization, rather than a specified economic game with substantive analytical results.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7801599": {
+        "fingerprint": "17be85f7116204aca1d1bd6fff1bfac4c009096b7370499c97a0b7be9db8a869",
+        "decision": "include",
+        "reason": "With single-recipient opportunities and uniform neighbor selection, extra links can reduce long-run diffusion by redirecting scarce opportunities; a first outgoing link weakly increases diffusion.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7800582": {
+        "fingerprint": "3e94279405be6b5c47db03f8c0049396b75d725b4e285ad144543753f6d1d4c3",
+        "decision": "defer",
+        "reason": "The source payload stops mid-sentence during the participation result. Preference projection, reserves and externality-sensitive stability are relevant, but a complete verified abstract or matching primary text is required.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7824838": {
+        "fingerprint": "1f2bb82db17a75550113f893cce231d0aed087a6968881d2c2306968b814f618",
+        "decision": "defer",
+        "reason": "The proposed escrow and restitution architecture claims first-best breach and reliance incentives. The actual timing, information, liquidity and incentive assumptions are needed to assess that equivalence, beyond the legal-institutional proposal.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7824758": {
+        "fingerprint": "26d534b6faa895014f569476b02b62d066e06cd604c90d02744d9e6e6d60dddd",
+        "decision": "defer",
+        "reason": "The restitution and underwriting proposal claims first-best bilateral precaution incentives. Primary care choices, insurance terms, causation and budget constraints are necessary to evaluate that claim rather than the institutional narrative.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7800180": {
+        "fingerprint": "1905daa9c406c3a33e0b93c825d2b46a817540aea330a1cacb41ae863c4ec4c3",
+        "decision": "include",
+        "reason": "Characterizes when ordinary-act choices identify smooth ambiguity aversion and finitely supported second-order beliefs, with polynomial and constant-absolute-aversion exceptions.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7800599": {
+        "fingerprint": "aa8ad218248cba854d1df366dbfb22cfc937709795b96f6e6966efa1f5df9d1f",
+        "decision": "exclude",
+        "reason": "The paper corrects availability-related bias in recommender-system choice estimation and evaluates prediction. The contribution is statistical estimation rather than a new economic choice or incentive foundation.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7800140": {
+        "fingerprint": "e8bbcd18b38d05775047a0db7faf615aca4f20669516d1afc7d78e64020e3a6a",
+        "decision": "exclude",
+        "reason": "The contribution is queue-performance analysis and costly arrival-order monitoring in an M/G/1 system, without strategic monitoring incentives or economic preference foundations.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7799865": {
+        "fingerprint": "9746c325953a3757e95a857ae2e86e46c4c40c4fdb478dae6a1db4761f3633b4",
+        "decision": "exclude",
+        "reason": "The abstract describes a probability problem about conditional expectations under enlarged filtrations, with a finance motivation but no substantive economic-theory result.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7830959": {
+        "fingerprint": "2f382ed65a4cb077322aa37146ca47882bde313b8777f7a4f1b20b65019b39d6",
+        "decision": "exclude",
+        "reason": "The contribution derives and illustrates credit-default-swap valuation formulas under Brazilian market conventions, rather than economic incentives or equilibrium foundations.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7833765": {
+        "fingerprint": "499147ce9a015742d3ca8e5cd34b487e81ccae9d685aca342ca50634b671611b",
+        "decision": "defer",
+        "reason": "The evidence concerns timing of corporate news around earnings and major events. A primary strategic information-release model is needed to determine whether there is a distinct analytical theory contribution beyond the empirical findings.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7798780": {
+        "fingerprint": "20d1376728701c8b53078138c3bd363ced939f2ab2f17d30f751090a9d20c690",
+        "decision": "defer",
+        "reason": "Sharp identified sets in discrete occupational choice and matching may inform choice foundations, but the primary economic restrictions must be separated from the econometric identification geometry before admission.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7798760": {
+        "fingerprint": "71a2e43c55789ad51e305c0aaeeba5af8596d6264e38c657927abb99412955ca",
+        "decision": "defer",
+        "reason": "The time-rate versus piece-rate comparison invokes enforced effort, monitoring and CARA risk preferences. The primary contract and enforcement restrictions are needed to assess the claimed contract-transformation threshold and outside-option neutrality.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7798041": {
+        "fingerprint": "cc4115e9cc1cc302dd4a9d311bcaf8a21241b3c1beed5b4a94b1d9bc8f061164",
+        "decision": "exclude",
+        "reason": "The contribution quantifies customer accumulation and aggregate productivity using firm data and a calibrated macroeconomic model, rather than providing new equilibrium foundations.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7835059": {
+        "fingerprint": "18ba01456c9dd0db08199158df8f97e8a9e5fd8da27b0281dc07f4d3762b9c3d",
+        "decision": "include",
+        "reason": "Compares promotional commitment and simultaneous pricing in dynamic retail competition; future market expansion can reverse pricing rankings in a specified symmetric interior equilibrium.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7835898": {
+        "fingerprint": "9fa279ae560527e91b39ae80ab782db05e351a41d37cc02992799391bd2f6d0b",
+        "decision": "exclude",
+        "reason": "The main contribution is an estimator and asymptotic inference for sparse networks with correlated random effects, not a network game or economic formation mechanism.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7798002": {
+        "fingerprint": "aa29761d733f13a9820299bf09e345bc56c1dca1a2640ea3e9b91b7bbc4d5f88",
+        "decision": "defer",
+        "reason": "The weighted joint-payoff construction is accompanied by broad core and welfare claims across heterogeneous applications. A precisely specified economic game and readable primary results are needed; unrelated technical applications were not investigated.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7798319": {
+        "fingerprint": "1e3e1029628225db1879730b44b57769663430a08d815aa1c9af4bbdaf0666a8",
+        "decision": "defer",
+        "reason": "Conditioning information changes entropy bounds for stochastic discount factors. The primary asset-pricing restrictions and optimality argument are needed to assess the economic-foundations content separately from moment-bound optimization.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7797840": {
+        "fingerprint": "c9dba3df90493cd99cf1319892701934ea43364ff862d3ac3470d7f58ff488d1",
+        "decision": "defer",
+        "reason": "Private fulfillment costs and provider exit interact with platform inventory and retention payments. Primary information, commitment and participation constraints are needed to distinguish a contract-theory result from the operational application.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7797661": {
+        "fingerprint": "084ed1a4b7fa1506f340948356c4b12366fb747b505d4c221113f8925f0a49ec",
+        "decision": "include",
+        "reason": "With post-default saving, characterizes debt unsustainability under weaker state-price conditions and a CRRA bond-economy sustainability threshold below mean growth.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7797486": {
+        "fingerprint": "6fa90eeffe20d3bd0fe1924c5d3f4cfe35e84b021b37810705575402af401272",
+        "decision": "exclude",
+        "reason": "Online accommodation prices are used to nowcast an inflation component. Data harmonization and forecasting accuracy are empirical contributions, not economic-theory foundations.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7796961": {
+        "fingerprint": "8b217932e699717c1a791816609a1f4078cb31f4c69a98a622a60903f7c331b7",
+        "decision": "exclude",
+        "reason": "The paper constructs and backtests an astrophysics-inspired portfolio indicator. It does not present a substantive economic incentive, preference or equilibrium mechanism.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7796942": {
+        "fingerprint": "648165d5becaa2fe50dfd56c66760161c808cfec081981e76e2b300ca070d2b1",
+        "decision": "exclude",
+        "reason": "The contribution applies an optimal-stopping representation to perceptual-decision data and reaction-time predictions, rather than developing general economic preference or information foundations.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7796143": {
+        "fingerprint": "8c8816e57958626dcbfb5b76777f20ff021e3eab27f0f212f03d6f325ce5123a",
+        "decision": "include",
+        "reason": "Studies two-dimensional reservation rules: a cell-filling priority resolves axiomatic indeterminacy and changes allocation outcomes under deferred acceptance.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7794078": {
+        "fingerprint": "2c018ccebe8572975f02b3f9b1b2ad34c20f3d12b475b7867dc9449fd312825b",
+        "decision": "defer",
+        "reason": "A coordinator selects collective discounting and risk attitudes with penalties for departures from individual preferences. The primary welfare objective, interpersonal comparability and feasibility restrictions are needed to assess the aggregation result.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7796838": {
+        "fingerprint": "c5a8bad3736842eb29c83754ddaa092f3f41e7b7d06d85e8f09aeebe13477789",
+        "decision": "defer",
+        "reason": "The current abstract could not be verified and the source identity or fingerprint changed. Do not substitute prior knowledge, an alias record or the authors' own work for matching current evidence.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
+      },
+      "10.2139/ssrn.7793443": {
+        "fingerprint": "ee17a74534824411a86a5daa7e6ff251eb276b22ca63ad20f53df3a723c3b6d4",
+        "decision": "exclude",
+        "reason": "The main contribution recovers a latent efficient-price process through statistical filtering and establishes estimation limits, rather than new economic price-formation or preference foundations.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7795879": {
+        "fingerprint": "7bc9fbad53fb2436c3b744729351c518bd61782ecb5e63892c5fc1799b93edad",
+        "decision": "include",
+        "reason": "In continuous-effort multi-project agency, weakly submodular costs support pure performance bundling; supermodular costs and sufficiently unequal project margins can make alternatives superior.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening"
+      },
+      "10.2139/ssrn.7795818": {
+        "fingerprint": "13840c8c49b2b4d5a047d7b7d8aad0b43cc9c368f3d1017e8749f819e9957e19",
+        "decision": "defer",
+        "reason": "The behavioral benchmark payload appears not to complete its advertised list of findings. A complete matching source and the underlying choice-theoretic result are needed before assessing whether it extends beyond empirical model comparison.",
+        "reviewed_at": "2026-12-19T08:22:01+00:00",
+        "reviewer": "Codex-assisted content screening",
+        "retry_after": "2026-12-21T08:22:01+00:00"
       }
     },
     "review_status": {
-      "last_completed": "2026-12-17T07:42:07+00:00",
-      "candidates_checked_through": "2026-12-17T05:58:24+00:00",
-      "collection_run": 49987867971,
+      "last_completed": "2026-12-19T08:22:01+00:00",
+      "candidates_checked_through": "2026-12-19T05:20:05+00:00",
+      "collection_run": 50448144522,
       "reviewed_count": 60,
       "decisions": {
-        "exclude": 25,
-        "defer": 29,
-        "include": 6
+        "defer": 34,
+        "exclude": 19,
+        "include": 7
       },
-      "remaining_candidates": 345
+      "remaining_candidates": 374
     }
   }
 }

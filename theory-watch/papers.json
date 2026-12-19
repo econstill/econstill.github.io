@@ -25,6 +25,240 @@
   },
   "papers": [
     {
+      "id": "7806109",
+      "doi": "10.2139/ssrn.7806109",
+      "title": "The Value of Menu Complexity in Screening with Limited Information",
+      "authors": [
+        "Zhi Chen"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7806109",
+      "topics": [
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "Consider a seller using a finite set of distinct prices for one product and seeking to maximize worst-case expected revenue...",
+      "indexed_at": "2026-12-18T20:42:09+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7806109",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-18T20:42:09+00:00",
+      "first_seen": "2026-12-19T05:20:05+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7806109"
+      ],
+      "fingerprint": "341ec86400ee55e94df32355da6310b5b2483743aadba1e43df95a82c4425317",
+      "selection_note": "Studies robust price lotteries under distributional ambiguity, characterizing optimal finite price supports and how revenue losses shrink as pricing complexity increases.",
+      "reviewed_at": "2026-12-19",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7806109"
+      ]
+    },
+    {
+      "id": "7801599",
+      "doi": "10.2139/ssrn.7801599",
+      "title": "More Links, Less Diffusion",
+      "authors": [
+        "Diego San Román",
+        "Sofía Ruiz-Palazuelos",
+        "Markus Kinateder"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7801599",
+      "topics": [
+        "Game Theory & Networks"
+      ],
+      "excerpt": "In standard diffusion models where providers transmit to all eligible neighbors, adding links weakly increases aggregate diffusion. We show that...",
+      "indexed_at": "2026-12-17T23:27:41+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7801599",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-17T23:27:41+00:00",
+      "first_seen": "2026-12-18T05:30:10+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7801599"
+      ],
+      "fingerprint": "17be85f7116204aca1d1bd6fff1bfac4c009096b7370499c97a0b7be9db8a869",
+      "selection_note": "With single-recipient opportunities and uniform neighbor selection, extra links can reduce long-run diffusion by redirecting scarce opportunities; a first outgoing link weakly increases diffusion.",
+      "reviewed_at": "2026-12-19",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7801599"
+      ]
+    },
+    {
+      "id": "7800180",
+      "doi": "10.2139/ssrn.7800180",
+      "title": "More Models or More Aversion?",
+      "authors": [
+        "Shuo Li Liu"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7800180",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "In the smooth ambiguity model, preferences over ordinary acts alone identify both the ambiguity index and a finitely supported second...",
+      "indexed_at": "2026-12-17T20:32:20+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7800180",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-17T20:32:20+00:00",
+      "first_seen": "2026-12-18T05:30:10+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7800180"
+      ],
+      "fingerprint": "1905daa9c406c3a33e0b93c825d2b46a817540aea330a1cacb41ae863c4ec4c3",
+      "selection_note": "Characterizes when ordinary-act choices identify smooth ambiguity aversion and finitely supported second-order beliefs, with polynomial and constant-absolute-aversion exceptions.",
+      "reviewed_at": "2026-12-19",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7800180"
+      ]
+    },
+    {
+      "id": "7835059",
+      "doi": "10.2139/ssrn.7835059",
+      "title": "Promotion Commitment and Order-Driven Market Expansion in Dynamic Retail Competition",
+      "authors": [
+        "Xin Geng",
+        "Zheyu Jiang",
+        "Nan Yang",
+        "Renyu (Philip) Zhang"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7835059",
+      "topics": [
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "Past orders can make a retailer's listing more visible to shoppers, so an order won today can expand its market...",
+      "indexed_at": "2026-12-17T14:55:56+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7835059",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-17T14:55:56+00:00",
+      "first_seen": "2026-12-18T05:30:10+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7835059"
+      ],
+      "fingerprint": "18ba01456c9dd0db08199158df8f97e8a9e5fd8da27b0281dc07f4d3762b9c3d",
+      "selection_note": "Compares promotional commitment and simultaneous pricing in dynamic retail competition; future market expansion can reverse pricing rankings in a specified symmetric interior equilibrium.",
+      "reviewed_at": "2026-12-19",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7835059"
+      ]
+    },
+    {
+      "id": "7797661",
+      "doi": "10.2139/ssrn.7797661",
+      "title": "Self-Enforcing Debt in Incomplete Markets",
+      "authors": [
+        "V. Filipe Martins-da-Rocha",
+        "Pedro Quirino",
+        "Antônio Schwanke"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797661",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "When can sovereign debt be self-enforcing if a country that defaults can still save? We study repayment plans that the...",
+      "indexed_at": "2026-12-17T13:15:04+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7797661",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-17T13:15:04+00:00",
+      "first_seen": "2026-12-18T05:30:10+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7797661"
+      ],
+      "fingerprint": "084ed1a4b7fa1506f340948356c4b12366fb747b505d4c221113f8925f0a49ec",
+      "selection_note": "With post-default saving, characterizes debt unsustainability under weaker state-price conditions and a CRRA bond-economy sustainability threshold below mean growth.",
+      "reviewed_at": "2026-12-19",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7797661"
+      ]
+    },
+    {
+      "id": "7796143",
+      "doi": "10.2139/ssrn.7796143",
+      "title": "Vertical, Horizontal, and Local Reservations: Constitutional Implementation of Affirmative Action under Article 371D in Andhra Pradesh",
+      "authors": [
+        "Ajayendra Rudraraju"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7796143",
+      "topics": [
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "Sönmez and Yenmez (forthcoming) show that the Supreme Court of India's mandates in Saurav Yadav (2020), written as axioms, are...",
+      "indexed_at": "2026-12-17T10:25:59+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7796143",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-17T10:25:59+00:00",
+      "first_seen": "2026-12-18T05:30:10+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7796143"
+      ],
+      "fingerprint": "8c8816e57958626dcbfb5b76777f20ff021e3eab27f0f212f03d6f325ce5123a",
+      "selection_note": "Studies two-dimensional reservation rules: a cell-filling priority resolves axiomatic indeterminacy and changes allocation outcomes under deferred acceptance.",
+      "reviewed_at": "2026-12-19",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7796143"
+      ]
+    },
+    {
+      "id": "7795879",
+      "doi": "10.2139/ssrn.7795879",
+      "title": "Pure Performance Bundling in Multi-project Agency: (Sub-)Optimality under Continuous Effort",
+      "authors": [
+        "Zijia Wang",
+        "Zhewei Wang",
+        "Bo Shen",
+        "Jingfeng Lu"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7795879",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "excerpt": "This paper studies the (sub-)optimality of pure performance bundling (PPB) in multi-project principal-agent models with continuous effort. While the optimality...",
+      "indexed_at": "2026-12-17T07:00:35+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7795879",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-17T07:00:36+00:00",
+      "first_seen": "2026-12-18T05:30:10+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7795879"
+      ],
+      "fingerprint": "7bc9fbad53fb2436c3b744729351c518bd61782ecb5e63892c5fc1799b93edad",
+      "selection_note": "In continuous-effort multi-project agency, weakly submodular costs support pure performance bundling; supermodular costs and sufficiently unequal project margins can make alternatives superior.",
+      "reviewed_at": "2026-12-19",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7795879"
+      ]
+    },
+    {
       "id": "7794680",
       "doi": "10.2139/ssrn.7794680",
       "title": "Exclusivity in Collaborative Innovation",
@@ -8995,17 +9229,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-17",
+  "last_selection_review": "2026-12-19",
   "review_status": {
-    "last_completed": "2026-12-17T07:42:07+00:00",
-    "candidates_checked_through": "2026-12-17T05:58:24+00:00",
-    "collection_run": 49987867971,
+    "last_completed": "2026-12-19T08:22:01+00:00",
+    "candidates_checked_through": "2026-12-19T05:20:05+00:00",
+    "collection_run": 50448144522,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 25,
-      "defer": 29,
-      "include": 6
+      "defer": 34,
+      "exclude": 19,
+      "include": 7
     },
-    "remaining_candidates": 345
+    "remaining_candidates": 374
   }
 }
