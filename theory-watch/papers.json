@@ -25,6 +25,174 @@
   },
   "papers": [
     {
+      "id": "7805961",
+      "doi": "10.2139/ssrn.7805961",
+      "title": "Unwanted Liquidity",
+      "authors": [
+        "Athanasios Geromichalos",
+        "Lucas Herrenbrueck",
+        "Changhyun Lee",
+        "Sukjoon Lee",
+        "Zijian Wang"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7805961",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "Institutional investors with long-dated liabilities seek assets with low default risk, yet safe assets also tend to be highly liquid...",
+      "indexed_at": "2026-12-19T08:28:37+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7805961",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-19T08:28:37+00:00",
+      "first_seen": "2026-12-20T05:09:16+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7805961"
+      ],
+      "fingerprint": "c3aceea63956c3a767bf3bf363d795e328bbd47477679284388503d11da5b1d7",
+      "selection_note": "When larger trading pools improve matching, buy-and-hold investors can lower a bond’s price: fewer opportunities to resell it can outweigh the scarcity of the remaining bonds.",
+      "reviewed_at": "2026-12-20",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7805961",
+        "https://repec.dss.ucdavis.edu/files/dsxgqigm7gcjlerh3zipyo9i2b7n/Unwanted_Liquidity.pdf"
+      ]
+    },
+    {
+      "id": "7802338",
+      "doi": "10.2139/ssrn.7802338",
+      "title": "Persuasion with Bounded Posterior Supports: Pairing, Pooling, and the Market for Lemons",
+      "authors": [
+        "Yunchuan Liu"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7802338",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "excerpt": "A grading seller in a lemons market wants buyers' estimates to vary little, yet grades may pool only nearby qualities...",
+      "indexed_at": "2026-12-19T05:49:31+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7802338",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-19T05:49:31+00:00",
+      "first_seen": "2026-12-20T05:09:16+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7802338"
+      ],
+      "fingerprint": "db336afc52c167627c88f7706d46b5240adfd42864099c85711376e5d223c32d",
+      "selection_note": "When each grade can pool only a bounded range of qualities, the paper gives an optimality test for persuasion and shows how pairing qualities at the distance limit can outperform interval grading.",
+      "reviewed_at": "2026-12-20",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7802338"
+      ]
+    },
+    {
+      "id": "7793879",
+      "doi": "10.2139/ssrn.7793879",
+      "title": "Debt Overhang versus Liquidity: Equilibrium Transitions in Heterogeneous-Agent Economies",
+      "authors": [
+        "Abdoulaye Ndiaye"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7793879",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "Macroeconomists routinely compute transition paths after unexpected income or policy shocks, presuming that a unique equilibrium exists. If existence fails...",
+      "indexed_at": "2026-12-17T06:22:38+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7793879",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-17T06:22:38+00:00",
+      "first_seen": "2026-12-18T05:30:10+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7793879"
+      ],
+      "fingerprint": "352de7bef8621a7ca86bdc2fe1840b4364a6e9f9a78f1ee2d81df3a42fe4ebbd",
+      "selection_note": "Debt overhang can preclude an equilibrium transition in a Huggett economy. An invariant band of interest rates gives existence; without borrowing, intertemporal gross substitutes and an elasticity of at least one give uniqueness.",
+      "reviewed_at": "2026-12-20",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7793879",
+        "https://arxiv.org/pdf/2612.10055"
+      ]
+    },
+    {
+      "id": "7781198",
+      "doi": "10.2139/ssrn.7781198",
+      "title": "Verifiably Correct Corporate Capital Structure: Learning from Lean",
+      "authors": [
+        "Murray Z. Frank"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781198",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "Theory connects assumptions to results. I use the Lean proof assistant to examine whether classic results in capital structure theory...",
+      "indexed_at": "2026-12-15T08:02:53+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7781198",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-15T08:02:53+00:00",
+      "first_seen": "2026-12-15T19:36:50+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7781198"
+      ],
+      "fingerprint": "43a3f854d96c1f841639162d1a0f3b8fd7c4b7f4badecbec34c747935c85ffc2",
+      "selection_note": "Higher profits alone need not induce more borrowing. In the static tradeoff model, profits leave optimal debt unchanged if purely additive, but can raise borrowing by lowering incremental distress costs.",
+      "reviewed_at": "2026-12-20",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7781198",
+        "https://raw.githubusercontent.com/mzfrank/lean-capital-structure/main/paper/verifiable_capital_structure.pdf"
+      ]
+    },
+    {
+      "id": "7814459",
+      "doi": "10.2139/ssrn.7814459",
+      "title": "When Carry Crowds: Endogenous Foreign Exchange Crash Risk, Capital Inflows, And Foreign-Investor Coordination",
+      "authors": [
+        "Lei Pan"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7814459",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "This paper develops a tractable model of crowded carry trades in which foreign capital inflows endogenously increase exchange-rate crash risk...",
+      "indexed_at": "2026-12-14T19:31:51+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7814459",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-14T19:31:51+00:00",
+      "first_seen": "2026-12-15T19:36:50+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7814459"
+      ],
+      "fingerprint": "1233f5ba76986b918eb95d7c2c0cdd065055e3e0e0e98ea57eaa5b2a1dbcfbe5",
+      "selection_note": "In a mean-variance model with rare currency crashes, positive baseline carry gives a unique equilibrium. With negative baseline carry, sufficiently strong appreciation feedback can sustain both zero and high inflows.",
+      "reviewed_at": "2026-12-20",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7814459",
+        "https://leipanecon.github.io/research/Foreign%20Exchange%20Crash%20Risk.pdf"
+      ]
+    },
+    {
       "id": "7806109",
       "doi": "10.2139/ssrn.7806109",
       "title": "The Value of Menu Complexity in Screening with Limited Information",
@@ -9229,17 +9397,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-19",
+  "last_selection_review": "2026-12-20",
   "review_status": {
-    "last_completed": "2026-12-19T08:22:01+00:00",
-    "candidates_checked_through": "2026-12-19T05:20:05+00:00",
-    "collection_run": 50448144522,
+    "last_completed": "2026-12-20T07:37:22+00:00",
+    "candidates_checked_through": "2026-12-20T05:09:16+00:00",
+    "collection_run": 50584351419,
     "reviewed_count": 60,
     "decisions": {
-      "defer": 34,
-      "exclude": 19,
-      "include": 7
+      "include": 5,
+      "exclude": 8,
+      "defer": 47
     },
-    "remaining_candidates": 374
+    "remaining_candidates": 369
   }
 }
