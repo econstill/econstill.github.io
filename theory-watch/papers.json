@@ -25,6 +25,145 @@
   },
   "papers": [
     {
+      "id": "7761999",
+      "doi": "10.2139/ssrn.7761999",
+      "title": "Strategic Repayment on Graphons: Which Payment Freezes Survive Network Sampling",
+      "authors": [
+        "Hicham El Kaissi"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761999",
+      "topics": [
+        "Game Theory & Networks"
+      ],
+      "excerpt": "In the two-date settlement model of El Kaissi [2026], banks can defer payments they can afford to retain cash for...",
+      "indexed_at": "2026-12-09T04:21:26+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7761999",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T04:21:26+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7761999"
+      ],
+      "fingerprint": "6830d0350204b387ea88df9e7b93d6598b9ab00aee3042fdb5fd5551fbbed413",
+      "selection_note": "Banks may delay payments to cover interim funding needs. With a bounded liability kernel and rising sampling concentration, finite equilibria approach the graphon equilibrium set. Strict margins and interior invertibility give the converse for a particular equilibrium.",
+      "reviewed_at": "2026-12-21",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7761999",
+        "https://arxiv.org/html/2611.38328v1"
+      ]
+    },
+    {
+      "id": "7790138",
+      "doi": "10.2139/ssrn.7790138",
+      "title": "Internalization and Displayed Liquidity",
+      "authors": [
+        "Robert Bartlett",
+        "August Chen",
+        "Thomas Ernst",
+        "Alexander Ober"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7790138",
+      "topics": [
+        "Industrial Organization Theory",
+        "Information & Contracts"
+      ],
+      "excerpt": "We explore the role of the National Best Bid and Offer (NBBO) as an informational benchmark. We begin with a...",
+      "indexed_at": "2026-12-07T17:03:46+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7790138",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-07T17:03:46+00:00",
+      "first_seen": "2026-12-08T10:59:02+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7790138"
+      ],
+      "fingerprint": "ea4be56df1896c2efad4166591475223ea44d5e1f6e404b3c1bcf3a89b0becc2",
+      "selection_note": "Routing the cheapest orders away from an exchange can make its quote less informative about dealer costs. Under linear updating, the model gives a block-size threshold above which this loss of precision raises dealers' limiting margins.",
+      "reviewed_at": "2026-12-21",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7790138",
+        "https://www.sec.gov/comments/S7-2026-20/s7202620-1181019-4184766.pdf#page=3"
+      ]
+    },
+    {
+      "id": "7796118",
+      "doi": "10.2139/ssrn.7796118",
+      "title": "The Term Structure of Dollar Funding",
+      "authors": [
+        "Cara Bordier",
+        "Angelo Ranaldo",
+        "Andreas Schrimpf"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7796118",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "Borrowing dollars through the foreign exchange (FX) swap market carries a premium over borrowing them directly in money markets-the familiar...",
+      "indexed_at": "2026-12-07T13:59:52+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7796118",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-07T13:59:52+00:00",
+      "first_seen": "2026-12-08T10:59:02+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7796118"
+      ],
+      "fingerprint": "57b069b50730f6e3ea6ab58df30a0dd54ea17a017b4149e4437f695edac94f84",
+      "selection_note": "Dealers trade off balance sheet costs against refinancing risk. In the model, dealer risk tolerance affects the magnitude of the gap between long and rolled short funding premia, but not which premium is higher.",
+      "reviewed_at": "2026-12-21",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7796118",
+        "https://www.bis.org/publications/working-paper-1404-term-structure-dollar-funding.pdf"
+      ]
+    },
+    {
+      "id": "7564898",
+      "doi": "10.2139/ssrn.7564898",
+      "title": "Automation, Savings, and Breakaway to a Post-Labour Economy",
+      "authors": [
+        "Omer Edhan",
+        "Ziv Hellman"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7564898",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "When does automation become an economically self-sustaining process? We define automation breakaway as the condition under which saving generated by...",
+      "indexed_at": "2026-10-06T18:29:45+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7564898",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-10-06T18:29:46+00:00",
+      "first_seen": "2026-10-15T11:48:21+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7564898"
+      ],
+      "fingerprint": "9fa72c1c430d0fd6a577625bc0e31ab209b37ea96650a8843cbe0c3a343a10ab",
+      "selection_note": "With competitive factor prices and fixed saving rates by income source, shifting income toward artificial labor can offset lost output in financing further automation. The ability to do without worker savings is distinct from the incentive to do so.",
+      "reviewed_at": "2026-12-21",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7564898",
+        "https://arxiv.org/html/2610.06296v1"
+      ]
+    },
+    {
       "id": "7805961",
       "doi": "10.2139/ssrn.7805961",
       "title": "Unwanted Liquidity",
@@ -9397,17 +9536,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-20",
+  "last_selection_review": "2026-12-21",
   "review_status": {
-    "last_completed": "2026-12-20T07:37:22+00:00",
-    "candidates_checked_through": "2026-12-20T05:09:16+00:00",
-    "collection_run": 50584351419,
+    "last_completed": "2026-12-21T07:41:28+00:00",
+    "candidates_checked_through": "2026-12-21T05:46:48+00:00",
+    "collection_run": 50737760678,
     "reviewed_count": 60,
     "decisions": {
-      "include": 5,
       "exclude": 8,
-      "defer": 47
+      "defer": 48,
+      "include": 4
     },
-    "remaining_candidates": 369
+    "remaining_candidates": 359
   }
 }
