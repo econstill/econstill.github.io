@@ -25,6 +25,211 @@
   },
   "papers": [
     {
+      "id": "7807698",
+      "doi": "10.2139/ssrn.7807698",
+      "title": "Existence of ε-Equilibria in Quitting Games with any Number of Players",
+      "authors": [
+        "Yannik Ole Schiffner"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7807698",
+      "topics": [
+        "Game Theory & Networks"
+      ],
+      "excerpt": "In a quitting game, finitely many players decide at every stage whether to quit; the game ends as soon as...",
+      "indexed_at": "2026-12-22T04:03:57+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7807698",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-22T04:03:57+00:00",
+      "first_seen": "2026-12-22T06:48:15+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7807698"
+      ],
+      "fingerprint": "4122e0204130931cd4553e0caf218c067cf99f3fc5a64699b92ba2ca9bd1fb6d",
+      "selection_note": "Every quitting game with finitely many players admits independent behavior strategies such that no player can gain more than a chosen positive tolerance by changing their entire quitting strategy.",
+      "reviewed_at": "2026-12-22",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7807698",
+        "https://github.com/yannikoleschiffner-afk/quitting-games-lean",
+        "https://github.com/yannikoleschiffner-afk/quitting-games-lean/blob/main/lean/QuittingGames/Basic.lean"
+      ]
+    },
+    {
+      "id": "7841978",
+      "doi": "10.2139/ssrn.7841978",
+      "title": "Aumann Meets Spohn in the Tropics: Agreement and Speculation with Ranking Functions",
+      "authors": [
+        "Burkhard C. Schipper"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7841978",
+      "topics": [
+        "Decision & Social Choice",
+        "Information & Contracts"
+      ],
+      "excerpt": "We prove two agreement theorems for ranking functions. The first extends Aumann's (1976) \"No agreeing to disagree\" theorem: If agents...",
+      "indexed_at": "2026-12-21T21:24:11+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7841978",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-21T21:24:11+00:00",
+      "first_seen": "2026-12-22T06:48:15+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7841978"
+      ],
+      "fingerprint": "8541895315e9d7626501441318e06c5eab09785b3c30bfb4290ee054c5bf06c8",
+      "selection_note": "With ranked beliefs, a common prior suffices to rule out speculative bets whose unanimous acceptance is common knowledge. A weaker condition is necessary and sufficient: each common knowledge component contains a state that all agents there rank zero.",
+      "reviewed_at": "2026-12-22",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7841978",
+        "https://arxiv.org/html/2612.31864v1"
+      ]
+    },
+    {
+      "id": "7808482",
+      "doi": "10.2139/ssrn.7808482",
+      "title": "Market Making and Informed Trading: Leakage of Information and Adverse Selection",
+      "authors": [
+        "Álvaro Cartea",
+        "Adrien Mathieu",
+        "Leandro Sánchez-Betancourt"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7808482",
+      "topics": [
+        "Information & Contracts",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "We characterize the equilibrium between an informed trader and a monopolist market maker who cannot distinguish informed orders from the...",
+      "indexed_at": "2026-12-21T18:11:13+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7808482",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-21T18:11:14+00:00",
+      "first_seen": "2026-12-22T06:48:15+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7808482"
+      ],
+      "fingerprint": "a9f3b9000218ff72f4346f445e722c38fccd0ebc881a5fce578ea1ff022c3252",
+      "selection_note": "When a market maker uses a signal to set quotes, the trader can learn more about future price changes. In numerical examples with linear quotes, the resulting adverse selection can make the market maker prefer to ignore the signal.",
+      "reviewed_at": "2026-12-22",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7808482",
+        "https://arxiv.org/html/2612.18365v1"
+      ]
+    },
+    {
+      "id": "7804879",
+      "doi": "10.2139/ssrn.7804879",
+      "title": "Learning to Compete: Intellectual Property and Generative AI",
+      "authors": [
+        "Peter Achim"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7804879",
+      "topics": [
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "This paper develops a microeconomic framework for generative AI as a promptresponsive production technology whose productive capabilities are learned from...",
+      "indexed_at": "2026-12-21T09:32:21+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7804879",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-21T09:32:21+00:00",
+      "first_seen": "2026-12-22T06:48:15+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7804879"
+      ],
+      "fingerprint": "fbe32bb67d9ed3d0e195b74eea74be13657f0538d31d433cfcf1a6ee625a5c75",
+      "selection_note": "When style varies more across creators than content does, some limits on imitation induce creators to produce enough extra training material to improve AI accuracy relative to unrestricted imitation in the large-market model.",
+      "reviewed_at": "2026-12-22",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7804879",
+        "https://arxiv.org/html/2612.15389v1"
+      ]
+    },
+    {
+      "id": "7804809",
+      "doi": "10.2139/ssrn.7804809",
+      "title": "Maxmin utility or minmax regret? Consistency and falsifiability under multiple priors",
+      "authors": [
+        "Andriy Zapechelnyuk"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7804809",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "A criterion of choice under ambiguity is consistent if its choices do not depend on which utility function is used...",
+      "indexed_at": "2026-12-18T17:25:26+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7804809",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-18T17:25:27+00:00",
+      "first_seen": "2026-12-19T05:20:05+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7804809"
+      ],
+      "fingerprint": "d0f67d39b66d1ad2c2ab1b660d4c0b362eac1d2a54465acffb28a7fcd586d104",
+      "selection_note": "Adding a state-specific constant to every action's payoff preserves choices under each single prior. With multiple priors, this change can reverse maxmin utility rankings while leaving minmax regret rankings intact.",
+      "reviewed_at": "2026-12-22",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7804809",
+        "https://www.zapechelnyuk.com/ConsistencyFalsifiability.pdf"
+      ]
+    },
+    {
+      "id": "7542541",
+      "doi": "10.2139/ssrn.7542541",
+      "title": "Liability for Rogue Behaviors of Agentic AI",
+      "authors": [
+        "Gleb Papyshev",
+        "Keith Jin Deng Chan",
+        "Sara Migliorini"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7542541",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "excerpt": "This article addresses liability for harm caused by rogue behaviors in agentic AI systems (AAI), such as specification gaming and...",
+      "indexed_at": "2026-09-30T03:19:46+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7542541",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-09-30T03:19:46+00:00",
+      "first_seen": "2026-10-15T11:48:21+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7542541"
+      ],
+      "fingerprint": "3bbd4a20fab3f995493f73d959efd6909c2e6d768078a37bd52c929aa73ea993",
+      "selection_note": "If a satisfactory explanation of AI harm proves the developer invested in benchmarking, the optimal rule imposes damages only when the explanation falls short. More reliable explanations allow smaller penalties without weakening the incentive to invest.",
+      "reviewed_at": "2026-12-22",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7542541",
+        "https://www.sciencedirect.com/science/article/pii/S0308596126001898"
+      ]
+    },
+    {
       "id": "7761999",
       "doi": "10.2139/ssrn.7761999",
       "title": "Strategic Repayment on Graphons: Which Payment Freezes Survive Network Sampling",
@@ -9537,17 +9742,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-21",
+  "last_selection_review": "2026-12-22",
   "review_status": {
-    "last_completed": "2026-12-21T07:41:28+00:00",
-    "candidates_checked_through": "2026-12-21T05:46:48+00:00",
-    "collection_run": 50737760678,
+    "last_completed": "2026-12-22T07:46:00+00:00",
+    "candidates_checked_through": "2026-12-22T06:48:15+00:00",
+    "collection_run": 50993599227,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 8,
-      "defer": 48,
-      "include": 4
+      "exclude": 11,
+      "defer": 43,
+      "include": 6
     },
-    "remaining_candidates": 359
+    "remaining_candidates": 361
   }
 }

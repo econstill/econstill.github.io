@@ -8,6 +8,48 @@
     <lastBuildDate>Tue, 22 Dec 2026 06:48:15 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <item>
+      <title>Existence of ε-Equilibria in Quitting Games with any Number of Players</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7807698</link>
+      <guid isPermaLink="false">10.2139/ssrn.7807698</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Yannik Ole Schiffner. Added 22 Dec 2026. DOI registered 22 Dec 2026. Game Theory &amp; Networks. In a quitting game, finitely many players decide at every stage whether to quit; the game ends as soon as...</description>
+    </item>
+    <item>
+      <title>Aumann Meets Spohn in the Tropics: Agreement and Speculation with Ranking Functions</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7841978</link>
+      <guid isPermaLink="false">10.2139/ssrn.7841978</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Burkhard C. Schipper. Added 22 Dec 2026. DOI registered 21 Dec 2026. Decision &amp; Social Choice / Information &amp; Contracts. We prove two agreement theorems for ranking functions. The first extends Aumann's (1976) "No agreeing to disagree" theorem: If agents...</description>
+    </item>
+    <item>
+      <title>Market Making and Informed Trading: Leakage of Information and Adverse Selection</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7808482</link>
+      <guid isPermaLink="false">10.2139/ssrn.7808482</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Álvaro Cartea, Adrien Mathieu, Leandro Sánchez-Betancourt. Added 22 Dec 2026. DOI registered 21 Dec 2026. Information &amp; Contracts / Industrial Organization Theory. We characterize the equilibrium between an informed trader and a monopolist market maker who cannot distinguish informed orders from the...</description>
+    </item>
+    <item>
+      <title>Learning to Compete: Intellectual Property and Generative AI</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7804879</link>
+      <guid isPermaLink="false">10.2139/ssrn.7804879</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Peter Achim. Added 22 Dec 2026. DOI registered 21 Dec 2026. Industrial Organization Theory. This paper develops a microeconomic framework for generative AI as a promptresponsive production technology whose productive capabilities are learned from...</description>
+    </item>
+    <item>
+      <title>Maxmin utility or minmax regret? Consistency and falsifiability under multiple priors</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7804809</link>
+      <guid isPermaLink="false">10.2139/ssrn.7804809</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Andriy Zapechelnyuk. Added 22 Dec 2026. DOI registered 18 Dec 2026. Decision &amp; Social Choice. A criterion of choice under ambiguity is consistent if its choices do not depend on which utility function is used...</description>
+    </item>
+    <item>
+      <title>Liability for Rogue Behaviors of Agentic AI</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7542541</link>
+      <guid isPermaLink="false">10.2139/ssrn.7542541</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Gleb Papyshev, Keith Jin Deng Chan, Sara Migliorini. Added 22 Dec 2026. DOI registered 30 Sep 2026. Information &amp; Contracts. This article addresses liability for harm caused by rogue behaviors in agentic AI systems (AAI), such as specification gaming and...</description>
+    </item>
+    <item>
       <title>Strategic Repayment on Graphons: Which Payment Freezes Survive Network Sampling</title>
       <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761999</link>
       <guid isPermaLink="false">10.2139/ssrn.7761999</guid>
@@ -664,48 +706,6 @@
       <guid isPermaLink="false">10.2139/ssrn.7730500</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <description>Hamed Ghoddusi, Julia Eisenberg. Added 02 Dec 2026. DOI registered 30 Nov 2026. Industrial Organization Theory. Does higher volatility make firms adjust prices more often? We study a firm whose desired price follows geometric Brownian motion...</description>
-    </item>
-    <item>
-      <title>The Taste Trap How Consumer Reviews Distort Quality Investment</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7730279</link>
-      <guid isPermaLink="false">10.2139/ssrn.7730279</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Alessandro Fedele. Added 02 Dec 2026. DOI registered 30 Nov 2026. Industrial Organization Theory / Information &amp; Contracts. We investigate how biased consumer reviews affect monopolistically competitive firms' investment in the quality of experience goods. Review bias arises...</description>
-    </item>
-    <item>
-      <title>A Simple Proof of Koray’s Theorem</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7729080</link>
-      <guid isPermaLink="false">10.2139/ssrn.7729080</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Hector Hermida-Rivera. Added 02 Dec 2026. DOI registered 30 Nov 2026. Decision &amp; Social Choice. In this note, I provide a direct and self-contained proof of Koray's (2000) theorem, by which a neutral and unanimous...</description>
-    </item>
-    <item>
-      <title>Minimum Tax Rates in Markov Perfect Equilibrium</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771379</link>
-      <guid isPermaLink="false">10.2139/ssrn.7771379</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Nikolaj Moretti. Added 02 Dec 2026. DOI registered 30 Nov 2026. Game Theory &amp; Networks. Static models of tax competition suggest that a minimum tax can make even low-tax jurisdictions better off, so that the...</description>
-    </item>
-    <item>
-      <title>Market Design of Contest Platforms</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7727918</link>
-      <guid isPermaLink="false">10.2139/ssrn.7727918</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Zongsen Yang, Pin Gao, Xiao Lei, Zizhuo Wang. Added 02 Dec 2026. DOI registered 24 Nov 2026. Mechanism &amp; Market Design / Game Theory &amp; Networks. Many online platforms in gaming, fitness, and education repeatedly organize large-scale contests to excite users. We study the market design...</description>
-    </item>
-    <item>
-      <title>The Online Arrow–Debreu Model: Minimax-Optimal Price Learning via Per-Arrival Tâtonnement—and Beyond</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7724299</link>
-      <guid isPermaLink="false">10.2139/ssrn.7724299</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Guangyuan Yuan, Jiawen Yang, Yao Liu, Caihua Chen, Yang Zhan, Yinyu Ye. Added 02 Dec 2026. DOI registered 24 Nov 2026. Equilibrium &amp; Mathematical Economics. The Arrow–Debreu model is a foundational framework for decentralized exchange. It coordinates individual choices and market clearing through prices without...</description>
-    </item>
-    <item>
-      <title>When Does Preference Dispersion Contract the Nash Bargaining Policy?</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7684864</link>
-      <guid isPermaLink="false">10.2139/ssrn.7684864</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Daeseok Kim. Added 01 Dec 2026. DOI registered 13 Nov 2026. Game Theory &amp; Networks / Decision &amp; Social Choice. We study when greater dispersion of bargainers' ideal points moves the symmetric Nash bargaining policy toward the status quo without...</description>
     </item>
   </channel>
 </rss>
