@@ -6,22 +6,22 @@
   "archive_kind": "selected_papers",
   "selection": "Content-screened microeconomic-theory selections; automatic discovery alone never authorizes publication",
   "rule_version": "semantic-3.0-micro-candidates",
-  "last_successful_check": "2026-12-22T06:48:15+00:00",
+  "last_successful_check": "2026-12-23T06:07:33+00:00",
   "screening": {
-    "retrieved": 145,
-    "included": 9,
-    "review": 25,
-    "excluded": 590,
-    "cached": 266
+    "retrieved": 156,
+    "included": 14,
+    "review": 33,
+    "excluded": 694,
+    "cached": 385
   },
   "coverage_start": "2026-09-30",
   "last_collection": {
-    "from": "2026-12-19",
-    "through": "2026-12-22",
+    "from": "2026-12-20",
+    "through": "2026-12-23",
     "date_field": "deposit",
-    "records_checked": 624,
-    "new_matches": 19,
-    "changed_matches": 0
+    "records_checked": 741,
+    "new_matches": 22,
+    "changed_matches": 2
   },
   "papers": [
     {
@@ -404,38 +404,6 @@
       "review_sources": [
         "https://api.crossref.org/works/10.2139/ssrn.7805961",
         "https://repec.dss.ucdavis.edu/files/dsxgqigm7gcjlerh3zipyo9i2b7n/Unwanted_Liquidity.pdf"
-      ]
-    },
-    {
-      "id": "7802338",
-      "doi": "10.2139/ssrn.7802338",
-      "title": "Persuasion with Bounded Posterior Supports: Pairing, Pooling, and the Market for Lemons",
-      "authors": [
-        "Yunchuan Liu"
-      ],
-      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7802338",
-      "topics": [
-        "Information & Contracts"
-      ],
-      "excerpt": "A grading seller in a lemons market wants buyers' estimates to vary little, yet grades may pool only nearby qualities...",
-      "indexed_at": "2026-12-19T05:49:31+00:00",
-      "selection_reason": "Content-screened selection",
-      "has_abstract": true,
-      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7802338",
-      "jel_codes": [],
-      "posted_date": null,
-      "source_metadata_updated_at": "2026-12-19T05:49:31+00:00",
-      "first_seen": "2026-12-20T05:09:16+00:00",
-      "record_updated_at": null,
-      "ssrn_ids": [
-        "7802338"
-      ],
-      "fingerprint": "db336afc52c167627c88f7706d46b5240adfd42864099c85711376e5d223c32d",
-      "selection_note": "When each grade can pool only a bounded range of qualities, the paper gives an optimality test for persuasion and shows how pairing qualities at the distance limit can outperform interval grading.",
-      "reviewed_at": "2026-12-20",
-      "review_level": "abstract_and_source",
-      "review_sources": [
-        "https://api.crossref.org/works/10.2139/ssrn.7802338"
       ]
     },
     {
