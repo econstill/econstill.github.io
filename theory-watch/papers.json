@@ -25,6 +25,174 @@
   },
   "papers": [
     {
+      "id": "7854540",
+      "doi": "10.2139/ssrn.7854540",
+      "title": "Accounting Conservatism and the Form of Effort Costs",
+      "authors": [
+        "Yasuhiro Ohta"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7854540",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "excerpt": "This paper studies how the shape of accounting noise affects the cost of inducing managerial effort when effort is binary...",
+      "indexed_at": "2026-12-22T20:47:41+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7854540",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-22T20:47:41+00:00",
+      "first_seen": "2026-12-23T06:07:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7854540"
+      ],
+      "fingerprint": "2a213f7a26130acbb5a49013e19ad8fad8bbc23343c525496e0052d5535b3350",
+      "selection_note": "In a binary-effort model with limited liability and asymmetric Laplace noise, the cheapest reporting system can switch from conservative to aggressive when effort costs money instead of utility. The reversal occurs at fixed Fisher information with sufficiently high constant absolute risk aversion.",
+      "reviewed_at": "2026-12-23",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7854540"
+      ]
+    },
+    {
+      "id": "7812578",
+      "doi": "10.2139/ssrn.7812578",
+      "title": "Revenue of Approximate Correlated Equilibria in First-price Auctions",
+      "authors": [
+        "Tingyi Lin"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7812578",
+      "topics": [
+        "Mechanism & Market Design",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "We study the revenue of approximate correlated equilibria in first-price auctions, the outcome of learning with low swap regret. We...",
+      "indexed_at": "2026-12-22T11:49:48+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7812578",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-22T11:49:48+00:00",
+      "first_seen": "2026-12-23T06:07:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7812578"
+      ],
+      "fingerprint": "3f986d199cbb19e80e787072299c6f350f773d1a38f26fc39c486f0a5fde83b1",
+      "selection_note": "In a first-price auction, the worst revenue loss scales with the square root of the gain allowed from deviating from bid recommendations, up to grid error. With two unit-value bidders, the same bound holds for any fixed fraction of the losing bid charged to the loser.",
+      "reviewed_at": "2026-12-23",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7812578"
+      ]
+    },
+    {
+      "id": "7811240",
+      "doi": "10.2139/ssrn.7811240",
+      "title": "Optimal Design in Discrete Dutch Auctions",
+      "authors": [
+        "Siyu Xiang",
+        "Qinglong Gou",
+        "Dongyuan Zhan",
+        "Juzhi Zhang"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7811240",
+      "topics": [
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "We study revenue-maximizing price design in a discrete Dutch auction with a descending price sequence. Bidders trade off waiting for...",
+      "indexed_at": "2026-12-22T09:18:22+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7811240",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-22T09:18:23+00:00",
+      "first_seen": "2026-12-23T06:07:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7811240"
+      ],
+      "fingerprint": "5db5ba63bef53c4615c9eeaed12c883da8f7f79837096e84bbf2041ef73c4422",
+      "selection_note": "In a discrete Dutch auction, the seller can design the price path by choosing declining bidder valuation cutoffs. With the reserve fixed, the revenue loss from imperfect screening falls at an inverse-square rate as the number of prices grows.",
+      "reviewed_at": "2026-12-23",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7811240"
+      ]
+    },
+    {
+      "id": "7809778",
+      "doi": "10.2139/ssrn.7809778",
+      "title": "When Patience Does Not Help: Informational Links and Experimentation under Misspecified Learning",
+      "authors": [
+        "Yunchuan Liu"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7809778",
+      "topics": [
+        "Decision & Social Choice",
+        "Information & Contracts"
+      ],
+      "excerpt": "In endogenous learning, what leads a decision maker to an equilibrium action from every prior belief is an informational link...",
+      "indexed_at": "2026-12-22T07:24:29+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7809778",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-22T07:24:29+00:00",
+      "first_seen": "2026-12-23T06:07:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7809778"
+      ],
+      "fingerprint": "381f4dfd0d8fa1b5a931d4508216b373daa870a26ed01f993753419479d9af54",
+      "selection_note": "With two actions, if the current choice cannot reveal a reason to try the other, every discount factor leaves some full-support prior from which the learner can fail to reach the uniformly strict Berk-Nash equilibrium. With more actions, pairwise tests alone can miss this problem.",
+      "reviewed_at": "2026-12-23",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7809778"
+      ]
+    },
+    {
+      "id": "7808898",
+      "doi": "10.2139/ssrn.7808898",
+      "title": "Matching with Deteriorating Quality: The Value of Simultaneous Offers",
+      "authors": [
+        "Itai Ashlagi",
+        "Xin Jennifer Chen",
+        "Angela Kohlenberg"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7808898",
+      "topics": [
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "Motivated by deceased-donor organ allocation, we study a queue in which strategic agents wait in a specified priority order to...",
+      "indexed_at": "2026-12-22T06:57:07+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7808898",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-22T06:57:07+00:00",
+      "first_seen": "2026-12-23T06:07:33+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7808898"
+      ],
+      "fingerprint": "1a93e402f39d96074b6eb8a796fc5f5c541f9bcfed282eac980941a70a9624c7",
+      "selection_note": "When evaluating offers takes time, strategic rejection can lower an item's quality and trigger more rejections. With continuous deterioration, the extra match loss scales inversely with the number of simultaneous offers, even with priority unchanged.",
+      "reviewed_at": "2026-12-23",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7808898",
+        "https://angelakohlenberg.github.io/"
+      ]
+    },
+    {
       "id": "7807698",
       "doi": "10.2139/ssrn.7807698",
       "title": "Existence of ε-Equilibria in Quitting Games with any Number of Players",
@@ -9710,17 +9878,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-22",
+  "last_selection_review": "2026-12-23",
   "review_status": {
-    "last_completed": "2026-12-22T07:46:00+00:00",
-    "candidates_checked_through": "2026-12-22T06:48:15+00:00",
-    "collection_run": 50993599227,
+    "last_completed": "2026-12-23T07:38:11+00:00",
+    "candidates_checked_through": "2026-12-23T06:07:33+00:00",
+    "collection_run": 51262463503,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 11,
-      "defer": 43,
-      "include": 6
+      "exclude": 9,
+      "defer": 46,
+      "include": 5
     },
-    "remaining_candidates": 361
+    "remaining_candidates": 370
   }
 }

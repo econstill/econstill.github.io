@@ -3766,6 +3766,69 @@
         "https://www.sciencedirect.com/science/article/pii/S0308596126001898"
       ],
       "reviewed_at": "2026-12-22"
+    },
+    "10.2139/ssrn.7854540": {
+      "fingerprint": "2a213f7a26130acbb5a49013e19ad8fad8bbc23343c525496e0052d5535b3350",
+      "reason": "In a binary-effort model with limited liability and asymmetric Laplace noise, the cheapest reporting system can switch from conservative to aggressive when effort costs money instead of utility. The reversal occurs at fixed Fisher information with sufficiently high constant absolute risk aversion.",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "review_level": "abstract_and_source",
+      "sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7854540"
+      ],
+      "reviewed_at": "2026-12-23"
+    },
+    "10.2139/ssrn.7812578": {
+      "fingerprint": "3f986d199cbb19e80e787072299c6f350f773d1a38f26fc39c486f0a5fde83b1",
+      "reason": "In a first-price auction, the worst revenue loss scales with the square root of the gain allowed from deviating from bid recommendations, up to grid error. With two unit-value bidders, the same bound holds for any fixed fraction of the losing bid charged to the loser.",
+      "topics": [
+        "Mechanism & Market Design",
+        "Game Theory & Networks"
+      ],
+      "review_level": "abstract_and_source",
+      "sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7812578"
+      ],
+      "reviewed_at": "2026-12-23"
+    },
+    "10.2139/ssrn.7811240": {
+      "fingerprint": "5db5ba63bef53c4615c9eeaed12c883da8f7f79837096e84bbf2041ef73c4422",
+      "reason": "In a discrete Dutch auction, the seller can design the price path by choosing declining bidder valuation cutoffs. With the reserve fixed, the revenue loss from imperfect screening falls at an inverse-square rate as the number of prices grows.",
+      "topics": [
+        "Mechanism & Market Design"
+      ],
+      "review_level": "abstract_and_source",
+      "sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7811240"
+      ],
+      "reviewed_at": "2026-12-23"
+    },
+    "10.2139/ssrn.7809778": {
+      "fingerprint": "381f4dfd0d8fa1b5a931d4508216b373daa870a26ed01f993753419479d9af54",
+      "reason": "With two actions, if the current choice cannot reveal a reason to try the other, every discount factor leaves some full-support prior from which the learner can fail to reach the uniformly strict Berk-Nash equilibrium. With more actions, pairwise tests alone can miss this problem.",
+      "topics": [
+        "Decision & Social Choice",
+        "Information & Contracts"
+      ],
+      "review_level": "abstract_and_source",
+      "sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7809778"
+      ],
+      "reviewed_at": "2026-12-23"
+    },
+    "10.2139/ssrn.7808898": {
+      "fingerprint": "1a93e402f39d96074b6eb8a796fc5f5c541f9bcfed282eac980941a70a9624c7",
+      "reason": "When evaluating offers takes time, strategic rejection can lower an item's quality and trigger more rejections. With continuous deterioration, the extra match loss scales inversely with the number of simultaneous offers, even with priority unchanged.",
+      "topics": [
+        "Mechanism & Market Design"
+      ],
+      "review_level": "abstract_and_source",
+      "sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7808898",
+        "https://angelakohlenberg.github.io/"
+      ],
+      "reviewed_at": "2026-12-23"
     }
   },
   "decisions": {
@@ -6244,10 +6307,10 @@
     "10.2139/ssrn.7548278": {
       "fingerprint": "e33e1d2b0514869db3132a44ffc122afd4db8af4f674304d3c6a9e91524f8607",
       "decision": "defer",
-      "reason": "The tiered preference model is relevant, but the precise assumptions at satiation boundaries, within-regime integrability and distinction between approximate and exact market clearing could not be checked from the abstract alone.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The structure of demand under lexicographic satiation merits review. Need the choices at tier boundaries, within-regime compensation argument and market-clearing conditions to separate the demand restrictions from the finite-grid approximation.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7547520": {
       "fingerprint": "4ce307766ef89de311022563d996c0e9251a3db55ab16e84c6cb553c06d54fde",
@@ -6558,10 +6621,10 @@
     "10.2139/ssrn.7550194": {
       "fingerprint": "75436225b3fb5ccd8c98355db699df9edfdbfacd2ab7a2f12d4b7127034f24d2",
       "decision": "defer",
-      "reason": "The capacity analysis separates viability from coordination failure. The underlying participation dynamics and restrictions allowing heterogeneous capacities to be aggregated must be checked before interpreting the disappearance of equilibria.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The viability and tipping results depend on how participation changes congestion and how users adjust over time. Need the restrictions on relative capacity weights and dynamics behind aggregation and hysteresis.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7549758": {
       "fingerprint": "4d1d144f5ead857545a1ec7ee01538150ed21b73498571c5c8fb917c994df21d",
@@ -7230,10 +7293,10 @@
     "10.2139/ssrn.7553003": {
       "fingerprint": "8099bb132755f7db747661e182e03d5f64ca34c6cade71b13839296e6ba961dd",
       "decision": "defer",
-      "reason": "The valuation budget could change which performance states receive incentive pay. The bounds on payments and feasible deviations are needed to link the least-cost contract to the option-share result, independently of the panel associations.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "A binding valuation budget may change which states reward effort. The admissible deviations, statewise bounds and valuation weights are needed to connect the optimal contract to the separate call-option examples.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7552747": {
       "fingerprint": "b4ae4e8c12594f4eaee6f6b1c030ca28f274dd51ffeb020347b900edfbda47e8",
@@ -7625,10 +7688,10 @@
     "10.2139/ssrn.7557341": {
       "fingerprint": "f910ea8233bec7a0fcbd13832b543ecaa3fbb330a9fd0f194ed588dd4c459289",
       "decision": "defer",
-      "reason": "The displacement needed to induce yielding depends on the responder distribution, the entrant's objective and the risk ceiling. The precise behavioral assumptions behind the two reported thresholds remain unverified.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The target response threshold depends on the distribution of preferences and perception errors. Need the entrant's objective and constraints to distinguish a minimum displacement calculation from an equilibrium commitment result.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7572678": {
       "fingerprint": "27fb41fae129ad77efc517dc469809f854e5e07548fd6a78e8f466805bccaa7e",
@@ -7770,10 +7833,10 @@
     "10.2139/ssrn.7560842": {
       "fingerprint": "074d6cb207123620d084a9b3be7102c9fb79ab58e89601ba3bb4c3f55cca0867",
       "decision": "defer",
-      "reason": "The direction of the chance constraint and the relation between grand-coalition and subcoalition values are needed to verify core nesting and feasibility. The confidence threshold from one production case does not establish those properties.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "Raising the confidence level can change both the total available payoff and coalition claims. Need their relative movements and the exact chance constraint to assess core nesting and nonemptiness.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7560834": {
       "fingerprint": "ac496f34e127015d645489bea1313d81b106ed384ecde5eb6aed7afca58b91d9",
@@ -7900,18 +7963,18 @@
     "10.2139/ssrn.7554618": {
       "fingerprint": "6fdc5c18189a233f3b6f0694b7d519936ceaa09e5142e1e0b4d6b9b05fd8dfd0",
       "decision": "defer",
-      "reason": "The housing welfare statistic needs the sorting and redevelopment conditions under which prices alone capture welfare along a transition. The seminar summary on construction costs does not establish that result for this version.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "A price-based welfare statistic requires the sorting, redevelopment and ownership assumptions along the transition. The earlier seminar description addresses construction costs but not the current welfare characterization.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7565135": {
       "fingerprint": "3dc78c699468e4da93fa261b645f9d0d1dd0af3f8bc06f27108ed855d8be67c6",
       "decision": "defer",
-      "reason": "The litigation-spillover candidate has a changed source fingerprint. No verified abstract is available for the current record, so the earlier description cannot support classification.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The fingerprint from linked record 7769862 is not reproduced by the current source for 7565135. Wait for an updated record before judging the litigation spillover.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7564929": {
       "fingerprint": "fbb5a4754f2b1a2b79827a053731b14bec722a057d849be942f83766c6788ec9",
@@ -8242,10 +8305,10 @@
     "10.2139/ssrn.7566480": {
       "fingerprint": "7278d754f093c99a297928535e1f3fdc69c3c6bd4ee8bb5e377fd61096f2f22f",
       "decision": "defer",
-      "reason": "In the outsourcing duopoly the payoff comparisons ruling out asymmetric choices are central. The order of pricing, data transfer and development decisions and the data-to-quality function remain unavailable in a matching model.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "Whether only symmetric outsourcing decisions survive depends on the data-to-quality relationship and the timing of service fees and retail prices. Need the deviation payoffs underlying coordination at intermediate circulation levels.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7557902": {
       "fingerprint": "99bcd3478455290c70704f8d4745c185d894d3b601e740f454e31ae139165833",
@@ -8271,18 +8334,18 @@
     "10.2139/ssrn.7556243": {
       "fingerprint": "83db7009828029b17992d46d181d52a1a386ab429eca810bc3e53f8f27d2717b",
       "decision": "defer",
-      "reason": "The digital-twin exchange record failed the current source fingerprint check. The alternate identifier supplies no verified replacement for this version's missing abstract.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The current source for 7556243 differs from the collection linked to 7593609. The communication paper needs a fresh verified record before a scope decision.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7555898": {
       "fingerprint": "1e65be730ea8cc5fc0fe8cf9ffce4e3bd47e8303f56389e43cd425ea4da17518",
       "decision": "defer",
-      "reason": "The conference abstract repeats the opposite responses by skill group but does not supply household preferences, time and cash budgets or the skill restrictions needed to derive them.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The substitution and income effects could explain opposite adjustments across skills. Need the time and budget constraints, home production technology and skill-specific restrictions behind the sign comparison.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7566119": {
       "fingerprint": "48f0db3fcca59bc1546a342b0d8bf6238c367acca562f400b839528d0273dcb7",
@@ -12799,10 +12862,10 @@
     "10.2139/ssrn.7775640": {
       "fingerprint": "97f28f309567805182e890c268b9fd171a8abcd9e7149bdafb8ce95868492dc3",
       "decision": "defer",
-      "reason": "The current source identity for the institutional-corruption record differs from the collected fingerprint. There is no verified current abstract on which to renew the previous decision.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The current source for 7775640 does not match the fingerprint from linked record 7794200. Wait for rediscovery before evaluating the institutional model.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7775458": {
       "fingerprint": "a6daa4731dac08d144b1cc34cb22556e852e6a2cc68dc734ae6d6f0feebdf1d6",
@@ -12888,10 +12951,10 @@
     "10.2139/ssrn.7813698": {
       "fingerprint": "ade1d9424ab9a582b6614c5f96b67d788f1632197ca0e0fd43a108ac276446db",
       "decision": "defer",
-      "reason": "The stability threshold for adaptive reinsurance capital depends on the capital supply and forecasting-share dynamics. The underlying investor choices and bifurcation restrictions are not established by the fitted index cycles.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The reinsurance stability claim requires a transition law for capital flows and forecast switching, including the conditions for cycles to emerge. The index estimates remain below the proposed threshold.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7784944": {
       "fingerprint": "713365097c3ae31f35087d24c458dda576ffd5af7f1737e18d6f26679249ef49",
@@ -12966,34 +13029,34 @@
     "10.2139/ssrn.7783948": {
       "fingerprint": "5a5c413ea6f4fbf18ce507959ac15f90caadd96e86b6e50b201dacaebaa75b79",
       "decision": "defer",
-      "reason": "To assess the multiplicity of insolvency decisions, the model must specify who chooses continuation and how asset sales and new debt close the funding gap. Discounted tax-shield identities alone do not settle that question.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "Multiple continuation values could be economically relevant. Need the decision rights at insolvency and the financing constraints linking new borrowing and tax shields, beyond the valuation formulas.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7783945": {
       "fingerprint": "924ffe5848c63d7f7428135ce9945adf63767c57d03df89ba03945f48fa40f1e",
       "decision": "defer",
-      "reason": "The asserted global existence of feedback Nash strategies in certain game families merits review beyond the numerical reduction. The family definitions, coefficient restrictions and admissible deviations could not be checked in a matching paper.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The value of the reduction for game theory depends on the full-horizon equilibrium existence result. Need the precise family of coefficients, admissible controls and continuation hypotheses, not just the computational saving.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7808943": {
       "fingerprint": "f881291a05602fe94ccb583e71db5346b2eda0826bf88ddd85ba99e0f80f83ff",
       "decision": "defer",
-      "reason": "The economics of precommitting replacement coverage depends on how the cedent values retained risk, can trade on the spot market and faces quantity limits. Those assumptions are needed for the strict value and interiority claims.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "Strict gains from reserving replacement cover at its expected price depend on how the buyer values coverage, spot purchase constraints and possible corner solutions. The model restrictions are not yet available.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7783680": {
       "fingerprint": "d14c8a51c6a92886558e5726998913e1c6cabd3b60ab5e096af9c71727cf2e66",
       "decision": "defer",
-      "reason": "The credit ladder and coordination game raise distinct questions. The continuation payoffs after changing identity and the conditional distribution of private signals are needed to evaluate credit survival and the asserted uniqueness of withdrawals.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The repayment incentive after a new identity is created depends on continuation values. The separate withdrawal uniqueness claim needs the signal distribution and best responses conditional on the unobserved common component.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7828439": {
       "fingerprint": "c8cf94990b111c512d349d8b92ac482708c29d52a3a9d8d4fe35fa90c49972f5",
@@ -13005,10 +13068,10 @@
     "10.2139/ssrn.7782038": {
       "fingerprint": "e45c1ec7324e2bcb108d9b1249aa862e305e384f5d3a8367fc61c2846f6def87",
       "decision": "defer",
-      "reason": "The closed versus open economy neutrality comparison requires the gold resource constraint, reserve demand and cross-border budget conditions. The source does not yet pin down which real effects follow from monetary arrangements rather than international wealth transfers.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The neutrality comparison is relevant to equilibrium theory. Need gold's resource and reserve constraints, initial international positions and trade financing rules to isolate the wealth transfer from monetary effects.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7782122": {
       "fingerprint": "a2a20683734fed9485cc9c8867cdf5005b1e7bab78c26f246e90f1466e5feb78",
@@ -13055,10 +13118,10 @@
     "10.2139/ssrn.7776082": {
       "fingerprint": "9528f6caef5f4058dadb47aff68ba214d33f666a2fa4c55ef6cdec76235e49e2",
       "decision": "defer",
-      "reason": "The solvency measure combines cash turnover, household adjustment and repayment history. A matching borrower and lender problem is needed to distinguish an equilibrium credit result from a calibrated risk index.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "Cash turnover, adjustments to household consumption and repayment histories enter a proposed risk measure. Need the loan offer and repayment problems to assess whether credit access emerges in equilibrium.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7782398": {
       "fingerprint": "599ce8ccafe2947c7b79655ad6053bae3495d3034d5ab19cd5e57966126e86f3",
@@ -13084,10 +13147,10 @@
     "10.2139/ssrn.7782059": {
       "fingerprint": "1fb4e9db69783bb12e777773039fc9d80ffdac3c603e57089aa839db66fa8e61",
       "decision": "defer",
-      "reason": "A divergence between private and social reassignment thresholds could produce a meaningful equilibrium selection result. The disparity penalty, welfare accounting and conditions for a change in the cheapest equilibrium need primary inspection beyond the example.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "Different thresholds for individual and social moves can matter for equilibrium selection. Need the exact disparity charge in each patient's cost and how it aggregates before attributing the jump in minimum equilibrium cost to equity.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7814459": {
       "fingerprint": "1233f5ba76986b918eb95d7c2c0cdd065055e3e0e0e98ea57eaa5b2a1dbcfbe5",
@@ -13113,10 +13176,10 @@
     "10.2139/ssrn.7781340": {
       "fingerprint": "72f910740b2f8a808e0792096572abb98f8b1cca11faf9b29d03314a64dac2e2",
       "decision": "defer",
-      "reason": "Tests based on cross-price symmetry and replacement of delisted holdings could reveal restrictions on portfolio choice. The exact full-consideration benchmark and the assumptions mapping attention into these tests remain unverified.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The authors describe restrictions on substitution and purchases after delisting. Need the preference and short-sale assumptions that make those restrictions implications of full consideration rather than particular portfolio specifications.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7781240": {
       "fingerprint": "17694e5d96ac898b2aafe4a99f3c3d6ada06db18346a6a2d267cae9a655e2924",
@@ -13156,18 +13219,18 @@
     "10.2139/ssrn.7780040": {
       "fingerprint": "cad524117f89139239349d142932880055548110cc85d3a64ba4462be486bf44",
       "decision": "defer",
-      "reason": "Extra inventory can offset double marginalization along the disruption path but not necessarily in expectation. The precise pricing sequence, demand and holding-cost ranges are needed to interpret the two- versus three-tier comparison.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "A profit gain conditional on a disruption need not raise expected profit. Need the sequence of inventory and pricing decisions and the cost range for comparing two and three tiers.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7780538": {
       "fingerprint": "75efe7ed3cded57cf24928388a4071bc9927007787c7ae3b60e3fa460e4bead7",
       "decision": "defer",
-      "reason": "The interior payout mix hinges on which tax lots investors tender and how the firm anticipates that constraint. The no-bubble restriction and optimality of tendering only zero-gain lots need primary evidence before interpreting the simulations.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The constraint on repurchases depends on why only lots without embedded gains are tendered. Need the household problem, feasible trades and clearing of repurchases in the no-bubble equilibrium.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7779763": {
       "fingerprint": "a2974a38f76408d532bf375246c6204e9d213811c5dd0a12a05586f09e199012",
@@ -13200,10 +13263,10 @@
     "10.2139/ssrn.7794679": {
       "fingerprint": "3ab04872297b2148bbe41b9b1669dfe9f149e930f2128f4c5bf66c548fd101d6",
       "decision": "defer",
-      "reason": "The inversion result hinges on fixing transport responses at an observed base solution. The precise logsum valuation, household choices and market-clearing restrictions are needed to assess what remains identified rather than inferred from the Sydney exercise.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "Inversion of the spatial model is conditional on a fixed transport baseline. Need the travel cost normalization and housing and labor clearing conditions to distinguish structural recovery from fitting the base year.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7794481": {
       "fingerprint": "ba9f69439380bae6526c610b9203b691f823e15a74d7d4f66a78c1fb8ba35c8c",
@@ -13243,10 +13306,10 @@
     "10.2139/ssrn.7791559": {
       "fingerprint": "d65099c4447f6405aa58eab0e038d466fa3915f16e45600478c0d09dd741b273",
       "decision": "defer",
-      "reason": "The leaders can change followers' carbon efficiency and preferences. The feasible instruments, response functions and participation constraints are needed to understand which strategic effects drive nonmonotone policy choices.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "Leading countries can alter followers' preferences as well as efficiency. Need the feasible policy instruments, follower responses and outside options to isolate the source of the nonmonotonicity.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7791498": {
       "fingerprint": "aa880abf1deac4dbbadee3fd0409fd7b17af082dcaabd6d6422b6e8e5ddb7004",
@@ -13265,10 +13328,10 @@
     "10.2139/ssrn.7791919": {
       "fingerprint": "182f1e2b393331b8becd257cc5094488ac4d292c5dcea576223683dc90021d61",
       "decision": "defer",
-      "reason": "An arbitrary compact retirement set and a restored saddle point are potentially substantive choice results. The class of felicities and feasible wealth at the borrowing boundary still need verification in this specific model.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "An arbitrary compact retirement region would have substantive implications for choice. Assessing it requires the felicity restrictions and attainable wealth set at retirement, especially where borrowing limits change.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7790918": {
       "fingerprint": "71b0f005e929a9161e9140c62e02df992762fdb64245a3d6febc85ff79f19613",
@@ -13280,10 +13343,10 @@
     "10.2139/ssrn.7790418": {
       "fingerprint": "c5b40d0a9fde701de350b8b0a77ec239964489f069e694df0c2d6dc13cb63eec",
       "decision": "defer",
-      "reason": "The binding continuation-utility floor can create retirement at both wealth extremes. The wage regimes, admissible utility class and change in the floor at retirement need the current model; the related consumption-only paper cannot establish them.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "Retiring at either wealth extreme may follow from the change in the continuation utility floor. Need the admissibility conditions and derivation of the two wage thresholds in this model.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7790244": {
       "fingerprint": "e282f0aea965a189c118ff0f059b88f77039367f7028163000cc4a45f4d1cc8e",
@@ -13323,10 +13386,10 @@
     "10.2139/ssrn.7788318": {
       "fingerprint": "7da02a3c27a3889fe23d2b3c6e361186291a2f3f78b5b8a355ce6e8007d26443",
       "decision": "defer",
-      "reason": "The investment timing claim depends on what locking changes in the build and exercise values. The primary threshold argument and welfare comparison are missing; the conjectured converse for general windows is not a proved design characterization.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "A commitment can delay construction but create a rush near expiry. The option values and lapse assumptions are needed to delimit the threshold result, particularly because the converse for general window lengths remains conjectural.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7831502": {
       "fingerprint": "aa33bda183535b52e3f62642b0f2c30f9daec74a136283119796c2ae3d7aa840",
@@ -13338,10 +13401,10 @@
     "10.2139/ssrn.7789360": {
       "fingerprint": "62542b38f6c32b93c5d2460f3f778d389c95e0185f29c595b3ae0527ceb3ba0d",
       "decision": "defer",
-      "reason": "The current author research page credits both Elies Lucio and Hugues Pouget for the side-trading contract paper, while this DOI still names only Lucio. The schedule-support result is relevant, but authorship remains inconsistent.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The author's research page and the December manuscript credit Elies Lucio and Hugues Pouget. This record lists Lucio alone. Wait for matching attribution before publishing the support bound for incentive contracts.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7787105": {
       "fingerprint": "2d2b369d1e51983cd6ebf1d1584bfab623804f6034f7df71d32ace1f3e273be5",
@@ -13388,10 +13451,10 @@
     "10.2139/ssrn.7784959": {
       "fingerprint": "75069e2073ce68f9707b800d36eade6ce565df2818a393f16cd15fabbb968d2b",
       "decision": "defer",
-      "reason": "The institutional proposal describes how a trust would limit political intervention. Without the underlying political game, credible commitments and deviations, the claimed incentive compatibility cannot be assessed.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The proposed trust architecture aims to deter political appropriation. The strategic actors, enforceable actions and payoffs from deviation are needed to substantiate the claimed incentive compatibility.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7784278": {
       "fingerprint": "78f1eae24e022a51d6509caeefdcf38dc0f60faa56a19d7440197f50c3d4c4f1",
@@ -13424,10 +13487,10 @@
     "10.2139/ssrn.7787839": {
       "fingerprint": "380553188dfe39037ac72f81f11f72ae5da0fa9365f3564ea022b870f1c0a7d5",
       "decision": "defer",
-      "reason": "The model distinguishes observing a validator's own output from receiving an outside signal. The economic information result needs the loss function, observability of actions and endogenous price feedback in this version, not just the information identities or simulations.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "An external signal can improve statistical prediction. Assessing the separate economic value of observing a price affected by one's own trade requires the objective, information sets and response of the price to the action.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7788278": {
       "fingerprint": "68dad89fbd951dd4fa9450c871fcd2b934c5304733c15cc130bccfe6206ee59c",
@@ -13446,10 +13509,10 @@
     "10.2139/ssrn.7787298": {
       "fingerprint": "709d74ab5c4ebd2551ac7ebe56cfaf88903b48720b2c1ff216ec689033f41b31",
       "decision": "defer",
-      "reason": "The backstop may change hidden risk taking even after reserve satiation. The intermediary's incentive constraint and the financing of crisis losses are needed to distinguish an equilibrium channel from a calibrated dependence of leverage on balance-sheet size.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "A public backstop can affect intermediary risk incentives in a satiated reserve system. Need the hidden-action constraint and financing of losses to distinguish the equilibrium mechanism from an estimated backstop elasticity.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7786738": {
       "fingerprint": "9fd0e4a7504d936cba0b461c773940b3483b9e48a71382b8eff1842093382330",
@@ -13461,10 +13524,10 @@
     "10.2139/ssrn.7786599": {
       "fingerprint": "71445600125916496041f61903fa3b99719e8ae78a5dd2bffd6a20bbcd96fe73",
       "decision": "defer",
-      "reason": "The contest distinguishes unpriced harm to outsiders from the race for customers. The contest success function, safety costs and liability incidence are necessary to check when internalizing harm still leaves a competition distortion.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "Competition may depress protection of third parties even under full liability. The contest payoffs, cost of reallocating research effort and incidence of liability must be checked before comparing uniform and unilateral rules.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7786158": {
       "fingerprint": "83e6358524ff6e6224dcd0094443693c6e13f82806a0eba6d8bcbb4ba0f8e263",
@@ -13476,10 +13539,10 @@
     "10.2139/ssrn.7787058": {
       "fingerprint": "415216ef03c01797cd70093cbe189e5d5501149388c847999d5231d6a823f801",
       "decision": "defer",
-      "reason": "Indistinguishable records alone do not establish that liability cannot implement efficient reliance and accuracy investment. The information available to each party and the permitted transfers need the primary model.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "Observational equivalence of public records does not by itself imply that transfers cannot implement efficient reliance and investment. Need the admissible damages and what each party observes.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7785419": {
       "fingerprint": "fb8b8c7f22f44b51b605413cc75e53ac706f578b273c0751534eca0182d1210d",
@@ -13889,18 +13952,18 @@
     "10.2139/ssrn.7805464": {
       "fingerprint": "877c0d1da38b2ae82d60f7bb37d2ccc4929e2f22de4869afc82aa1739b572d90",
       "decision": "defer",
-      "reason": "The proposed audit compares answers with and without a scoring cue. Assessing whether an agent who anticipates scrutiny can be distinguished from an honest one requires the agent's information, deviations and the evaluator's identification argument, not just the clinical counts.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The counterfactual audit may identify responses to a scoring cue. The agent's information about monitoring and the deviations available under hidden checks are needed to distinguish a strategic result from an evaluation protocol.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7807298": {
       "fingerprint": "3bd2d147d74bf1a4e05a9a98130a0ac0e27cc7a31d518ee88b0e0d715b43293e",
       "decision": "defer",
-      "reason": "The deposit drops letters in the title and key terms. The public-good comparison is in scope, but neither the precise direction of allowed misreports nor the efficiency criterion was recoverable from a matching manuscript. A different single-crossing paper is not sufficient.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The deposit has missing letters and does not specify which reports count as upward deviations or what efficiency requires when scores fall with use. Need a legible source for the compatibility comparison.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7802478": {
       "fingerprint": "6cfa4393e24f64c0f984c1b0270f416402616651a2d441b0d3994a61d473c165",
@@ -13910,27 +13973,28 @@
       "reviewer": "Codex-assisted content screening"
     },
     "10.2139/ssrn.7802338": {
-      "fingerprint": "db336afc52c167627c88f7706d46b5240adfd42864099c85711376e5d223c32d",
-      "decision": "include",
-      "reason": "When each grade can pool only a bounded range of qualities, the paper gives an optimality test for persuasion and shows how pairing qualities at the distance limit can outperform interval grading.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
-      "reviewer": "Codex-assisted content screening"
+      "fingerprint": "e902a1a4800b6f84c6f57bec8c9739ba92c5fb1aeb6ed237c2b350786fbf4e8d",
+      "decision": "defer",
+      "reason": "The fingerprint collected via 7810259 differs from the current source for 7802338. Do not carry the previous persuasion approval over to the changed record; wait for fresh discovery.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening",
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7802318": {
       "fingerprint": "6f407cbd0e5685571d285c50114ddb9628730db7947afe4a6cf127070018e7fd",
       "decision": "defer",
-      "reason": "The substitution claim for prevention and life cover is potentially a decision-theory result. The mortality technology, insurance pricing and selection among multiple optimal pairs are needed to interpret it separately from the numerical age profiles.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The constant-mortality model admits multiple insurance and prevention optima. Need the effort technology and contract pricing rule to see whether substitution applies to all optimal pairs or only particular selections.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7793279": {
       "fingerprint": "d0a4c97e18c3aab2872b34486cfa0cd8dc219c41c6a1be8b74cb8f91aa4efe8d",
       "decision": "defer",
-      "reason": "The verified deposit breaks off in the account of the instrumental-variable results on media and price responses. Wait for a complete source before classifying the participation mechanism.",
-      "reviewed_at": "2026-12-20T07:37:22+00:00",
+      "reason": "The available text ends mid-sentence during the instrumental-variable discussion. A complete source is needed before assessing whether there is an independent model of participation and prices.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
       "reviewer": "Codex-assisted content screening",
-      "retry_after": "2026-12-22T07:37:22+00:00"
+      "retry_after": "2026-12-25T07:38:11+00:00"
     },
     "10.2139/ssrn.7793879": {
       "fingerprint": "352de7bef8621a7ca86bdc2fe1840b4364a6e9f9a78f1ee2d81df3a42fe4ebbd",
@@ -14099,18 +14163,180 @@
       "reviewed_at": "2026-12-22T07:46:00+00:00",
       "reviewer": "Codex-assisted content screening",
       "retry_after": "2026-12-24T07:46:00+00:00"
+    },
+    "10.2139/ssrn.7809042": {
+      "fingerprint": "1ef169c6f18922a17a00760cccca2067467e2610b566f556e20d6db2bd15c2cb",
+      "decision": "exclude",
+      "reason": "The cost of assigning a purpose supports a taxonomy of technologies and a pilot classification. The proposed tests concern that classification, not a theory of economic choice or allocation.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7855918": {
+      "fingerprint": "85c87e0a99fb18d7aed4bf930b84be0ddea8e9c3ac8e3519827f6935065af945",
+      "decision": "defer",
+      "reason": "There is a potential inspection problem in the choice between comprehensive and random checks. The provider's payoff, timing and sanctions are needed to assess the deterrence result separately from the system's engineering performance.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening",
+      "retry_after": "2026-12-25T07:38:11+00:00"
+    },
+    "10.2139/ssrn.7854540": {
+      "fingerprint": "2a213f7a26130acbb5a49013e19ad8fad8bbc23343c525496e0052d5535b3350",
+      "decision": "include",
+      "reason": "In a binary-effort model with limited liability and asymmetric Laplace noise, the cheapest reporting system can switch from conservative to aggressive when effort costs money instead of utility. The reversal occurs at fixed Fisher information with sufficiently high constant absolute risk aversion.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7852621": {
+      "fingerprint": "5eaa196a3f1ce986b9c643f95fef80e9b2289447113c692022c028d28e3fc55c",
+      "decision": "exclude",
+      "reason": "The instrumental variable estimates measure local recovery after federal repairs. Spatial equilibrium is used to value those estimated effects rather than to establish a result about equilibrium or insurance design.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7812940": {
+      "fingerprint": "013cb2a52efde8a68c384702cf428bf2b60ac3675c50aa3554c0c7495747b601",
+      "decision": "defer",
+      "reason": "Extending separate maturity comparisons to terminal stochastic dominance requires the precise continuation order and reinvestment assumptions. Marginal distributions and portfolio performance alone do not settle that implication.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening",
+      "retry_after": "2026-12-25T07:38:11+00:00"
+    },
+    "10.2139/ssrn.7812981": {
+      "fingerprint": "558fb17f862c8a28129f823280ea175e94fa176974419000dbe0404dbd34ce5b",
+      "decision": "defer",
+      "reason": "The potential reversal between lower output and lower abatement is of interest. The bargaining rule, demand and abatement costs are needed to establish the common threshold for pollution and tax cooperation.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening",
+      "retry_after": "2026-12-25T07:38:11+00:00"
+    },
+    "10.2139/ssrn.7812761": {
+      "fingerprint": "a47ee88cf3eab4836a9c514a8799122b725e339a8fe8ec97ecbc759166af32f4",
+      "decision": "defer",
+      "reason": "Distinguishing a portfolio target from a taste is a preference question. The author's page confirms the paper, but the admissible preferences and target penalties behind the proposed cross-market test remain unclear.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening",
+      "retry_after": "2026-12-25T07:38:11+00:00"
+    },
+    "10.2139/ssrn.7812759": {
+      "fingerprint": "2dab0878603781a91e00ac82e683773186b13028afa0fc2c252ec7d410b55a19",
+      "decision": "defer",
+      "reason": "Separating information from independent confirmation requires the perceived reliability of each signal and the pricing incentives of sensor and additive suppliers. The reported cost calibration does not establish the trust cutoff.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening",
+      "retry_after": "2026-12-25T07:38:11+00:00"
+    },
+    "10.2139/ssrn.7812658": {
+      "fingerprint": "22d34cc822c5285d84972e04bb2251f9c94828da05876598fa65a6bc6535c577",
+      "decision": "defer",
+      "reason": "The proposed inference from poor mileage to supplier behavior depends on which sources of variation enter motorists' beliefs. Need the subjective likelihoods and choice restrictions behind the predicted switch across vehicles.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening",
+      "retry_after": "2026-12-25T07:38:11+00:00"
+    },
+    "10.2139/ssrn.7835198": {
+      "fingerprint": "ba549e9052ff83b48488480d1f01ba236cb30acfce77a5162a8e1c2c1ad0d8c3",
+      "decision": "exclude",
+      "reason": "The proposed fidelity measure concerns personal identity and the persistence of neural information. It does not describe economic preferences, strategic interaction or resource allocation.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7851302": {
+      "fingerprint": "7fff53d6062c598df1318f60ebc44393b614ac7157f24d60f9c7b7f15064942b",
+      "decision": "exclude",
+      "reason": "The majority allocates a tax windfall against given political rewards and a specified penalty. The threshold compares marginal political and welfare returns at the break-even budget, a fiscal policy calculation rather than a theory of voting or strategic enforcement.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7812578": {
+      "fingerprint": "3f986d199cbb19e80e787072299c6f350f773d1a38f26fc39c486f0a5fde83b1",
+      "decision": "include",
+      "reason": "In a first-price auction, the worst revenue loss scales with the square root of the gain allowed from deviating from bid recommendations, up to grid error. With two unit-value bidders, the same bound holds for any fixed fraction of the losing bid charged to the loser.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7812498": {
+      "fingerprint": "492e5c8cfcecf0718d26ae72b8ddd6e5121ce6146055d8bd15e7f103b7b85367",
+      "decision": "exclude",
+      "reason": "The analysis concerns spectral properties of variance reduction and computation time for option pricing. It does not derive a preference restriction or an equilibrium pricing mechanism.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7811038": {
+      "fingerprint": "e73d37943ea1c9e6d7fe204f68a7235d7e404f0c47fbb086bf0083b70dc4d950",
+      "decision": "defer",
+      "reason": "The order of payments ranks rent extraction sequences, but the timing of commitment, rivals' responses and feasibility of delayed costs are needed to assess an equilibrium dissipation result.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening",
+      "retry_after": "2026-12-25T07:38:11+00:00"
+    },
+    "10.2139/ssrn.7811478": {
+      "fingerprint": "5bbe26d8c53d7c60f64812e7bf29a95fafbe6ed32d77380c3d853c84dbd1a3d3",
+      "decision": "exclude",
+      "reason": "The improvement in targeting rewards comes from pooling prediction errors across treatment groups. The guarantees concern statistical calibration in a randomized experiment, not response incentives or market allocation.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7810618": {
+      "fingerprint": "c03a0b3b41146d5c0fb8db4ced1abf94e53cf91db7127acae0a4f18a060ae532",
+      "decision": "exclude",
+      "reason": "The paper quantifies predictive coverage errors from estimating returns and selecting portfolios. It evaluates savings forecasts without deriving preferences over plans or an equilibrium response.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7810599": {
+      "fingerprint": "b24b9aecf14e9c69f70f4626cba13d482b69b6ed5adf70cbf7aa92ec270a0765",
+      "decision": "exclude",
+      "reason": "The null space and Fourier spectrum describe the spread of expectations over test functions. The paper studies distributional uncertainty itself, not a representation of preferences or behavior under ambiguity.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7811240": {
+      "fingerprint": "5db5ba63bef53c4615c9eeaed12c883da8f7f79837096e84bbf2041ef73c4422",
+      "decision": "include",
+      "reason": "In a discrete Dutch auction, the seller can design the price path by choosing declining bidder valuation cutoffs. With the reserve fixed, the revenue loss from imperfect screening falls at an inverse-square rate as the number of prices grows.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7810261": {
+      "fingerprint": "541b817f2410be9d5842457574306edbe3a0b7ff81bcb87e1304651f38faa451",
+      "decision": "exclude",
+      "reason": "The donation timing and bill sponsorship evidence is used to bound the value of political contributions and measure revaluation around elections. The focus is empirical valuation, not a strategic characterization of influence.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7810059": {
+      "fingerprint": "594e9e818fbf536dd267509361651e25304c33dd086fac1b85719ffcb43bbd93",
+      "decision": "defer",
+      "reason": "The proposed common evaluation across domains may bear on social choice. Need the exact compatibility criterion and its implications for welfare comparisons beyond the methodological examples.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening",
+      "retry_after": "2026-12-25T07:38:11+00:00"
+    },
+    "10.2139/ssrn.7809778": {
+      "fingerprint": "381f4dfd0d8fa1b5a931d4508216b373daa870a26ed01f993753419479d9af54",
+      "decision": "include",
+      "reason": "With two actions, if the current choice cannot reveal a reason to try the other, every discount factor leaves some full-support prior from which the learner can fail to reach the uniformly strict Berk-Nash equilibrium. With more actions, pairwise tests alone can miss this problem.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
+    },
+    "10.2139/ssrn.7808898": {
+      "fingerprint": "1a93e402f39d96074b6eb8a796fc5f5c541f9bcfed282eac980941a70a9624c7",
+      "decision": "include",
+      "reason": "When evaluating offers takes time, strategic rejection can lower an item's quality and trigger more rejections. With continuous deterioration, the extra match loss scales inversely with the number of simultaneous offers, even with priority unchanged.",
+      "reviewed_at": "2026-12-23T07:38:11+00:00",
+      "reviewer": "Codex-assisted content screening"
     }
   },
   "review_status": {
-    "last_completed": "2026-12-22T07:46:00+00:00",
-    "candidates_checked_through": "2026-12-22T06:48:15+00:00",
-    "collection_run": 50993599227,
+    "last_completed": "2026-12-23T07:38:11+00:00",
+    "candidates_checked_through": "2026-12-23T06:07:33+00:00",
+    "collection_run": 51262463503,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 11,
-      "defer": 43,
-      "include": 6
+      "exclude": 9,
+      "defer": 46,
+      "include": 5
     },
-    "remaining_candidates": 361
+    "remaining_candidates": 370
   }
 }
