@@ -25,6 +25,211 @@
   },
   "papers": [
     {
+      "id": "7816902",
+      "doi": "10.2139/ssrn.7816902",
+      "title": "Uniform Equilibrium in Finite Stochastic Games",
+      "authors": [
+        "Yannik Ole Schiffner"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7816902",
+      "topics": [
+        "Game Theory & Networks"
+      ],
+      "excerpt": "Every finite stochastic game with publicly observed states and realized actions admits a uniform equilibrium payoff from every initial state...",
+      "indexed_at": "2026-12-24T05:24:01+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7816902",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-24T05:24:01+00:00",
+      "first_seen": "2026-12-24T06:13:48+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7816902"
+      ],
+      "fingerprint": "bbac868400bb5f5faa0b49a50fd2fd262c878997a87604cd55ad4f6cb8f23ab2",
+      "selection_note": "In finite stochastic games with publicly observed states and actions, one strategy profile per tolerance works from every initial state. It approximates the same state-dependent payoffs and limits gains from deviating for all sufficiently long horizons and sufficiently patient geometric discounts.",
+      "reviewed_at": "2026-12-24",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7816902",
+        "https://github.com/yannikoleschiffner-afk/uniform-equilibrium-lean/blob/70348e68dd1f14649a3b74eb92a6ccb41b836a36/README.md",
+        "https://github.com/yannikoleschiffner-afk/uniform-equilibrium-lean/blob/70348e68dd1f14649a3b74eb92a6ccb41b836a36/uniform-equilibrium/Statement.lean"
+      ]
+    },
+    {
+      "id": "7814538",
+      "doi": "10.2139/ssrn.7814538",
+      "title": "Joint Mechanism and Information Design: Information, Incentives, and Economic Coordination",
+      "authors": [
+        "Guoqiang Tian"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7814538",
+      "topics": [
+        "Mechanism & Market Design",
+        "Information & Contracts"
+      ],
+      "excerpt": "Economic coordination involves three interdependent dimensions: knowledge, incentives, and economic organization. Integrating insights from Hayek, Hurwicz, Coase, and Williamson, we...",
+      "indexed_at": "2026-12-23T07:05:56+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7814538",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-23T07:05:56+00:00",
+      "first_seen": "2026-12-24T06:13:48+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7814538"
+      ],
+      "fingerprint": "a607ac954970b54449964ef255fa352dc651bb3b3d92b70e5620e5c6be2b383e",
+      "selection_note": "When agents can understate but not overstate their type, a false report can also change their subsequent private actions. The paper characterizes joint incentives by combining obedience with an integral test that allows agents to reoptimize after misreporting.",
+      "reviewed_at": "2026-12-24",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7814538",
+        "https://arxiv.org/html/2612.19578v1"
+      ]
+    },
+    {
+      "id": "7815184",
+      "doi": "10.2139/ssrn.7815184",
+      "title": "Aggregation in Bilateral Pricing Markets: The Curve",
+      "authors": [
+        "Kim Cook"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7815184",
+      "topics": [
+        "Equilibrium & Mathematical Economics",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "In bilateral pricing markets, supplier–buyer pairs negotiate distinct prices, leaving no common price for aggregation. Yet transactions form a market...",
+      "indexed_at": "2026-12-23T07:02:06+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7815184",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-23T07:02:45+00:00",
+      "first_seen": "2026-12-24T06:13:48+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7815184"
+      ],
+      "fingerprint": "672153a033f37b50340f84c9ea6d59a78082ed44c2dc760f88ff6f32be1afa33",
+      "selection_note": "With independent demands, bilateral prices at a reallocation equilibrium split into a supplier component and a buyer component. This gives a test using prices alone: the alternating sum of transaction prices around any trading cycle must be zero.",
+      "reviewed_at": "2026-12-24",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7815184"
+      ]
+    },
+    {
+      "id": "7813838",
+      "doi": "10.2139/ssrn.7813838",
+      "title": "Instability in Constrained School Choice",
+      "authors": [
+        "R. Pablo Arribillaga",
+        "Pablo Neme",
+        "Juan Pablo Torres-Martínez"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7813838",
+      "topics": [
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "We analyze how restricting the number of schools that students can list---a common policy in many admission systems worldwide---affects stability...",
+      "indexed_at": "2026-12-23T06:50:06+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7813838",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-23T06:50:06+00:00",
+      "first_seen": "2026-12-24T06:13:48+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7813838"
+      ],
+      "fingerprint": "3f7e819a2186d5ca09662cb9e8043fb290b1b4d3a81c8a911711d8ef4ad2a8c5",
+      "selection_note": "Among mechanisms stable for truncated school lists, school-proposing deferred acceptance minimizes blocking pairs under full preferences and student-proposing deferred acceptance maximizes them. Only unassigned students can form such pairs.",
+      "reviewed_at": "2026-12-24",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7813838",
+        "https://arxiv.org/html/2612.22354v1"
+      ]
+    },
+    {
+      "id": "7813538",
+      "doi": "10.2139/ssrn.7813538",
+      "title": "Strict Monotone Utility Rationalization",
+      "authors": [
+        "Minghao Yan",
+        "Runjie Geng"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7813538",
+      "topics": [
+        "Decision & Social Choice",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "Reny (2015) shows that arbitrary demand data satisfying the generalized axiom of revealed preference (GARP) admit a quasiconcave, nondecreasing utility...",
+      "indexed_at": "2026-12-23T06:41:56+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7813538",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-23T06:41:56+00:00",
+      "first_seen": "2026-12-24T06:13:48+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7813538"
+      ],
+      "fingerprint": "16922ed718254e60863a54d2319a596cd4b3b47f5b5353577b7da0b6ed901060",
+      "selection_note": "GARP guarantees a strictly increasing, quasiconcave utility rationalization for every dataset on a price domain if and only if each normalized price stays uniformly above zero. Without that bound, even countably many interior choices can defeat strict monotonicity.",
+      "reviewed_at": "2026-12-24",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7813538"
+      ]
+    },
+    {
+      "id": "7571165",
+      "doi": "10.2139/ssrn.7571165",
+      "title": "Managerial Incentives and the Cost of Protectionism",
+      "authors": [
+        "Cristina Tello-Trillo",
+        "Pamela Medina"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7571165",
+      "topics": [
+        "Information & Contracts",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "This paper shows that trade wars weaken managerial incentives, a key driver of firm productivity. It embeds a principal-agent problem...",
+      "indexed_at": "2026-10-07T06:44:34+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7571165",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-10-07T06:44:34+00:00",
+      "first_seen": "2026-10-15T11:48:21+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7571165"
+      ],
+      "fingerprint": "4c0447d7f5e33802e34126d2c70c860f9176b6f2d10580cf9bce78dedd89467b",
+      "selection_note": "Selling abroad increases the value of rewarding managers for cost reductions. In the model with linear pay and fixed absolute cost risk, the risk premium can outweigh further gains at high productivity, so incentives peak at intermediate productivity.",
+      "reviewed_at": "2026-12-24",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7571165",
+        "https://www.pamelamedinaquispe.com/files/papers/managerial-incentives-protectionism.pdf"
+      ]
+    },
+    {
       "id": "7854540",
       "doi": "10.2139/ssrn.7854540",
       "title": "Accounting Conservatism and the Form of Effort Costs",
@@ -9878,17 +10083,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-23",
+  "last_selection_review": "2026-12-24",
   "review_status": {
-    "last_completed": "2026-12-23T07:38:11+00:00",
-    "candidates_checked_through": "2026-12-23T06:07:33+00:00",
-    "collection_run": 51262463503,
+    "last_completed": "2026-12-24T07:42:34+00:00",
+    "candidates_checked_through": "2026-12-24T06:13:48+00:00",
+    "collection_run": 51524483226,
     "reviewed_count": 60,
     "decisions": {
       "exclude": 9,
-      "defer": 46,
-      "include": 5
+      "defer": 45,
+      "include": 6
     },
-    "remaining_candidates": 370
+    "remaining_candidates": 375
   }
 }
