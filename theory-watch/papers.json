@@ -25,6 +25,174 @@
   },
   "papers": [
     {
+      "id": "7823179",
+      "doi": "10.2139/ssrn.7823179",
+      "title": "Equilibrium Pricing and Time Consistency",
+      "authors": [
+        "Oumar Mbodji",
+        "Traian Adrian Pirvu"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7823179",
+      "topics": [
+        "Equilibrium & Mathematical Economics",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We study a pure exchange economy with a representative agent. The agent has power utility and a non-constant discount rate...",
+      "indexed_at": "2026-12-25T05:21:42+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7823179",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-25T05:21:42+00:00",
+      "first_seen": "2026-12-25T06:11:54+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7823179"
+      ],
+      "fingerprint": "ec4c4731fbc61629897c087a5ba66bfc6fc01202ebb40c6470f5474f02185ece",
+      "selection_note": "In a pure exchange economy with time-inconsistent preferences, commitment changes which discount rate enters the equilibrium interest rate but leaves the market price of risk unchanged.",
+      "reviewed_at": "2026-12-25",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7823179"
+      ]
+    },
+    {
+      "id": "7820878",
+      "doi": "10.2139/ssrn.7820878",
+      "title": "The Promise of Simple Strategies in Learning with Incomplete Information",
+      "authors": [
+        "Zhengli Wang"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7820878",
+      "topics": [
+        "Decision & Social Choice",
+        "Information & Contracts"
+      ],
+      "excerpt": "Before committing to an irreversible project of uncertain value, a firm can reduce its uncertainty by gathering costly information, and...",
+      "indexed_at": "2026-12-25T03:53:18+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7820878",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-25T03:53:18+00:00",
+      "first_seen": "2026-12-25T06:11:54+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7820878"
+      ],
+      "fingerprint": "e09850f13e1ce91e99d60baf4b874c98ce21c34b6c4ca1a2dbf9c2dfe1c78f16",
+      "selection_note": "A firm can commit to one source of information while keeping the option to invest or walk away. With two sources, the paper derives a sharp bound on the cost of forgoing switches and identifies which source attains it.",
+      "reviewed_at": "2026-12-25",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7820878"
+      ]
+    },
+    {
+      "id": "7822279",
+      "doi": "10.2139/ssrn.7822279",
+      "title": "An Equilibrium Insurance Model with Strategic Loss Reporting",
+      "authors": [
+        "Yi Wu",
+        "Bin Zou"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7822279",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "excerpt": "We study strategic loss reporting and insurance design under a finite-horizon bonus-malus system. In the model, reported claims increase future...",
+      "indexed_at": "2026-12-24T17:11:08+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7822279",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-24T17:11:08+00:00",
+      "first_seen": "2026-12-25T06:11:54+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7822279"
+      ],
+      "fingerprint": "e7cb9575bce225ddd49fcecc0272b115874f3a1a5def18e9b335b5ff22b6831d",
+      "selection_note": "When claims raise future premiums, optimal reporting thresholds can vary with time and the policyholder’s rate class. The paper gives conditions for optimal premiums to exist when policyholders also choose their deductibles.",
+      "reviewed_at": "2026-12-25",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7822279"
+      ]
+    },
+    {
+      "id": "7819538",
+      "doi": "10.2139/ssrn.7819538",
+      "title": "Optimal Platform Design via Algorithmic Recommendations",
+      "authors": [
+        "Xin Feng"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7819538",
+      "topics": [
+        "Mechanism & Market Design",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "This paper investigates the optimal mechanism design for a monopoly platform that utilizes algorithmic recommendations to mediate trade under twosided...",
+      "indexed_at": "2026-12-24T10:23:54+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7819538",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-24T10:23:54+00:00",
+      "first_seen": "2026-12-25T06:11:54+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7819538"
+      ],
+      "fingerprint": "c882098b3f2492a5e65a735fb5585fc86a50e2e2d4a1784b02b61a1ee4208875",
+      "selection_note": "A platform screens a seller and buyers by making recommendations depend on both reports. It can use visibility to enforce quality targets and price caps without always giving better products more exposure.",
+      "reviewed_at": "2026-12-25",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7819538"
+      ]
+    },
+    {
+      "id": "7818758",
+      "doi": "10.2139/ssrn.7818758",
+      "title": "The Learner's Curse: Learning, Disclosure and Competition",
+      "authors": [
+        "Jinju Rhee"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7818758",
+      "topics": [
+        "Information & Contracts",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "Two employers compete in salaries for a candidate who learns which is the better match. Employers observe her learning precision...",
+      "indexed_at": "2026-12-24T08:28:18+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7818758",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-24T08:28:19+00:00",
+      "first_seen": "2026-12-25T06:11:54+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7818758"
+      ],
+      "fingerprint": "b02b866ef1bb2236ae568e0e649373dea8d6355ea851488f29d9a4fa18a9ad51",
+      "selection_note": "Two employers compete for a candidate who can choose how much to learn about job fit. At high productivity she prefers ignorance to disclosure, yet disclosure yields the highest total surplus.",
+      "reviewed_at": "2026-12-25",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7818758",
+        "https://sites.google.com/view/jinjurhee/research",
+        "https://drive.google.com/file/d/1V3lHXKw1V9rNWPfs5emI9nuXWSmPjniv/view?usp=sharing"
+      ]
+    },
+    {
       "id": "7816902",
       "doi": "10.2139/ssrn.7816902",
       "title": "Uniform Equilibrium in Finite Stochastic Games",
@@ -10083,17 +10251,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-24",
+  "last_selection_review": "2026-12-25",
   "review_status": {
-    "last_completed": "2026-12-24T07:42:34+00:00",
-    "candidates_checked_through": "2026-12-24T06:13:48+00:00",
-    "collection_run": 51524483226,
+    "last_completed": "2026-12-25T07:39:07+00:00",
+    "candidates_checked_through": "2026-12-25T06:11:54+00:00",
+    "collection_run": 51737342682,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 9,
-      "defer": 45,
-      "include": 6
+      "exclude": 16,
+      "include": 5,
+      "defer": 39
     },
-    "remaining_candidates": 375
+    "remaining_candidates": 371
   }
 }
