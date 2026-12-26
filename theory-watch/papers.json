@@ -25,6 +25,107 @@
   },
   "papers": [
     {
+      "id": "7825362",
+      "doi": "10.2139/ssrn.7825362",
+      "title": "Diverging Interests: There Is No One to Rule Them All",
+      "authors": [
+        "Elies Lucio",
+        "Hugues Pouget"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7825362",
+      "topics": [
+        "Information & Contracts",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "We develop a project finance theory of interests that characterizes the aggregation of heterogeneous investors under hidden effort. Without capital...",
+      "indexed_at": "2026-12-26T04:19:31+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7825362",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-26T04:19:31+00:00",
+      "first_seen": "2026-12-26T06:00:10+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7825362"
+      ],
+      "fingerprint": "4ccd894dbb192ea7804a270c610c6d560622affa99e8c46fa38d9ce17fe758b2",
+      "selection_note": "With hidden effort and no capital limits, financing capacity depends on the highest valuation of each repayment across investors. One rate prices every claim exactly when those top valuations agree across outcomes with positive output.",
+      "reviewed_at": "2026-12-26",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7825362",
+        "https://www.elieslucio.com/research/diverging-interests/paper.pdf"
+      ]
+    },
+    {
+      "id": "7824364",
+      "doi": "10.2139/ssrn.7824364",
+      "title": "When To Offer a Seat: Stable Matchings in Two-Round College Admissions",
+      "authors": [
+        "Yusuke Iwase"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7824364",
+      "topics": [
+        "Mechanism & Market Design",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "Many colleges offer some seats in an early admission round and the other seats in a later round. We study...",
+      "indexed_at": "2026-12-25T09:33:00+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7824364",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-25T09:33:00+00:00",
+      "first_seen": "2026-12-26T06:00:10+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7824364"
+      ],
+      "fingerprint": "68814e84e69145beff10fb8bce44f8ca6d27cb3e73f8727b9252b1dec6d4f6bf",
+      "selection_note": "With applications fixed, colleges choose how many seats to offer early. The Nash outcomes coincide with stable matchings, and sequential best responses starting with all seats offered early select the student-optimal one.",
+      "reviewed_at": "2026-12-26",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7824364"
+      ]
+    },
+    {
+      "id": "7824298",
+      "doi": "10.2139/ssrn.7824298",
+      "title": "When Reserve Prices Suffice: Mean-Residual-Life Characterization and Cutoff-Spreading Lotteries in Auctions with Convex Aftermarkets",
+      "authors": [
+        "Yunchuan (Frank) Liu"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7824298",
+      "topics": [
+        "Mechanism & Market Design",
+        "Information & Contracts"
+      ],
+      "excerpt": "When is a deterministic second-price auction with reserve pricing and cutoff disclosure optimal? We study a designer choosing among symmetric...",
+      "indexed_at": "2026-12-25T09:11:00+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7824298",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-25T09:11:00+00:00",
+      "first_seen": "2026-12-26T06:00:10+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7824298"
+      ],
+      "fingerprint": "47c021ac971df56ac8d6d2f36fb2a2e93c64f856a134fa4f92e022c604648e28",
+      "selection_note": "Among symmetric cutoff rules, a reserve suffices for the entire class of smooth, positive, nondecreasing, convex and log-concave aftermarket payoffs exactly when the prior has decreasing mean residual life. Some regular priors require lotteries.",
+      "reviewed_at": "2026-12-26",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7824298"
+      ]
+    },
+    {
       "id": "7823179",
       "doi": "10.2139/ssrn.7823179",
       "title": "Equilibrium Pricing and Time Consistency",
@@ -10251,17 +10352,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-25",
+  "last_selection_review": "2026-12-26",
   "review_status": {
-    "last_completed": "2026-12-25T07:39:07+00:00",
-    "candidates_checked_through": "2026-12-25T06:11:54+00:00",
-    "collection_run": 51737342682,
+    "last_completed": "2026-12-26T07:37:04+00:00",
+    "candidates_checked_through": "2026-12-26T06:00:10+00:00",
+    "collection_run": 51906174108,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 16,
-      "include": 5,
-      "defer": 39
+      "exclude": 10,
+      "include": 3,
+      "defer": 47
     },
-    "remaining_candidates": 371
+    "remaining_candidates": 369
   }
 }
