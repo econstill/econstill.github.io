@@ -8,6 +8,55 @@
     <lastBuildDate>Sun, 27 Dec 2026 05:52:11 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <item>
+      <title>Cooperation, Global Carbon Budget, and Heterogeneous Discounting</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826898</link>
+      <guid isPermaLink="false">10.2139/ssrn.7826898</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Mikhail Pakhnin, Andrei Kalk. Added 27 Dec 2026. DOI registered 26 Dec 2026. Game Theory &amp; Networks / Equilibrium &amp; Mathematical Economics. We study the efficiency of cooperation in a model where countries with heterogeneous discount rates emit carbon dioxide, depleting the...</description>
+    </item>
+    <item>
+      <title>Optimal Mechanisms as Statistical Decision Rules Virtual Posteriors and the Incentive Value of Information</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826009</link>
+      <guid isPermaLink="false">10.2139/ssrn.7826009</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Pathikrit Basu. Added 27 Dec 2026. DOI registered 26 Dec 2026. Information &amp; Contracts / Mechanism &amp; Market Design. We develop a statistical decision-theoretic approach to revenue-maximizing mechanism design with privately observed signals and state-dependent preferences. Eliminating transfers yields...</description>
+    </item>
+    <item>
+      <title>1/√2-EFX Allocations Exist</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7825982</link>
+      <guid isPermaLink="false">10.2139/ssrn.7825982</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Mahyar Afshinmehr, Georgios Amanatidis, Arash Ashuri, Vishwa Prakash HV, Christodoulos Santorinaios, Nicholas Teh. Added 27 Dec 2026. DOI registered 26 Dec 2026. Mechanism &amp; Market Design / Decision &amp; Social Choice. We study the fair allocation of indivisible goods among agents with additive valuations. An allocation is envy-free up to any...</description>
+    </item>
+    <item>
+      <title>Local Foundations of Risk-Averse Subjective Expected Utility An Anscombe-Aumann Characterization through Symmetric Monetary Perturbations</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7825981</link>
+      <guid isPermaLink="false">10.2139/ssrn.7825981</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Pathikrit Basu. Added 27 Dec 2026. DOI registered 26 Dec 2026. Decision &amp; Social Choice. We characterize risk-averse subjective expected utility in a finite-state Anscombe-Aumann environment by a single local consistency condition on deterministic monetary...</description>
+    </item>
+    <item>
+      <title>A Proof of Moulin's Conjecture on Serial Cost Sharing</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7825878</link>
+      <guid isPermaLink="false">10.2139/ssrn.7825878</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Martin Egozcue. Added 27 Dec 2026. DOI registered 26 Dec 2026. Mechanism &amp; Market Design / Game Theory &amp; Networks. Moulin (2008, Remark 2) conjectured that the guaranteed surplus of serial cost sharing is bounded below by its quadratic-cost benchmark...</description>
+    </item>
+    <item>
+      <title>Voluntary Participation and Ranking in Residually Efficient Cost Sharing: Resolving Moulin's Conjectures</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7825818</link>
+      <guid isPermaLink="false">10.2139/ssrn.7825818</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Martin Egozcue. Added 27 Dec 2026. DOI registered 26 Dec 2026. Mechanism &amp; Market Design / Game Theory &amp; Networks. The residual-star mechanism achieves efficient equilibrium demands while allowing budget imbalance. Moulin (2010) conjectured that voluntary participation and ranking hold...</description>
+    </item>
+    <item>
+      <title>Public Information Design under Ambiguity in Network Games</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7767779</link>
+      <guid isPermaLink="false">10.2139/ssrn.7767779</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Jules Sadefo Kamdem. Added 27 Dec 2026. DOI registered 09 Dec 2026. Game Theory &amp; Networks / Information &amp; Contracts. We study how ambiguity changes the value and optimal design of public information in network games. Agents hold multiple Gaussian...</description>
+    </item>
+    <item>
       <title>Diverging Interests: There Is No One to Rule Them All</title>
       <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7825362</link>
       <guid isPermaLink="false">10.2139/ssrn.7825362</guid>
@@ -657,55 +706,6 @@
       <guid isPermaLink="false">10.2139/ssrn.7751619</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <description>Agata Farina, Kirtivardhan Singh. Added 06 Dec 2026. DOI registered 05 Dec 2026. Information &amp; Contracts / Industrial Organization Theory. Firms disclose proprietary information to investors through financial statements, shareholder reports, and other public communications that are often excessively complex...</description>
-    </item>
-    <item>
-      <title>Certification Design and Client Selection</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7753978</link>
-      <guid isPermaLink="false">10.2139/ssrn.7753978</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Bin R. Chen, Ting Pei. Added 06 Dec 2026. DOI registered 05 Dec 2026. Information &amp; Contracts / Mechanism &amp; Market Design. We study a monopolistic certifier who chooses a verifiable test and a flat fee for privately informed sellers who may...</description>
-    </item>
-    <item>
-      <title>Evidence, Deadlines, and Delay in Litigation</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7752578</link>
-      <guid isPermaLink="false">10.2139/ssrn.7752578</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Takakazu Honryo, Hidenori Takahashi. Added 06 Dec 2026. DOI registered 05 Dec 2026. Game Theory &amp; Networks / Information &amp; Contracts. We develop a continuous-time model of litigation with private information about liability and gradual evidence arrival, allowing for last-minute settlements...</description>
-    </item>
-    <item>
-      <title>Depositor Democracy in a Fragile Bank</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7753939</link>
-      <guid isPermaLink="false">10.2139/ssrn.7753939</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Stylianos Papageorgiou. Added 06 Dec 2026. DOI registered 04 Dec 2026. Mechanism &amp; Market Design / Game Theory &amp; Networks. We compare ex ante depositor welfare under utilitarian and majoritarian rules governing whether a bank resumes payments after cash exhaustion...</description>
-    </item>
-    <item>
-      <title>The Largest Consistent Set in the Housing Matching Model</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7753865</link>
-      <guid isPermaLink="false">10.2139/ssrn.7753865</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Claudia van Ravenswaaij, P. Jean-Jacques Herings. Added 06 Dec 2026. DOI registered 04 Dec 2026. Mechanism &amp; Market Design / Decision &amp; Social Choice. In the context of social environments and under the assumption that agents are fully farsighted, Chwe (1994) introduces the largest...</description>
-    </item>
-    <item>
-      <title>The Demand Side Assumes a Person: Measuring What Delegated Choice Costs Households</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7751801</link>
-      <guid isPermaLink="false">10.2139/ssrn.7751801</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Simarjot Singh. Added 06 Dec 2026. DOI registered 04 Dec 2026. Decision &amp; Social Choice / Equilibrium &amp; Mathematical Economics. When an agent chooses a household's basket, the receipt shows what the household spent. We ask what evidence reveals how...</description>
-    </item>
-    <item>
-      <title>The Limits of Recommender Systems</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749538</link>
-      <guid isPermaLink="false">10.2139/ssrn.7749538</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Mingsheng Zhang. Added 06 Dec 2026. DOI registered 04 Dec 2026. Industrial Organization Theory / Information &amp; Contracts. Recommender systems affect welfare through product discovery and sellers' pricing incentives. In a market with costly sequential search, an increasing...</description>
-    </item>
-    <item>
-      <title>An Evolutionary Theory of Preference for Early Resolution of Uncertainty</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749978</link>
-      <guid isPermaLink="false">10.2139/ssrn.7749978</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Hengjie Ai, Qian Lin, Xianming Sun. Added 06 Dec 2026. DOI registered 04 Dec 2026. Decision &amp; Social Choice / Information &amp; Contracts. Several leading asset pricing models rely on investors' preference for early resolution (PER) of uncertainty, such as the long-run risks...</description>
     </item>
   </channel>
 </rss>

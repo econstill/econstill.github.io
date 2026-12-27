@@ -25,6 +25,247 @@
   },
   "papers": [
     {
+      "id": "7826898",
+      "doi": "10.2139/ssrn.7826898",
+      "title": "Cooperation, Global Carbon Budget, and Heterogeneous Discounting",
+      "authors": [
+        "Mikhail Pakhnin",
+        "Andrei Kalk"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826898",
+      "topics": [
+        "Game Theory & Networks",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "We study the efficiency of cooperation in a model where countries with heterogeneous discount rates emit carbon dioxide, depleting the...",
+      "indexed_at": "2026-12-26T20:36:46+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7826898",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-26T20:36:46+00:00",
+      "first_seen": "2026-12-27T05:52:11+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7826898"
+      ],
+      "fingerprint": "a8b426461f11b40c09f0d6c3de5ac8096fcafd635bd010773734a349023e5719",
+      "selection_note": "In a dynamic carbon budget game, broader Kantian cooperation slows depletion. When countries discount differently, even universal cooperation yields higher aggregate emissions than the time-consistent utilitarian optimum.",
+      "reviewed_at": "2026-12-27",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7826898",
+        "https://sites.google.com/view/andreikalk"
+      ]
+    },
+    {
+      "id": "7826009",
+      "doi": "10.2139/ssrn.7826009",
+      "title": "Optimal Mechanisms as Statistical Decision Rules Virtual Posteriors and the Incentive Value of Information",
+      "authors": [
+        "Pathikrit Basu"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826009",
+      "topics": [
+        "Information & Contracts",
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "We develop a statistical decision-theoretic approach to revenue-maximizing mechanism design with privately observed signals and state-dependent preferences. Eliminating transfers yields...",
+      "indexed_at": "2026-12-26T09:16:22+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7826009",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-26T09:16:22+00:00",
+      "first_seen": "2026-12-27T05:52:11+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7826009"
+      ],
+      "fingerprint": "6734b74e639c02aae6c68ca7f6d15387ad2cc1ed8c8e3cc87bc69eaefcf8c811",
+      "selection_note": "With private signals and state-dependent preferences, the seller can choose revenue-maximizing allocations by weighting surplus with signed probabilities. These weights can differ from posterior beliefs only in directions the verification experiments cannot detect.",
+      "reviewed_at": "2026-12-27",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7826009"
+      ]
+    },
+    {
+      "id": "7825982",
+      "doi": "10.2139/ssrn.7825982",
+      "title": "1/√2-EFX Allocations Exist",
+      "authors": [
+        "Mahyar Afshinmehr",
+        "Georgios Amanatidis",
+        "Arash Ashuri",
+        "Vishwa Prakash HV",
+        "Christodoulos Santorinaios",
+        "Nicholas Teh"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7825982",
+      "topics": [
+        "Mechanism & Market Design",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We study the fair allocation of indivisible goods among agents with additive valuations. An allocation is envy-free up to any...",
+      "indexed_at": "2026-12-26T09:15:21+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7825982",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-26T09:15:21+00:00",
+      "first_seen": "2026-12-27T05:52:11+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7825982"
+      ],
+      "fingerprint": "7dc51543ee1740f0aca277eb712b0ff6a41ff0cc7421451f2e5ead49c8999198",
+      "selection_note": "For any number of agents with nonnegative additive values, all goods can be allocated so that each agent values her bundle at least 1/√2 as much as any other bundle after any one good is removed. For rational values the construction runs in strongly polynomial time.",
+      "reviewed_at": "2026-12-27",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7825982",
+        "https://arxiv.org/pdf/2611.41829"
+      ]
+    },
+    {
+      "id": "7825981",
+      "doi": "10.2139/ssrn.7825981",
+      "title": "Local Foundations of Risk-Averse Subjective Expected Utility An Anscombe-Aumann Characterization through Symmetric Monetary Perturbations",
+      "authors": [
+        "Pathikrit Basu"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7825981",
+      "topics": [
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We characterize risk-averse subjective expected utility in a finite-state Anscombe-Aumann environment by a single local consistency condition on deterministic monetary...",
+      "indexed_at": "2026-12-26T09:10:44+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7825981",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-26T09:10:44+00:00",
+      "first_seen": "2026-12-27T05:52:11+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7825981"
+      ],
+      "fingerprint": "36d334570f2e2e68dff38173865c6697de71c6450fcc4658c9d1fb3dcb1801a2",
+      "selection_note": "Can opposite small bets both be strictly attractive at different wealth levels? In a finite-state Anscombe-Aumann model with the maintained axioms, ruling this out along a spanning tree of state pairs identifies state-independent, concave utility.",
+      "reviewed_at": "2026-12-27",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7825981"
+      ]
+    },
+    {
+      "id": "7825878",
+      "doi": "10.2139/ssrn.7825878",
+      "title": "A Proof of Moulin's Conjecture on Serial Cost Sharing",
+      "authors": [
+        "Martin Egozcue"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7825878",
+      "topics": [
+        "Mechanism & Market Design",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "Moulin (2008, Remark 2) conjectured that the guaranteed surplus of serial cost sharing is bounded below by its quadratic-cost benchmark...",
+      "indexed_at": "2026-12-26T05:53:09+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7825878",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-26T05:53:09+00:00",
+      "first_seen": "2026-12-27T05:52:11+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7825878"
+      ],
+      "fingerprint": "23e3f18fb5e1a318a8b991b2992b6f16627446a978656d726c495853ab6cf18a",
+      "selection_note": "Under serial cost sharing, concave marginal cost makes the quadratic benchmark a lower bound on the worst-case share of efficient surplus retained in equilibrium. Convex marginal cost reverses the bound.",
+      "reviewed_at": "2026-12-27",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7825878",
+        "https://arxiv.org/pdf/2612.26455"
+      ]
+    },
+    {
+      "id": "7825818",
+      "doi": "10.2139/ssrn.7825818",
+      "title": "Voluntary Participation and Ranking in Residually Efficient Cost Sharing: Resolving Moulin's Conjectures",
+      "authors": [
+        "Martin Egozcue"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7825818",
+      "topics": [
+        "Mechanism & Market Design",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "The residual-star mechanism achieves efficient equilibrium demands while allowing budget imbalance. Moulin (2010) conjectured that voluntary participation and ranking hold...",
+      "indexed_at": "2026-12-26T05:47:47+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7825818",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-26T05:47:47+00:00",
+      "first_seen": "2026-12-27T05:52:11+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7825818"
+      ],
+      "fingerprint": "ac741d9977bb9b2152a78c3a6daddb699b1cf0aca02d64f5107a8fe3e8ecdeec",
+      "selection_note": "With power costs of exponent greater than one, residual-star cost sharing guarantees voluntary participation and charges larger users more. Both properties survive positive mixtures of these costs.",
+      "reviewed_at": "2026-12-27",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7825818",
+        "https://arxiv.org/pdf/2612.26455"
+      ]
+    },
+    {
+      "id": "7767779",
+      "doi": "10.2139/ssrn.7767779",
+      "title": "Public Information Design under Ambiguity in Network Games",
+      "authors": [
+        "Jules Sadefo Kamdem"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7767779",
+      "topics": [
+        "Game Theory & Networks",
+        "Information & Contracts"
+      ],
+      "excerpt": "We study how ambiguity changes the value and optimal design of public information in network games. Agents hold multiple Gaussian...",
+      "indexed_at": "2026-12-09T07:49:06+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7767779",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T07:49:06+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7767779"
+      ],
+      "fingerprint": "789adc4e76fe4c0ef517c5fac592a197e2518e7545faea7d9e1119426282929a",
+      "selection_note": "In a stable network of strategic complements with a common Gaussian fundamental, ambiguity about its mean creates a threshold for acting. When a single prior would favor no disclosure, positive ambiguity makes partial disclosure strictly better than either extreme.",
+      "reviewed_at": "2026-12-27",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7767779",
+        "https://hal.science/hal-05893119/document"
+      ]
+    },
+    {
       "id": "7825362",
       "doi": "10.2139/ssrn.7825362",
       "title": "Diverging Interests: There Is No One to Rule Them All",
@@ -10352,17 +10593,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-26",
+  "last_selection_review": "2026-12-27",
   "review_status": {
-    "last_completed": "2026-12-26T07:37:04+00:00",
-    "candidates_checked_through": "2026-12-26T06:00:10+00:00",
-    "collection_run": 51906174108,
+    "last_completed": "2026-12-27T07:43:51+00:00",
+    "candidates_checked_through": "2026-12-27T05:52:11+00:00",
+    "collection_run": 52065170687,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 10,
-      "include": 3,
+      "exclude": 6,
+      "include": 7,
       "defer": 47
     },
-    "remaining_candidates": 369
+    "remaining_candidates": 373
   }
 }
