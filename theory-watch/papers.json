@@ -25,6 +25,77 @@
   },
   "papers": [
     {
+      "id": "7800582",
+      "doi": "10.2139/ssrn.7800582",
+      "title": "Affirmative Action, Preference Projection, and Stability with Externalities *",
+      "authors": [
+        "Matteo Maria Triossi Verondini",
+        "María Haydée Fonseca-Mairena"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7800582",
+      "topics": [
+        "Mechanism & Market Design",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "In school choice with externalities, students care about the whole matching, but mechanisms ask only for rankings of schools. We...",
+      "indexed_at": "2026-12-17T20:47:25+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7800582",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-17T20:47:26+00:00",
+      "first_seen": "2026-12-18T05:30:10+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7800582"
+      ],
+      "fingerprint": "3e94279405be6b5c47db03f8c0049396b75d725b4e285ad144543753f6d1d4c3",
+      "selection_note": "Under deferred acceptance with minority reserves filled first, a student who changes her ranking but keeps her school cannot change its enrollment or minority count. Truthful reporting is optimal when school rankings dominate and peer effects depend only on these counts.",
+      "reviewed_at": "2026-12-28",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7800582",
+        "https://iris.unive.it/handle/10278/5131768",
+        "https://iris.unive.it/retrieve/df7ab1ff-493f-413a-8341-26114775f3e6/AffirmativeActionPreferenceProjection.pdf"
+      ]
+    },
+    {
+      "id": "7797840",
+      "doi": "10.2139/ssrn.7797840",
+      "title": "Distribution from Domiciles: Homeowner Incentives and Inventory in Micro-Warehousing",
+      "authors": [
+        "Shayak Ghosal",
+        "Andrew Frazelle",
+        "Ignacio Rios"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797840",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "excerpt": "We consider a platform that recruits homeowners to convert space in their homes into residential micro-warehouses (RMWs), enabling order fulfillment...",
+      "indexed_at": "2026-12-17T13:24:36+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7797840",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-17T13:24:36+00:00",
+      "first_seen": "2026-12-18T05:30:10+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7797840"
+      ],
+      "fingerprint": "c9dba3df90493cd99cf1319892701934ea43364ff862d3ac3470d7f58ff488d1",
+      "selection_note": "A platform recruits homeowners before they privately learn their costs. When only high-cost types quit, a higher chance of an efficient recruit can lower profit: the piece rate needed to secure participation can make local fulfillment costlier than the backup used only after exit.",
+      "reviewed_at": "2026-12-28",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7797840",
+        "https://personal.utdallas.edu/~aef180002/Ghosal_Frazelle_Rios_Residential_Micro_Warehousing.pdf"
+      ]
+    },
+    {
       "id": "7826898",
       "doi": "10.2139/ssrn.7826898",
       "title": "Cooperation, Global Carbon Budget, and Heterogeneous Discounting",
@@ -10593,17 +10664,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-27",
+  "last_selection_review": "2026-12-28",
   "review_status": {
-    "last_completed": "2026-12-27T07:43:51+00:00",
-    "candidates_checked_through": "2026-12-27T05:52:11+00:00",
-    "collection_run": 52065170687,
+    "last_completed": "2026-12-28T08:14:49+00:00",
+    "candidates_checked_through": "2026-12-28T06:46:01+00:00",
+    "collection_run": 52241972779,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 6,
-      "include": 7,
-      "defer": 47
+      "defer": 56,
+      "exclude": 2,
+      "include": 2
     },
-    "remaining_candidates": 373
+    "remaining_candidates": 369
   }
 }
