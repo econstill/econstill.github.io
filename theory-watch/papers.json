@@ -25,6 +25,174 @@
   },
   "papers": [
     {
+      "id": "7828378",
+      "doi": "10.2139/ssrn.7828378",
+      "title": "Inefficiency and Redistribution in a Partial-Information Relative-Performance Portfolio Game",
+      "authors": [
+        "Aditya Chouhan",
+        "Thirumulanathan D"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7828378",
+      "topics": [
+        "Game Theory & Networks",
+        "Information & Contracts"
+      ],
+      "excerpt": "This paper considers a fund of funds that delegates its capital to finitely many managers. As in Huang and Sun...",
+      "indexed_at": "2026-12-29T05:30:03+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7828378",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-29T05:30:03+00:00",
+      "first_seen": "2026-12-29T07:15:19+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7828378"
+      ],
+      "fingerprint": "973a125c42edcc66c964b8512b1bc2bdaba96526c40efe421cd4348465de45a7",
+      "selection_note": "Fund managers can impose costs on one another by weighting peer returns differently in the mean and variance of their objectives. Under budget-balanced linear sharing, learning about returns can turn the optimal bonus on a manager's own performance into a levy, or vice versa.",
+      "reviewed_at": "2026-12-29",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7828378",
+        "https://arxiv.org/pdf/2612.24148"
+      ]
+    },
+    {
+      "id": "7826760",
+      "doi": "10.2139/ssrn.7826760",
+      "title": "Lilliputian Contracts: Side Trading, Incentives and Carathéodory’s Theorem",
+      "authors": [
+        "Elies Lucio",
+        "Hugues Pouget"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826760",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "excerpt": "We study the design of incentives when agents can side trade after contracting. We shift this infinite-dimensional problem to a...",
+      "indexed_at": "2026-12-29T05:05:26+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7826760",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-29T05:05:26+00:00",
+      "first_seen": "2026-12-29T07:15:19+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7826760"
+      ],
+      "fingerprint": "c3461aa3a46d45fd51415582a18054f0c7b69eed2cb0145a1d8a83400e0904bb",
+      "selection_note": "If side trades can depend on the lottery draw, the number of actions and linear constraints bounds how many payment schedules an optimal contract needs. If agents must choose one portfolio for all draws, even two actions and two outcomes can require arbitrarily many schedules.",
+      "reviewed_at": "2026-12-29",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7826760",
+        "https://www.elieslucio.com/api/assets/67de721e-a9dd-4a65-bd50-69d27fdb8cf9"
+      ]
+    },
+    {
+      "id": "7434938",
+      "doi": "10.2139/ssrn.7434938",
+      "title": "Coalition Loyalty Programs and Consumer Search",
+      "authors": [
+        "José Ignacio Heresi",
+        "Xavier Lambin"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7434938",
+      "topics": [
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "Coalition loyalty programs (CLPs) enable consumers to earn and redeem rewards across multiple firms, influencing search behavior and competition. This...",
+      "indexed_at": "2026-12-28T19:27:54+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7434938",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-28T19:27:54+00:00",
+      "first_seen": "2026-12-29T07:15:19+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7434938"
+      ],
+      "fingerprint": "b3e1afafc55613e8adde308b9dd31f9f455efd5bb1f340950706c978a301560e",
+      "selection_note": "Shared rewards change which sellers consumers visit first. A coalition can raise prices yet benefit shoppers even when rewards create no intrinsic value. Competition between programs can hurt consumers if no independent sellers remain and shoppers search less.",
+      "reviewed_at": "2026-12-29",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7434938"
+      ]
+    },
+    {
+      "id": "7870258",
+      "doi": "10.2139/ssrn.7870258",
+      "title": "Robust Multi-Unit Auctions",
+      "authors": [
+        "Jerry Anunrojwong"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7870258",
+      "topics": [
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "A seller has k identical units and faces n buyers who each want one unit. Buyer values are independent and...",
+      "indexed_at": "2026-12-28T17:58:52+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7870258",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-28T17:58:52+00:00",
+      "first_seen": "2026-12-29T07:15:19+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7870258"
+      ],
+      "fingerprint": "992a9a1e1a723cad941081fe33aea2550f3920abcf91063654db122b907653dd",
+      "selection_note": "When buyers each want one unit and their values are i.i.d. on a known interval, the ratio of the endpoints shapes the auction that minimizes worst-case regret. In the intermediate range, every optimum sometimes withholds units and sometimes awards units outside the top bids.",
+      "reviewed_at": "2026-12-29",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7870258"
+      ]
+    },
+    {
+      "id": "7764458",
+      "doi": "10.2139/ssrn.7764458",
+      "title": "Fisher Information, the Cost of Incentives, and Uniqueness of the Second-Best Solution",
+      "authors": [
+        "Marc Dordal i Carreras",
+        "Seung Joo Lee"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7764458",
+      "topics": [
+        "Information & Contracts"
+      ],
+      "excerpt": "Uniqueness of the second-best solution of the canonical agency problem hinges on whether the principal has a unique preferred action...",
+      "indexed_at": "2026-12-09T04:47:23+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7764458",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T04:47:23+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7764458"
+      ],
+      "fingerprint": "26abe144d12672bd71df710732d5a23fa54ed789aa3f0da3619142fce9595fbf",
+      "selection_note": "With square-root utility and an interior first-order solution, the cost of inducing effort includes a term proportional to squared marginal effort cost divided by Fisher information. Convexity of this term, strictly convex effort cost and concave benefits give a unique second-best action.",
+      "reviewed_at": "2026-12-29",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7764458",
+        "https://seungecon.github.io/files/canonical_agency_uniqueness.pdf"
+      ]
+    },
+    {
       "id": "7800582",
       "doi": "10.2139/ssrn.7800582",
       "title": "Affirmative Action, Preference Projection, and Stability with Externalities *",
@@ -10664,17 +10832,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-28",
+  "last_selection_review": "2026-12-29",
   "review_status": {
-    "last_completed": "2026-12-28T08:14:49+00:00",
-    "candidates_checked_through": "2026-12-28T06:46:01+00:00",
-    "collection_run": 52241972779,
+    "last_completed": "2026-12-29T07:34:00+00:00",
+    "candidates_checked_through": "2026-12-29T07:15:19+00:00",
+    "collection_run": 52471051580,
     "reviewed_count": 60,
     "decisions": {
-      "defer": 56,
-      "exclude": 2,
-      "include": 2
+      "defer": 45,
+      "include": 5,
+      "exclude": 10
     },
-    "remaining_candidates": 369
+    "remaining_candidates": 375
   }
 }
