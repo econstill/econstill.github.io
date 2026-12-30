@@ -25,6 +25,140 @@
   },
   "papers": [
     {
+      "id": "7833559",
+      "doi": "10.2139/ssrn.7833559",
+      "title": "Individual Rationality, Pair Rationality, and Upper Invariance Characterize Top Trading Cycles",
+      "authors": [
+        "Vuong Nguyen"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7833559",
+      "topics": [
+        "Mechanism & Market Design",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We characterize the top trading cycles rule in the classical housing market by individual rationality, pair rationality, and upper invariance...",
+      "indexed_at": "2026-12-29T19:28:57+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7833559",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-29T19:28:57+00:00",
+      "first_seen": "2026-12-30T06:37:59+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7833559"
+      ],
+      "fingerprint": "eb9ecca725402527dec26fa2f10152bd7f9166b3f3c081197ec31d6f28b50649",
+      "selection_note": "Upper invariance can replace strategy-proofness in a characterization of top trading cycles that retains individual and pair rationality. The bilateral test concerns exchanges of original endowments, not swaps of the houses ultimately assigned.",
+      "reviewed_at": "2026-12-30",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7833559"
+      ]
+    },
+    {
+      "id": "7880298",
+      "doi": "10.2139/ssrn.7880298",
+      "title": "The Coevolution and Coexistence of Humans and AI",
+      "authors": [
+        "Andrew W. Lo",
+        "Chaoyi Zhao"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880298",
+      "topics": [
+        "Game Theory & Networks"
+      ],
+      "excerpt": "Artificial intelligence (AI) systems replicate through deployment, vary through training, and compete for computational resources. These processes create the conditions...",
+      "indexed_at": "2026-12-29T17:58:21+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7880298",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-29T17:58:22+00:00",
+      "first_seen": "2026-12-30T06:37:59+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7880298"
+      ],
+      "fingerprint": "8ad40b45e8b1c22b8ca87f1f25b83b3090a76ab844adaf2b9d2a73ab45187d14",
+      "selection_note": "People who pay to identify and restore helpful AI systems lose ground when the benefits are shared equally. If they capture enough of the gains, selective restoration can spread from a critical mass of adopters, provided exposure to AI stays high enough.",
+      "reviewed_at": "2026-12-30",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7880298",
+        "https://arxiv.org/pdf/2611.25393"
+      ]
+    },
+    {
+      "id": "7880098",
+      "doi": "10.2139/ssrn.7880098",
+      "title": "The Capital Cost of Competition: Care and Scale under Limited Liability",
+      "authors": [
+        "Cyndi Hou"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880098",
+      "topics": [
+        "Information & Contracts",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "Competition can lower total surplus even when firms take just as much care and victims are paid in full. If...",
+      "indexed_at": "2026-12-29T17:54:58+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7880098",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-29T17:54:58+00:00",
+      "first_seen": "2026-12-30T06:37:59+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7880098"
+      ],
+      "fingerprint": "3ec90429601a26e95bcf630080b46ddfb4c9dbc9a8053472f10a81505b68ae1c",
+      "selection_note": "If a guarantor cannot observe care, firms may need to pledge capital to cover losses. A firm that expands lowers the price and forces rivals to tie up more capital to maintain incentives. Entry can then reduce surplus even with unchanged care and full compensation.",
+      "reviewed_at": "2026-12-30",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7880098"
+      ]
+    },
+    {
+      "id": "7832758",
+      "doi": "10.2139/ssrn.7832758",
+      "title": "Bailouts and Financial Fragility Revisited",
+      "authors": [
+        "Yuliyan Mitkov"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7832758",
+      "topics": [
+        "Game Theory & Networks",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "When should governments limit their ability to bail out financial institutions? Conventional wisdom holds that bailouts (and public backstops more...",
+      "indexed_at": "2026-12-29T16:37:15+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7832758",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-29T16:37:15+00:00",
+      "first_seen": "2026-12-30T06:37:59+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7832758"
+      ],
+      "fingerprint": "a96fb348430b19572b1ebf8d670d44f77f400a09ae8a0f1876587439a3f3c301",
+      "selection_note": "When fiscal constraints limit rescues to severe runs, a bank may promise more to early withdrawers while patient depositors gain little protection. In equilibrium, permitting bailouts can increase run risk and lower welfare even if the bank bears the full fiscal cost.",
+      "reviewed_at": "2026-12-30",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7832758",
+        "https://drive.google.com/file/d/133t5eMwSniT2Y_MVFUvFuOnHR_WC_FGb/view?usp=sharing"
+      ]
+    },
+    {
       "id": "7828378",
       "doi": "10.2139/ssrn.7828378",
       "title": "Inefficiency and Redistribution in a Partial-Information Relative-Performance Portfolio Game",
@@ -10832,17 +10966,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-29",
+  "last_selection_review": "2026-12-30",
   "review_status": {
-    "last_completed": "2026-12-29T07:34:00+00:00",
-    "candidates_checked_through": "2026-12-29T07:15:19+00:00",
-    "collection_run": 52471051580,
+    "last_completed": "2026-12-30T07:42:40+00:00",
+    "candidates_checked_through": "2026-12-30T06:37:59+00:00",
+    "collection_run": 52696106798,
     "reviewed_count": 60,
     "decisions": {
-      "defer": 45,
-      "include": 5,
-      "exclude": 10
+      "exclude": 15,
+      "include": 4,
+      "defer": 41
     },
-    "remaining_candidates": 375
+    "remaining_candidates": 374
   }
 }
