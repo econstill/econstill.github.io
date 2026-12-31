@@ -25,6 +25,242 @@
   },
   "papers": [
     {
+      "id": "7834740",
+      "doi": "10.2139/ssrn.7834740",
+      "title": "Auction Design for Mass Privatization: Pricing Firms and Allocating Ownership",
+      "authors": [
+        "Alexander Rom"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7834740",
+      "topics": [
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "Mass privatization hands thousands of state firms to citizens who have almost no savings and no prices to go by...",
+      "indexed_at": "2026-12-31T05:02:43+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7834740",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-31T05:02:43+00:00",
+      "first_seen": "2026-12-31T06:33:06+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7834740"
+      ],
+      "fingerprint": "699474671dbe6483f32538cde0aa618df0698e6bf1ded60b5b1cb971079264af",
+      "selection_note": "A cash auction prices a firm before its employees bid vouchers for shares. When few employees bid, a price floor limits how many shares each voucher buys and a common fund receives the remainder. The settlement gives all nonbidders equal value per voucher.",
+      "reviewed_at": "2026-12-31",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7834740",
+        "https://arxiv.org/pdf/2612.30923"
+      ]
+    },
+    {
+      "id": "7834719",
+      "doi": "10.2139/ssrn.7834719",
+      "title": "Who Pays for Protection? Enforcement Displacement and the Division of Cartel Rents",
+      "authors": [
+        "Afsanul Hasib"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7834719",
+      "topics": [
+        "Game Theory & Networks",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "Cartel members may invest in legal and political means to reduce their individual antitrust exposure while shifting part of that...",
+      "indexed_at": "2026-12-31T04:54:37+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7834719",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-31T04:54:37+00:00",
+      "first_seen": "2026-12-31T06:33:06+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7834719"
+      ],
+      "fingerprint": "611ee663d79e0eec472e7fa4138d7631367dc81c02fa0e35be03ae0c61ec4072",
+      "selection_note": "When cartel members bargain over market shares, the return to shifting a sanction depends on whose incentive constraint binds. A firm that would forgo protection when both constraints are slack may buy it once its own constraint binds, even at a cost to the cartel as a whole.",
+      "reviewed_at": "2026-12-31",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7834719",
+        "https://www.academia.edu/184182939/Who_Pays_for_Protection_Enforcement_Displacement_and_the_Division_of_Cartel_Rents"
+      ]
+    },
+    {
+      "id": "7883200",
+      "doi": "10.2139/ssrn.7883200",
+      "title": "Robust Selling Mechanisms from Separate-Sales Data",
+      "authors": [
+        "Dingli Wang"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7883200",
+      "topics": [
+        "Mechanism & Market Design",
+        "Information & Contracts"
+      ],
+      "excerpt": "A seller has sold two goods separately, once at low prices and once at high prices. She knows the share...",
+      "indexed_at": "2026-12-30T18:20:13+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7883200",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-30T18:20:13+00:00",
+      "first_seen": "2026-12-31T06:33:06+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7883200"
+      ],
+      "fingerprint": "57141bf12af66d0a78026cb364067f672b3638f9626c7c59b0f0f6b4add9795b",
+      "selection_note": "A seller observes basket shares at two price vectors but cannot link buyers across them. With additive values, the worst-case revenue problem reduces to at most ten types. Keeping only the lowest values for each history can miss profitable deviations to cheaper options.",
+      "reviewed_at": "2026-12-31",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7883200"
+      ]
+    },
+    {
+      "id": "7834482",
+      "doi": "10.2139/ssrn.7834482",
+      "title": "On the Solvability and Regularization of Inverse Investment Problems",
+      "authors": [
+        "Bahman Angoshtari",
+        "Thaleia Zariphopoulou"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7834482",
+      "topics": [
+        "Decision & Social Choice",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "We study inverse investment problems in general complete markets, in which the value function is given and the utility function...",
+      "indexed_at": "2026-12-30T12:57:44+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7834482",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-30T12:57:45+00:00",
+      "first_seen": "2026-12-31T06:33:06+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7834482"
+      ],
+      "fingerprint": "7ba34fd5787b111bdefb6e0f947161f8d16dc7b25264e052d05587bb7f0a2870",
+      "selection_note": "Which terminal utility can generate a given indirect utility of wealth in a complete market? Solving an integral equation gives a candidate inverse marginal utility. Additional restrictions make it economically admissible, and even unique recovery can be unstable when the pricing kernel has a density.",
+      "reviewed_at": "2026-12-31",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7834482",
+        "https://arxiv.org/pdf/2612.27535"
+      ]
+    },
+    {
+      "id": "7832179",
+      "doi": "10.2139/ssrn.7832179",
+      "title": "Transport Networks and Multiple Spatial Equilibria",
+      "authors": [
+        "Han Wu"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7832179",
+      "topics": [
+        "Equilibrium & Mathematical Economics",
+        "Game Theory & Networks"
+      ],
+      "excerpt": "Every pair of towns can have a unique interior equilibrium in isolation while the same towns have several when they...",
+      "indexed_at": "2026-12-30T08:27:45+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7832179",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-30T08:27:46+00:00",
+      "first_seen": "2026-12-31T06:33:06+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7832179"
+      ],
+      "fingerprint": "b481c02e67f28fe0a9cd1e158a57bd0ffb6b76b0df2b08f63c4f717fd4026480",
+      "selection_note": "Each pair of towns can have a unique interior equilibrium in isolation even when the full trade network has several. With mobile workers and symmetric trade costs, cheaper shipping can first create and then eliminate multiplicity without changing local fundamentals.",
+      "reviewed_at": "2026-12-31",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7832179"
+      ]
+    },
+    {
+      "id": "7836199",
+      "doi": "10.2139/ssrn.7836199",
+      "title": "Mutual Attraction Monotonicity",
+      "authors": [
+        "Ali Ghajari",
+        "Behrang Kamali-Shahdadi"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7836199",
+      "topics": [
+        "Mechanism & Market Design",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We introduce mutual attraction monotonicity (MAM) in a two-sided matching market: a man and a woman who raise each other...",
+      "indexed_at": "2026-12-30T07:21:56+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7836199",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-30T07:21:56+00:00",
+      "first_seen": "2026-12-31T06:33:06+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7836199"
+      ],
+      "fingerprint": "a1d9ccad29cdf46d94214f41c1ce34ef9839c3ee5fd384f911a649897e019fa4",
+      "selection_note": "If two prospective partners raise each other in their rankings, no stable matching rule can guarantee that neither loses under the new rankings. For men-proposing deferred acceptance, this guarantee holds exactly when the women's initial rankings are Ergin-acyclic.",
+      "reviewed_at": "2026-12-31",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7836199"
+      ]
+    },
+    {
+      "id": "7836158",
+      "doi": "10.2139/ssrn.7836158",
+      "title": "When Preferences Hide Themselves: Counterfactual Appraisal Reveals what Experience Cannot",
+      "authors": [
+        "Keito Inoshita"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7836158",
+      "topics": [
+        "Decision & Social Choice",
+        "Information & Contracts"
+      ],
+      "excerpt": "Cooperation requires agents to understand not only how others behave but also what they value. Yet agents with different preferences...",
+      "indexed_at": "2026-12-30T07:03:55+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7836158",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-30T07:03:56+00:00",
+      "first_seen": "2026-12-31T06:33:06+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7836158"
+      ],
+      "fingerprint": "9f76c52055999ce2e59cb84d9a86ae1bcccec7ceefde72c1c0a22b137325339a",
+      "selection_note": "Two people who act alike may never encounter outcomes that reveal how their preferences differ. In a linear utility model, an exact appraisal of a forgone action reveals an additional component of preferences when its known expected features lie outside the span of experienced features.",
+      "reviewed_at": "2026-12-31",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7836158",
+        "https://www.researchsquare.com/article/rs-12147844/v1.pdf?c=1797619663000"
+      ]
+    },
+    {
       "id": "7833559",
       "doi": "10.2139/ssrn.7833559",
       "title": "Individual Rationality, Pair Rationality, and Upper Invariance Characterize Top Trading Cycles",
@@ -10966,16 +11202,16 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-30",
+  "last_selection_review": "2026-12-31",
   "review_status": {
-    "last_completed": "2026-12-30T07:42:40+00:00",
-    "candidates_checked_through": "2026-12-30T06:37:59+00:00",
-    "collection_run": 52696106798,
+    "last_completed": "2026-12-31T07:36:52+00:00",
+    "candidates_checked_through": "2026-12-31T06:33:06+00:00",
+    "collection_run": 52916465633,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 15,
-      "include": 4,
-      "defer": 41
+      "exclude": 16,
+      "include": 7,
+      "defer": 37
     },
     "remaining_candidates": 374
   }
