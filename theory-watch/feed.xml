@@ -8,6 +8,27 @@
     <lastBuildDate>Fri, 01 Jan 2027 07:01:28 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <item>
+      <title>Towards a Theory of Governance</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839841</link>
+      <guid isPermaLink="false">10.2139/ssrn.7839841</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Arijit Chakraborty. Added 01 Jan 2027. DOI registered 01 Jan 2027. Mechanism &amp; Market Design / Information &amp; Contracts / Industrial Organization Theory. In competitive markets where the seller sets the product's quality prior to the transaction, if trade occurs, inferior quality is...</description>
+    </item>
+    <item>
+      <title>Market Allocation with Multiple Designated Suppliers in Differentiated Bertrand Competition</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7837440</link>
+      <guid isPermaLink="false">10.2139/ssrn.7837440</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Martino De Stefano, Serge Moresi, Ignacio J. Núñez. Added 01 Jan 2027. DOI registered 01 Jan 2027. Game Theory &amp; Networks / Industrial Organization Theory. Models of collusive market allocation typically assume a cartel that assigns each market or customer to a single designated member...</description>
+    </item>
+    <item>
+      <title>Addressing Adverse Selection in Tontines and Long-term Care</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7760259</link>
+      <guid isPermaLink="false">10.2139/ssrn.7760259</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Mohamad Hassan Abou Daya, Carole Bernard. Added 01 Jan 2027. DOI registered 09 Dec 2026. Information &amp; Contracts / Mechanism &amp; Market Design. We propose a novel tontine design to address adverse selection in survivor funds. Our starting point is a standard survivor...</description>
+    </item>
+    <item>
       <title>Auction Design for Mass Privatization: Pricing Firms and Allocating Ownership</title>
       <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7834740</link>
       <guid isPermaLink="false">10.2139/ssrn.7834740</guid>
@@ -685,27 +706,6 @@
       <guid isPermaLink="false">10.2139/ssrn.7764998</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <description>Shraman Banerjee, Soumik Saha. Added 10 Dec 2026. DOI registered 09 Dec 2026. Information &amp; Contracts / Game Theory &amp; Networks. We study strategic experimentation between two players with identical experimentation technologies and instantaneous payoffs but different discount rates. We establish...</description>
-    </item>
-    <item>
-      <title>Revealed Preference and Probabilistic Sophistication on General State Spaces: A Cumulative Dominance Approach</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7763878</link>
-      <guid isPermaLink="false">10.2139/ssrn.7763878</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Martin Egozcue. Added 10 Dec 2026. DOI registered 09 Dec 2026. Decision &amp; Social Choice / Equilibrium &amp; Mathematical Economics. We characterize when incomplete revealed comparisons between simple acts on an arbitrary state space admit a probabilistically sophisticated weak-order rationalization...</description>
-    </item>
-    <item>
-      <title>Consumption Inertia, Peer Comparisons, and Downside Risk</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7760699</link>
-      <guid isPermaLink="false">10.2139/ssrn.7760699</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Kyoung Jin Choi, Junkee Jeon. Added 10 Dec 2026. DOI registered 09 Dec 2026. Game Theory &amp; Networks / Decision &amp; Social Choice. We study a mean field consumption and investment game in which households incur costs for revising living standards relative to...</description>
-    </item>
-    <item>
-      <title>Electoral Competition with Information Campaigns</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7764478</link>
-      <guid isPermaLink="false">10.2139/ssrn.7764478</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Giovanni Andreottola, Barton E. Lee, Ephraim Shimko. Added 10 Dec 2026. DOI registered 09 Dec 2026. Information &amp; Contracts / Game Theory &amp; Networks. Can electoral competition induce parties to provide policy-relevant information to voters, even when the parties collectively prefer not to? We...</description>
     </item>
   </channel>
 </rss>

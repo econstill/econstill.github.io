@@ -25,6 +25,110 @@
   },
   "papers": [
     {
+      "id": "7839841",
+      "doi": "10.2139/ssrn.7839841",
+      "title": "Towards a Theory of Governance",
+      "authors": [
+        "Arijit Chakraborty"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839841",
+      "topics": [
+        "Mechanism & Market Design",
+        "Information & Contracts",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "In competitive markets where the seller sets the product's quality prior to the transaction, if trade occurs, inferior quality is...",
+      "indexed_at": "2027-01-01T05:48:36+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7839841",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2027-01-01T05:48:36+00:00",
+      "first_seen": "2027-01-01T07:01:28+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7839841"
+      ],
+      "fingerprint": "e0f8ac4a185021243d172a99a8de32e597a412a99b95f2df8f475d9acfa60deb",
+      "selection_note": "Deterring cheating need not keep honest sellers in a market with hidden quality. The ratio of conviction probabilities for guilty and innocent sellers determines the minimum burden of wrongful punishment consistent with deterrence. With discretionary enforcement, steeper penalties can drive honest sellers out.",
+      "reviewed_at": "2027-01-01",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7839841"
+      ]
+    },
+    {
+      "id": "7837440",
+      "doi": "10.2139/ssrn.7837440",
+      "title": "Market Allocation with Multiple Designated Suppliers in Differentiated Bertrand Competition",
+      "authors": [
+        "Martino De Stefano",
+        "Serge Moresi",
+        "Ignacio J. Núñez"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7837440",
+      "topics": [
+        "Game Theory & Networks",
+        "Industrial Organization Theory"
+      ],
+      "excerpt": "Models of collusive market allocation typically assume a cartel that assigns each market or customer to a single designated member...",
+      "indexed_at": "2027-01-01T03:59:22+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7837440",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2027-01-01T03:59:22+00:00",
+      "first_seen": "2027-01-01T07:01:28+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7837440"
+      ],
+      "fingerprint": "3ed3597dcc793b2364567ba57fe94b55d0239af3bb1924caabf7ff5dc437451d",
+      "selection_note": "A cartel can benefit from allowing some price competition within each market. Assigning several firms to a market can make collusion profitable in a one-period Bertrand game, or sustainable in a repeated game, when assigning just one firm fails the corresponding test.",
+      "reviewed_at": "2027-01-01",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7837440"
+      ]
+    },
+    {
+      "id": "7760259",
+      "doi": "10.2139/ssrn.7760259",
+      "title": "Addressing Adverse Selection in Tontines and Long-term Care",
+      "authors": [
+        "Mohamad Hassan Abou Daya",
+        "Carole Bernard"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7760259",
+      "topics": [
+        "Information & Contracts",
+        "Mechanism & Market Design"
+      ],
+      "excerpt": "We propose a novel tontine design to address adverse selection in survivor funds. Our starting point is a standard survivor...",
+      "indexed_at": "2026-12-09T05:25:32+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7760259",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T05:25:32+00:00",
+      "first_seen": "2026-12-09T11:32:49+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7760259"
+      ],
+      "fingerprint": "459a07ad676d03e1185cfffb1e81764b3fb6fa7cd16390d6be99f60f54f85cf6",
+      "selection_note": "When people with higher mortality risk are also more likely to need care if they survive, they may prefer a tontine that directs some mortality credits to survivors needing care. Lower-risk members can then choose a standard tontine. Under stronger conditions this separation persists in large finite pools.",
+      "reviewed_at": "2027-01-01",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7760259",
+        "https://www.cambridge.org/core/journals/astin-bulletin-journal-of-the-iaa/article/addressing-adverse-selection-in-tontines-and-longterm-care/6D80AC908479143AFCA67DD8972D108E"
+      ]
+    },
+    {
       "id": "7834740",
       "doi": "10.2139/ssrn.7834740",
       "title": "Auction Design for Mass Privatization: Pricing Firms and Allocating Ownership",
@@ -11202,16 +11306,16 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2026-12-31",
+  "last_selection_review": "2027-01-01",
   "review_status": {
-    "last_completed": "2026-12-31T07:36:52+00:00",
-    "candidates_checked_through": "2026-12-31T06:33:06+00:00",
-    "collection_run": 52916465633,
+    "last_completed": "2027-01-01T07:37:46+00:00",
+    "candidates_checked_through": "2027-01-01T07:01:28+00:00",
+    "collection_run": 53104061683,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 16,
-      "include": 7,
-      "defer": 37
+      "exclude": 6,
+      "include": 3,
+      "defer": 51
     },
     "remaining_candidates": 374
   }
