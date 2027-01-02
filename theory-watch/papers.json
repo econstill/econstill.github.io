@@ -25,6 +25,141 @@
   },
   "papers": [
     {
+      "id": "7842901",
+      "doi": "10.2139/ssrn.7842901",
+      "title": "(Strict) Robustness of Equilibria in Many-Action Supermodular Games",
+      "authors": [
+        "Qiusheng Peng"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7842901",
+      "topics": [
+        "Game Theory & Networks",
+        "Information & Contracts"
+      ],
+      "excerpt": "We propose list-conditional sequential obedience, which extends sequential obedience to games with many actions. In finite supermodular games, we use...",
+      "indexed_at": "2027-01-02T05:36:28+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7842901",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2027-01-02T05:36:28+00:00",
+      "first_seen": "2027-01-02T06:31:48+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7842901"
+      ],
+      "fingerprint": "5446ddfc04975a5c4ea2b3bfb0700b929e0e5dc9771270c8e8979cab09b57767",
+      "selection_note": "In finite supermodular games, list-conditional sequential obedience characterizes robustness to incomplete information for the lowest and highest pure equilibria. The strict robustness test covers every pure equilibrium. With at most three actions per player, maximizing a monotone potential characterizes robustness at the extreme action profiles.",
+      "reviewed_at": "2027-01-02",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7842901"
+      ]
+    },
+    {
+      "id": "7840558",
+      "doi": "10.2139/ssrn.7840558",
+      "title": "The Value of Diversity in Coalitions: Fair Division and Stability from Rank to Spectrum",
+      "authors": [
+        "Reza Olfati-Saber"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7840558",
+      "topics": [
+        "Game Theory & Networks",
+        "Decision & Social Choice"
+      ],
+      "excerpt": "We construct the characteristic function of a cooperative game from the capabilities of its players and study how the resulting...",
+      "indexed_at": "2027-01-01T09:16:46+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7840558",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2027-01-01T09:16:46+00:00",
+      "first_seen": "2027-01-02T06:31:48+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7840558"
+      ],
+      "fingerprint": "d09b494663ee9e4d16cde4855a58eaeeda9fd659ac82029cbfeab56be4fc7789",
+      "selection_note": "When a coalition's value equals the rank of its capabilities times their total magnitude, the core is nonempty. With profiles in general position and more players than dimensions, the Shapley allocation is in the core exactly when magnitudes are equal, provided there are at least two dimensions.",
+      "reviewed_at": "2027-01-02",
+      "review_level": "abstract_and_source",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7840558"
+      ]
+    },
+    {
+      "id": "7839160",
+      "doi": "10.2139/ssrn.7839160",
+      "title": "Are Bequests a Luxury?",
+      "authors": [
+        "Jan Mazza"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839160",
+      "topics": [
+        "Decision & Social Choice",
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "Bequests are typically modeled as luxuries, since they are concentrated among the wealthy, yet the same cross-sectional fact can be...",
+      "indexed_at": "2027-01-01T08:27:07+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7839160",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2027-01-01T08:27:08+00:00",
+      "first_seen": "2027-01-02T06:31:48+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7839160"
+      ],
+      "fingerprint": "c872946722afafef8acb5841212f34ea56d8ddd9c3f7130af148bf3266ea8abd",
+      "selection_note": "Wealthier households can bequeath a larger share of their wealth simply because people with stronger bequest motives save more. In a two-period model, an unexpected gain in old age leaves each household's share unchanged under heterogeneous homothetic preferences, but raises it for bequeathers when all households treat bequests as a luxury.",
+      "reviewed_at": "2027-01-02",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7839160",
+        "https://www.janmazza.com/Mazza_Are_Bequests_Luxury.pdf"
+      ]
+    },
+    {
+      "id": "7771382",
+      "doi": "10.2139/ssrn.7771382",
+      "title": "The Shape of the Pricing Kernel",
+      "authors": [
+        "Francesco Nicolai"
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771382",
+      "topics": [
+        "Equilibrium & Mathematical Economics"
+      ],
+      "excerpt": "The Hansen-Jagannathan bound is tight only when a traded portfolio can attain a correlation of -1 with the stochastic discount...",
+      "indexed_at": "2026-12-09T18:36:11+00:00",
+      "selection_reason": "Content-screened selection",
+      "has_abstract": true,
+      "abstract_source": "https://api.crossref.org/works/10.2139/ssrn.7771382",
+      "jel_codes": [],
+      "posted_date": null,
+      "source_metadata_updated_at": "2026-12-09T18:36:11+00:00",
+      "first_seen": "2026-12-10T14:32:07+00:00",
+      "record_updated_at": null,
+      "ssrn_ids": [
+        "7771382"
+      ],
+      "fingerprint": "1f300f5b81df9c16c86fca4e1bbe37f62ee2f3e5e343f5ceba853eb31c41081c",
+      "selection_note": "With finitely many states, a proposed distribution of the stochastic discount factor can price all assets jointly if and only if every linear portfolio passes a price test. Its price must be at least the lowest expected discounted payoff over all ways of pairing the given distributions of discount factors and asset payoffs.",
+      "reviewed_at": "2027-01-02",
+      "review_level": "abstract_and_main_results",
+      "review_sources": [
+        "https://api.crossref.org/works/10.2139/ssrn.7771382",
+        "https://francesconicolai.github.io/research/",
+        "https://github.com/francesconicolai/shape-of-the-pricing-kernel/blob/main/lean/README.md",
+        "https://github.com/francesconicolai/shape-of-the-pricing-kernel/blob/main/lean/ShapeOfPricingKernel/DistributionalBound.lean"
+      ]
+    },
+    {
       "id": "7839841",
       "doi": "10.2139/ssrn.7839841",
       "title": "Towards a Theory of Governance",
@@ -11306,17 +11441,17 @@
   ],
   "selection_mode": "curated",
   "curation_version": "micro-theory-curated-1",
-  "last_selection_review": "2027-01-01",
+  "last_selection_review": "2027-01-02",
   "review_status": {
-    "last_completed": "2027-01-01T07:37:46+00:00",
-    "candidates_checked_through": "2027-01-01T07:01:28+00:00",
-    "collection_run": 53104061683,
+    "last_completed": "2027-01-02T07:36:31+00:00",
+    "candidates_checked_through": "2027-01-02T06:31:48+00:00",
+    "collection_run": 53260504142,
     "reviewed_count": 60,
     "decisions": {
-      "exclude": 6,
-      "include": 3,
-      "defer": 51
+      "exclude": 14,
+      "include": 4,
+      "defer": 42
     },
-    "remaining_candidates": 374
+    "remaining_candidates": 375
   }
 }

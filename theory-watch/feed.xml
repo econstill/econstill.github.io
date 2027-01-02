@@ -8,6 +8,34 @@
     <lastBuildDate>Sat, 02 Jan 2027 06:31:48 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <item>
+      <title>(Strict) Robustness of Equilibria in Many-Action Supermodular Games</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7842901</link>
+      <guid isPermaLink="false">10.2139/ssrn.7842901</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Qiusheng Peng. Added 02 Jan 2027. DOI registered 02 Jan 2027. Game Theory &amp; Networks / Information &amp; Contracts. We propose list-conditional sequential obedience, which extends sequential obedience to games with many actions. In finite supermodular games, we use...</description>
+    </item>
+    <item>
+      <title>The Value of Diversity in Coalitions: Fair Division and Stability from Rank to Spectrum</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7840558</link>
+      <guid isPermaLink="false">10.2139/ssrn.7840558</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Reza Olfati-Saber. Added 02 Jan 2027. DOI registered 01 Jan 2027. Game Theory &amp; Networks / Decision &amp; Social Choice. We construct the characteristic function of a cooperative game from the capabilities of its players and study how the resulting...</description>
+    </item>
+    <item>
+      <title>Are Bequests a Luxury?</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839160</link>
+      <guid isPermaLink="false">10.2139/ssrn.7839160</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Jan Mazza. Added 02 Jan 2027. DOI registered 01 Jan 2027. Decision &amp; Social Choice / Equilibrium &amp; Mathematical Economics. Bequests are typically modeled as luxuries, since they are concentrated among the wealthy, yet the same cross-sectional fact can be...</description>
+    </item>
+    <item>
+      <title>The Shape of the Pricing Kernel</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771382</link>
+      <guid isPermaLink="false">10.2139/ssrn.7771382</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Francesco Nicolai. Added 02 Jan 2027. DOI registered 09 Dec 2026. Equilibrium &amp; Mathematical Economics. The Hansen-Jagannathan bound is tight only when a traded portfolio can attain a correlation of -1 with the stochastic discount...</description>
+    </item>
+    <item>
       <title>Towards a Theory of Governance</title>
       <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839841</link>
       <guid isPermaLink="false">10.2139/ssrn.7839841</guid>
@@ -678,34 +706,6 @@
       <guid isPermaLink="false">10.2139/ssrn.7771278</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <description>Frikk Nesje, Paolo G. Piacquadio. Added 11 Dec 2026. DOI registered 09 Dec 2026. Decision &amp; Social Choice. We study theories of intergenerational justice that disentangle ethical attitudes toward discounting from ethical attitudes toward intergenerational inequalities. We call...</description>
-    </item>
-    <item>
-      <title>Heterogeneous Learning Costs and Demand</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771158</link>
-      <guid isPermaLink="false">10.2139/ssrn.7771158</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>David Walker-Jones. Added 11 Dec 2026. DOI registered 09 Dec 2026. Decision &amp; Social Choice / Information &amp; Contracts. Studying how demand changes with price is a standard comparative static and tool for analysis in economics, and yet an...</description>
-    </item>
-    <item>
-      <title>When Social Learning Meets Machine Learning: Virtues and Vices of the Digital Economy</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7803821</link>
-      <guid isPermaLink="false">10.2139/ssrn.7803821</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Stefano Lovo, Fabrizio Germano. Added 11 Dec 2026. DOI registered 09 Dec 2026. Information &amp; Contracts. We study how engagement-maximizing recommendation algorithms affect learning about an unknown state. A reinforcement-learning algorithm personalizes content using users' consulting...</description>
-    </item>
-    <item>
-      <title>Assortative Mating as Stable Matching</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7768998</link>
-      <guid isPermaLink="false">10.2139/ssrn.7768998</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Aldo Rustichini. Added 11 Dec 2026. DOI registered 09 Dec 2026. Mechanism &amp; Market Design. Assortative mating is any nonrandom pairing with respect to traits; it has crucial importance because it changes the genetic and...</description>
-    </item>
-    <item>
-      <title>The Role of Patience in Strategic Experimentation</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7764998</link>
-      <guid isPermaLink="false">10.2139/ssrn.7764998</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Shraman Banerjee, Soumik Saha. Added 10 Dec 2026. DOI registered 09 Dec 2026. Information &amp; Contracts / Game Theory &amp; Networks. We study strategic experimentation between two players with identical experimentation technologies and instantaneous payoffs but different discount rates. We establish...</description>
     </item>
   </channel>
 </rss>
